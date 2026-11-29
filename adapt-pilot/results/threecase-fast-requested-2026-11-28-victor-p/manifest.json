@@ -1,0 +1,2485 @@
+{
+  "arms": {
+    "adapt": "codex",
+    "stock": "codex-shipped"
+  },
+  "audit": {
+    "completed_scored_draws": 17,
+    "fully_scored_pairs": 8,
+    "historical_actor_results_reused": 0,
+    "matched_task_repeat_pairs": 9,
+    "older_18_25_and_75_task_ledgers_unchanged": true,
+    "passed": true
+  },
+  "batch_wall_clock": {
+    "active_stage_seconds": 8060.412166,
+    "between_stage_pause_seconds": 14055.172712000001,
+    "finished_utc": "2026-11-29T03:47:01.355458+00:00",
+    "includes": "Elapsed from first preflight through final grading, including quota stop/resume gap; excludes publication. Active stages exclude gaps and infrastructure capacity probes.",
+    "last_resume_started_utc": "2026-11-29T03:44:17.314058+00:00",
+    "seconds": 22115.584878,
+    "started_utc": "2026-11-28T21:38:25.770580+00:00"
+  },
+  "benchmark": "SWE-Interact",
+  "comparison_guidance": "Match task IDs, model/effort, context/tool limits, requested and observed service tiers, execution policy, images and prompts before comparing rates. Do not merge this subset with the primary campaign.",
+  "comparison_keys": [
+    "task",
+    "repeat",
+    "arm",
+    "image_id",
+    "base_commit",
+    "prompt_sha256",
+    "actor_prompt_sha256",
+    "agent_settings",
+    "service_tier"
+  ],
+  "comparison_reference": {
+    "by_arm": {
+      "adapt": {
+        "failed": 5,
+        "pass_rate": 0.4444444444444444,
+        "pass_rate_percent": 44.44444444444444,
+        "passed": 4,
+        "scored": 9,
+        "unscored": 0
+      },
+      "stock": {
+        "failed": 8,
+        "pass_rate": 0.1111111111111111,
+        "pass_rate_percent": 11.11111111111111,
+        "passed": 1,
+        "scored": 9,
+        "unscored": 0
+      }
+    },
+    "by_task": [
+      {
+        "label": "Wazero",
+        "results": {
+          "adapt": {
+            "failed": 1,
+            "pass_rate": 0.6666666666666666,
+            "pass_rate_percent": 66.66666666666667,
+            "passed": 2,
+            "rewards_by_repeat": [
+              0.0,
+              1.0,
+              1.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 2,
+            "pass_rate": 0.3333333333333333,
+            "pass_rate_percent": 33.333333333333336,
+            "passed": 1,
+            "rewards_by_repeat": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          }
+        },
+        "task": "deepswe_wazero-multi-module-snapshots"
+      },
+      {
+        "label": "KCP",
+        "results": {
+          "adapt": {
+            "failed": 1,
+            "pass_rate": 0.6666666666666666,
+            "pass_rate_percent": 66.66666666666667,
+            "passed": 2,
+            "rewards_by_repeat": [
+              1.0,
+              0.0,
+              1.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 3,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          }
+        },
+        "task": "deepswe_kcp-go-multiplexed-kcp-streams"
+      },
+      {
+        "label": "Kombu",
+        "results": {
+          "adapt": {
+            "failed": 3,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 3,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          }
+        },
+        "task": "deepswe_kombu-single-active-consumer-priority"
+      }
+    ],
+    "distinction": "Both cohorts explicitly request Fast. Neither establishes actual priority service for stock, and generations have no matched model seed.",
+    "evidence_level": "18 verified individual draws, separate cohort",
+    "matched_model_context_task_policy": true,
+    "prior_status_sha256": "d64bf8fef582fea8f81cb8c27b367354880f8a2ec5f6e2534bea5485bb4af7db",
+    "run_id": "victor-p-threecase-fast-requested-20261127",
+    "source_kind": "verified_prior_local_cohort"
+  },
+  "configuration": {
+    "adapt_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "artifact_policy": "frozen-patch-and-source-tree-v1",
+    "catalog_share": 0.1,
+    "codex_version": "0.159.0",
+    "context_window": 48000,
+    "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+    "environment_mode": "linux-terminal",
+    "first_task": "deepswe_fastapi-deprecation-response-headers",
+    "image_overrides": {},
+    "image_source": "upstream-prebuilt",
+    "lane": "subscription",
+    "max_continuations": 8,
+    "model": "gpt-6-luna",
+    "model_seed": null,
+    "platform": "linux/amd64",
+    "protocol": "singleturn-with-conditional-continue",
+    "reasoning_effort": "medium",
+    "require_verifier_validation": true,
+    "rubric_bridge_sha256": "1ce49aa69da1fbd6ae69b057f1d5ba2853be96c01adb151af6bfaffab9e64b36",
+    "rubric_model": "gpt-6-luna",
+    "rubric_reasoning_effort": "medium",
+    "rubric_transport": "local-codex-cli",
+    "task_order_seed": 224,
+    "temperature": null,
+    "tool_output_limit": 10000,
+    "trial_wall_clock_s": 3600,
+    "verifier_pytest_addopts": {
+      "deepswe_fastapi-deprecation-response-headers": "-W ignore::starlette.exceptions.StarletteDeprecationWarning"
+    }
+  },
+  "context": {
+    "actors_with_observed_compaction": 0,
+    "compaction_policy": "Pinned bundled default; no threshold override.",
+    "native_usable_input_tokens": 45600,
+    "tool_output_limit_tokens": 10000,
+    "working_context_tokens": 48000
+  },
+  "draws": [
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 254976,
+        "completed_turns": 1,
+        "input_tokens": 296000,
+        "output_tokens": 3747,
+        "reasoning_output_tokens": 635,
+        "total_tokens": 299747
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T21:42:48+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T21:42:48+00:00",
+      "attempt_started_utc": "2026-11-28T21:39:53+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_wazero-multi-module-snapshots/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "dccb5c4b422332cbf4267056ae88fed7a3fe7b50cfc297c958986fbfa2f0dff1",
+        "candidate_tree": "943781f825208adfcf605c4dfbfde48b74b02f57",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/stock/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "d50ecc4789a360526af08adb6c1fdf8914e56bba98250a79f3fc383b08fb7b38",
+        "published_patch": "passing-artifacts/current-wazero-stock-repeat-1/implementation.patch",
+        "published_verifier_summary": "passing-artifacts/current-wazero-stock-repeat-1/verifier-summary.json",
+        "result_sha256": "07080320d89c71c103d57e462b4b9f4aee4470d530967d7384ea39d504b71412",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              0
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "a9c17ba0d492ad5a5072a9de39a7af85a3d37646b6d51892fe2c09d600c47423",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "5cb949b640843b8cf4ceb0dbee1d45d7f1e17f8ae42b38569338d074fd278f32",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20970,
+        "token_events": 19,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 1,
+      "reward": 1.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 259712,
+        "completed_turns": 1,
+        "input_tokens": 287118,
+        "output_tokens": 4352,
+        "reasoning_output_tokens": 552,
+        "total_tokens": 291470
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T21:46:07+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T21:46:07+00:00",
+      "attempt_started_utc": "2026-11-28T21:42:49+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_wazero-multi-module-snapshots/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "f29567b45158a0d017e64e4d69e17a480fb35b261c36b83385266cd9cc993d43",
+        "candidate_tree": "4d76392be55968a8405d9926cabf5e3cfb26bdbd",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/adapt/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+        "result_sha256": "abc34c462606e5d23f3fc80929d2929b826528d080281e31ffe2b1396b5be6bf",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": true,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "c48625f0884c26ba3ae12ae082eee2a693a67cc1884c3ce139c9f1e0907ca5c7",
+            "undefined_symbols": [
+              "snapshot.ErrorCode"
+            ]
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "fef2b6e6bbc0f4a52973ab281098b1190edf2b5e4749ab0b84b20abd97fdbce5",
+        "cli_override_record_sha256": "a97e6464f4a70bbbdcd69ca9c70a267d8e10d75251d481dca13d8b5525467e76",
+        "request_archive_sha256": "64b44c47dbe13f0701f5502d6d142f1d8f4979c7543787779f2b283588811ee3"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 24691,
+        "token_events": 16,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 1,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 16,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 16
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 186880,
+        "completed_turns": 1,
+        "input_tokens": 209179,
+        "output_tokens": 3687,
+        "reasoning_output_tokens": 76,
+        "total_tokens": 212866
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T21:53:06+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T21:53:06+00:00",
+      "attempt_started_utc": "2026-11-28T21:46:07+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_kcp-go-multiplexed-kcp-streams/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "16b7e200b5608e9ffc1590c5c085ea47f35fda8b34d3486f1fe1169bf2cf89cf",
+        "candidate_tree": "5ab7c80623e8b91f64c031592adc139144f0ad71",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/stock/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "f842dced297ee38cac9b8d3e962731e00a015de3f359128a20b05c6d6214300f",
+        "result_sha256": "99f5c29df4137de808083b1129157bd49e0b08cafb2c8aa054f07692cb6201bd",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "df70174cfd6c76a02fda181279da5aa6eb052d5ff2f4435d19177c564d4d3bba",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "325f7f7e50114e8d9f186a9c77f5cb79b06d58e03f51a4d3780dd92ef6cdc15f",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20218,
+        "token_events": 13,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 1,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 300544,
+        "completed_turns": 1,
+        "input_tokens": 328648,
+        "output_tokens": 6507,
+        "reasoning_output_tokens": 1165,
+        "total_tokens": 335155
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T21:57:38+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T21:57:38+00:00",
+      "attempt_started_utc": "2026-11-28T21:53:07+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_kcp-go-multiplexed-kcp-streams/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "9ce84acd728a5d9627c158f161230b45ed3a32819d9a830fda9c4d9da882d2ad",
+        "candidate_tree": "252cb2641369cc8dccd6582acad6654e83b294f3",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/adapt/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "83ff2900725bf9ce6f33f0be901fea40dd15a688be0d0339157df303c8bf055f",
+        "published_patch": "passing-artifacts/current-kcp-adapt-repeat-1/implementation.patch",
+        "published_verifier_summary": "passing-artifacts/current-kcp-adapt-repeat-1/verifier-summary.json",
+        "result_sha256": "f9590820c8528ebf18e3bbf40a030ef7bd3fdea09bd7056ca366767ad99018b3",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              0
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "1ab2ad94c6b5a5d15b110e78fae0fd58eed4f2bf53ce5c58cff62ed59bc24d68",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "f7508cca623506dacd9ed7103b5102febd83da92ec93ef5817eed2cc70f145b2",
+        "cli_override_record_sha256": "fb61929f3dea739c002dc3f2d59a9743822fa38182577cd2234ff0edb9dbcb54",
+        "request_archive_sha256": "80f3e675650a0238fa9f968a8dc9dda60457a8aa709592b7f6bcf638611376e6"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 24909,
+        "token_events": 19,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 1,
+      "reward": 1.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 19,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 19
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 444416,
+        "completed_turns": 1,
+        "input_tokens": 484250,
+        "output_tokens": 5712,
+        "reasoning_output_tokens": 590,
+        "total_tokens": 489962
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:00:03+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:00:03+00:00",
+      "attempt_started_utc": "2026-11-28T21:57:39+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_kombu-single-active-consumer-priority/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "0dccbb177ecd35e157981133909098d4d4054413b59bcbf6559253c9d6f239a0",
+        "candidate_tree": "6d9b1dd578c8e0696a2667fd01d463ae3df06202",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/stock/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "3a1fbcdd319e60ff68fe70937db3d0d999dec255d3dfc2b7ee08cef96fefbcaa",
+        "result_sha256": "69a8e82fe520541de3f58edbc27f13240f66415f9c476f913e5389468972f3c6",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              1
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [
+              "t/unit/test_pidbox.py::test_Mailbox::test_cast - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_abcast - TypeError: 'NoneTyp...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_call - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_multi_call - TypeError: 'Non...",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_active_consumer_non_sac_highest_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_list_consumers::test_list_consumers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_list_consumers::test_consumer_tags_property"
+            ],
+            "relative_path": "grading/verifier.log",
+            "sha256": "074f5937b72165f5b54e9690114a0d39883bee0a12ba6e0fb844525110bc607e",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "e6e67bab580adc84c1db8478cd373ee6983d1e97c3d0882a408df3e8c25f1a95",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 36813,
+        "token_events": 18,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 1,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 434560,
+        "completed_turns": 1,
+        "input_tokens": 471272,
+        "output_tokens": 6238,
+        "reasoning_output_tokens": 767,
+        "total_tokens": 477510
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:02:44+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:02:44+00:00",
+      "attempt_started_utc": "2026-11-28T22:00:04+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-1/deepswe_kombu-single-active-consumer-priority/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "68b3677821a6210bca131e75042847b110c1ac89e028d301d91cd98015421a1c",
+        "candidate_tree": "6deeb488d4b6966bcd0a25bff70df4f80c61c7f7",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/adapt/0001",
+        "native_repeat": "repeat-1",
+        "patch_sha256": "8d66d69a0fd761d9a9a0fd2885363538066a1a321ffcc5bcd84ef29373224157",
+        "result_sha256": "7dc1583f86812475baf434e254baeb99ccc79abe8984811c8a6a2bb9302c8cb6",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              1
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [
+              "t/unit/test_messaging.py::test_Consumer::test_accept__content_disallowed",
+              "t/unit/test_messaging.py::test_Consumer::test_accept__content_allowed",
+              "t/unit/test_pidbox.py::test_Mailbox::test_reply__collect - AttributeEr...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_listen - AttributeError: 'bu...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_cast - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_abcast - TypeError: 'NoneTyp...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_call - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_multi_call - TypeError: 'Non...",
+              "t/unit/test_simple.py::test_SimpleQueue::test_produce__consume - Attri...",
+              "t/unit/test_simple.py::test_SimpleQueue::test_get_accept - AttributeEr...",
+              "t/unit/test_simple.py::test_SimpleBuffer::test_produce__consume - Attr...",
+              "t/unit/test_simple.py::test_SimpleBuffer::test_get_accept - AttributeE...",
+              "t/unit/transport/test_filesystem.py::test_FilesystemTransport::test_produce_consume_noack",
+              "t/unit/transport/test_filesystem.py::test_FilesystemTransport::test_produce_consume",
+              "t/unit/transport/test_filesystem.py::test_FilesystemFanout::test_produce_consume",
+              "t/unit/transport/test_memory.py::test_MemoryTransport::test_produce_consume_noack",
+              "t/unit/transport/test_memory.py::test_MemoryTransport::test_produce_consume",
+              "t/unit/transport/test_redis.py::test_Channel::test_basic_consume_when_fanout_queue",
+              "t/unit/transport/test_redis.py::test_Channel::test_priority_cycle_preserves_queue_order",
+              "t/unit/transport/test_redis.py::test_Redis::test_publish__consume - At...",
+              "t/unit/transport/virtual/test_base.py::test_Channel::test_basic_publish__get__consume__restore",
+              "t/unit/transport/virtual/test_base.py::test_Channel::test_basic_cancel_not_in_active_queues",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_higher_priority_consumer_gets_message",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_default_priority_is_zero",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_equal_priority_first_registered_wins",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_cancel_high_priority_falls_through_to_next",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_single_consumer_no_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_first_consumer_receives_messages",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_standby_promoted_on_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_highest_priority_standby_promoted",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_no_consumers_left_after_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_sac_queue_non_sac_queue_independent",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_channel_close_promotes_standby",
+              "t/unit/transport/virtual/test_sac_priority.py::test_cancel_notification::test_on_cancel_called_on_basic_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_cancel_notification::test_on_cancel_called_on_queue_delete",
+              "t/unit/transport/virtual/test_sac_priority.py::test_cancel_notification::test_multiple_consumers_notified_on_queue_delete",
+              "t/unit/transport/virtual/test_sac_priority.py::test_cancel_notification::test_no_on_cancel_does_not_crash",
+              "t/unit/transport/virtual/test_sac_priority.py::test_cancel_notification::test_on_cancel_exception_does_not_propagate",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_cancel_notify_callbacks::test_cancel_notify_fires_on_queue_delete",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_cancel_notify_callbacks::test_multiple_cancel_notify_callbacks",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_with_priority::test_consumer_with_priority_receives_first",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_with_consumer_class::test_sac_consumer_receives_messages",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_status::test_sac_status_returns_dict",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_status::test_sac_status_after_promotion",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_consumer_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_consumer_priority_default",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_active_consumer",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_active_consumer_non_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_active_consumer_non_sac_highest_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_consumer_count",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_close_consumers::test_close_removes_all_consumers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_close_consumers::test_close_fires_on_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_demotion_notification::test_higher_priority_consumer_demotes_active",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_demotion_notification::test_equal_priority_does_not_demote",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_info::test_consumer_info_all",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_info::test_consumer_info_by_queue",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_info::test_consumer_info_sac_active_vs_standby",
+              "t/unit/transport/virtual/test_sac_priority.py::test_queue_sac_properties::test_with_sac_classmethod_delivers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_queue_sac_properties::test_with_consumer_priority_classmethod_delivers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_standby_consumers::test_standby_on_sac_queue",
+              "t/unit/transport/virtual/test_sac_priority.py::test_standby_consumers::test_standby_empty_for_non_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_registry_snapshot::test_snapshot_structure",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_switches_active",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_fires_on_cancel_for_demoted",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_noop_if_already_active",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_noop_for_non_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_delivers_to_new_active",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_priority_map::test_priority_map",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_list_consumers::test_list_consumers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_list_consumers::test_consumer_tags_property",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_not_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_is_active_on",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_active_consumer_tags",
+              "t/unit/transport/virtual/test_sac_priority.py::test_multi_channel_sac_delivery::test_second_channel_skipped_during_drain",
+              "t/unit/transport/virtual/test_sac_priority.py::test_multi_channel_sac_delivery::test_after_close_second_channel_promoted",
+              "t/unit/transport/virtual/test_sac_priority.py::test_with_priority_and_sac::test_delivers_to_highest_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_management::test_consumer_count_after_consume",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_management::test_consumer_count_after_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_management::test_active_consumer_on_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_management::test_priority_ordering_via_consumer_info",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_register_event_logged",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_cancel_event_logged",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_sac_activated_event_logged",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_sac_demotion_events_logged",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_sac_promotion_event_logged",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_events_filter_by_type",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_events_filter_by_queue",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_events_have_timestamp",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_events_have_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_clear_consumer_events",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_event_keys",
+              "t/unit/transport/virtual/test_sac_priority.py::test_qos_priority_fallback::test_fallback_to_lower_priority_when_prefetch_full",
+              "t/unit/transport/virtual/test_sac_priority.py::test_global_state_consumer_leak::test_new_connection_has_no_stale_consumers"
+            ],
+            "relative_path": "grading/verifier.log",
+            "sha256": "611b2d058c376f84d054d1c5a6d7530965d22ee062c6daad2b4c8cc011cd36cd",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "7275a4c6d086d4201610ebec57ecd4969b9944247d6419e97d10cdb5b6eb2762",
+        "cli_override_record_sha256": "b37bbc1945fddf07d1113c4edd0fdac1143432c3ada69f616f9e44a6f332d6c4",
+        "request_archive_sha256": "f72faabd0b56b8bfaeb92df71c0f15582579c6bfe74f5952c4dc14cb0088388e"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 33383,
+        "token_events": 21,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 1,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 21,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 21
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 213888,
+        "completed_turns": 1,
+        "input_tokens": 235573,
+        "output_tokens": 3114,
+        "reasoning_output_tokens": 207,
+        "total_tokens": 238687
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:05:38+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:05:38+00:00",
+      "attempt_started_utc": "2026-11-28T22:02:46+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_wazero-multi-module-snapshots/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "655995900c24cd2c1fffff38c5b105ea51ecf48460796c33ac923c176a19f0c6",
+        "candidate_tree": "60199b30180770a70b854d5ebeeb5f22551ca247",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/stock/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "6a015fd7f0424823cdfd904b25db878c9f0812d128bb89633c5b419485469898",
+        "result_sha256": "02018874e9ac2973073714e7fa9541f7952b4e35fd8460494c4350fd4548b9e6",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [
+              "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+              "TestCoordinator_CaptureIncremental_MultiModule",
+              "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+            ],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "c21c0fd2ad7a1fb12d9b08bf738e8ef73731fe5db74975cfb3d3c27a9107df7d",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "fe750de7ade052ca1a7c35327a9e2ddf7bb3a2bafd2e0dc2be7e5002b0219cad",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18911,
+        "token_events": 17,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 219264,
+        "completed_turns": 1,
+        "input_tokens": 240881,
+        "output_tokens": 3662,
+        "reasoning_output_tokens": 374,
+        "total_tokens": 244543
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:08:37+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:08:37+00:00",
+      "attempt_started_utc": "2026-11-28T22:05:38+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_wazero-multi-module-snapshots/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "86289b855f6dcb9ca0911eac29d5dab728a7e75eacf290cd7d5aec98b7583aea",
+        "candidate_tree": "cc09d74a78c1953268b58206a9950df857c4abfb",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/adapt/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "fdae40c4972b7b397a418ed8adb974f1f33320f5021a0e36c7fee106547b6fa1",
+        "result_sha256": "142b1ef4609906fe7b018113fac74cb0718aa570a9e78c7b4dace6f1a141703a",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [
+              "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+              "TestCoordinator_CaptureIncremental_MultiModule",
+              "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+            ],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "cc4f790097662bd452d2f09e28cc6013015275eb4b1eaa1864706bb43dec9a84",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "decc5ee4b2c9ba2fe288ba66f5557eaf38b576daed78793c6f036c7c295d9352",
+        "cli_override_record_sha256": "a086ddeebe1770204481112354432ebcbb6e3de40223fe918c8467f9c2d73934",
+        "request_archive_sha256": "b91ea198a226a0824ace92423fc36ce24d82d13cb2279bd11151030440700f89"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18919,
+        "token_events": 17,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 17,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 17
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 188544,
+        "completed_turns": 1,
+        "input_tokens": 209014,
+        "output_tokens": 3609,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 212623
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:14:19+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:14:19+00:00",
+      "attempt_started_utc": "2026-11-28T22:08:38+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_kcp-go-multiplexed-kcp-streams/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "ab547aac9491cd201a440b87bbc3884a305ae3d6b15973cf3066f64852b8d4d2",
+        "candidate_tree": "7d39bb39ff667d5eb3a6315bbd6d0b2da6e332bd",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/stock/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "406c1140c048bd3d856d5136df8644c1b6f0fb2e7daadf4a8f32e341576ce311",
+        "result_sha256": "c0f1d71229cd15a4e3efe20630ece97cb61f55d2241c7e9b4a92fe7561de4f23",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [
+              "TestMuxFlowControlBlocksAndReleases",
+              "TestMuxBlockedStreamDoesNotStallOthers",
+              "TestMuxStreamCloseUnblocksWriter",
+              "TestMuxNumStreamsDecreasesAfterClose",
+              "TestMuxSNMPCountersIncremented",
+              "TestMuxFlowControlPartialReadCredit",
+              "TestMuxStreamNotRemovedUntilBothClosed",
+              "TestMuxStreamRetainedUntilDataDrained",
+              "TestMuxRemoteCloseUnblocksBlockedWriter",
+              "TestMuxSessionCloseUnblocksWriter"
+            ],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "6a419e13bd9e5c85d0868cba4376b91d3164349bd2bb781adea3aba6dc2771e8",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "bf3aa41bbcba2c44567ae3ad0be32742895ff56c0250126032ba75b6d866bde0",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18204,
+        "token_events": 14,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 227584,
+        "completed_turns": 1,
+        "input_tokens": 250766,
+        "output_tokens": 4029,
+        "reasoning_output_tokens": 159,
+        "total_tokens": 254795
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:21:53+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:21:53+00:00",
+      "attempt_started_utc": "2026-11-28T22:14:19+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_kcp-go-multiplexed-kcp-streams/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "779f5bdf1267cba6a613f14c4d223d90190229798698af456e7957ed4f7847ad",
+        "candidate_tree": "25897cc2c4cd34b98c6caec70f76c3144afd9d0a",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/adapt/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "d98cf1007df926502c0e9e32868a0f4e10e21c8ca282fb88f17bc8730edb5bb6",
+        "result_sha256": "f65b436b2b9073a426067397a31f364ec297787729234792d2338db195d7bd1e",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "bec26789ced1589038f84485dfbe62a961c5f0c449b71fd3d75a7def30c08053",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "ffdb4487479c65fb9d60864982c202257399fdc487f578614ff6b3545cd23082",
+        "cli_override_record_sha256": "32cef5c9615d17f2f367fb3c78fbbe00723f270ab846ff4939896153aadedb2a",
+        "request_archive_sha256": "551ecdf9d4d6c5b4762a1490b0b5121dcb8d99a43a80dc58c1dadac8d47c506e"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20846,
+        "token_events": 15,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 15,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 15
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 329216,
+        "completed_turns": 1,
+        "input_tokens": 371488,
+        "output_tokens": 4943,
+        "reasoning_output_tokens": 523,
+        "total_tokens": 376431
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:24:00+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:24:00+00:00",
+      "attempt_started_utc": "2026-11-28T22:21:54+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_kombu-single-active-consumer-priority/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "432851ef4d0a6f01f93b774e649ee991ae23552a51db4c83b7b123c6c3e1a526",
+        "candidate_tree": "d8bbd74ba1fe9e2301d37b6597a018597509bf5f",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/stock/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "8ef93eba3c058b272600cf133c4885f7d61655b59587ecd2958db6dcab8ea218",
+        "result_sha256": "6e8c2c412e53f4f3cffa5dce754858a517ec008df97c9b78e6875f148bc174f5",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              1
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [
+              "t/unit/transport/virtual/test_base.py::test_Channel::test_basic_cancel_not_in_active_queues",
+              "t/unit/transport/virtual/test_sac_priority.py::test_registry_snapshot::test_snapshot_structure",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_fires_on_cancel_for_demoted"
+            ],
+            "relative_path": "grading/verifier.log",
+            "sha256": "5766909bdabadbb9f34ceb90cf5b15953adba96ac1c39c40e2274f9016648647",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "fa5e396062a561e1bf31e3e5eb69fa37c87c15ace84fc0ef7f782975fc9db6ee",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 30927,
+        "token_events": 18,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 548608,
+        "completed_turns": 1,
+        "input_tokens": 589166,
+        "output_tokens": 6820,
+        "reasoning_output_tokens": 1209,
+        "total_tokens": 595986
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:26:37+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:26:37+00:00",
+      "attempt_started_utc": "2026-11-28T22:24:00+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-2/deepswe_kombu-single-active-consumer-priority/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "87230bd19bc2924ca9e12ce4f57ac6ffc07809113efe3f4db39fda508784575f",
+        "candidate_tree": "dcc0e4ffd9ea4df65c9a3da70bf03cf79c8a665c",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/adapt/0001",
+        "native_repeat": "repeat-2",
+        "patch_sha256": "d449f11fd0c7eb2205b7b971a432ca50920e7cab18e0dd89219938ab0ab90257",
+        "result_sha256": "0ebe767e84a91acca61406a711b7d0e1b6555e31e9b5e92f0f3992ee0c51a464",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              1
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [
+              "t/unit/test_compat.py::test_ConsumerSet::test_constructor - TypeError:...",
+              "t/unit/test_messaging.py::test_Consumer::test_accept__content_disallowed",
+              "t/unit/test_messaging.py::test_Consumer::test_accept__content_allowed",
+              "t/unit/test_messaging.py::test_Consumer::test_auto_declare - TypeError...",
+              "t/unit/test_messaging.py::test_Consumer::test_consumer_tag_prefix - Ty...",
+              "t/unit/test_messaging.py::test_Consumer::test_manual_declare - TypeErr...",
+              "t/unit/test_messaging.py::test_Consumer::test_consume__cancel - TypeEr...",
+              "t/unit/test_messaging.py::test_Consumer::test___enter____exit__ - Type...",
+              "t/unit/test_messaging.py::test_Consumer::test_multiple_queues - TypeEr...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_reply__collect - TypeError: ...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_listen - TypeError: Queue.co...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_cast - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_abcast - TypeError: 'NoneTyp...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_call - TypeError: 'NoneType'...",
+              "t/unit/test_pidbox.py::test_Mailbox::test_multi_call - TypeError: 'Non...",
+              "t/unit/test_simple.py::test_SimpleQueue::test_produce__consume - TypeE...",
+              "t/unit/test_simple.py::test_SimpleQueue::test_get_accept - TypeError: ...",
+              "t/unit/test_simple.py::test_SimpleBuffer::test_produce__consume - Type...",
+              "t/unit/test_simple.py::test_SimpleBuffer::test_get_accept - TypeError:...",
+              "t/unit/transport/test_filesystem.py::test_FilesystemTransport::test_produce_consume_noack",
+              "t/unit/transport/test_filesystem.py::test_FilesystemTransport::test_produce_consume",
+              "t/unit/transport/test_filesystem.py::test_FilesystemFanout::test_produce_consume",
+              "t/unit/transport/test_memory.py::test_MemoryTransport::test_produce_consume_noack",
+              "t/unit/transport/test_memory.py::test_MemoryTransport::test_produce_consume",
+              "t/unit/transport/test_redis.py::test_Redis::test_publish__consume - Ty...",
+              "t/unit/transport/virtual/test_base.py::test_Channel::test_basic_cancel_not_in_active_queues",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_cancel_notify_callbacks::test_cancel_notify_fires_on_queue_delete",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_cancel_notify_callbacks::test_multiple_cancel_notify_callbacks",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_with_priority::test_consumer_with_priority_receives_first",
+              "t/unit/transport/virtual/test_sac_priority.py::test_sac_with_consumer_class::test_sac_consumer_receives_messages",
+              "t/unit/transport/virtual/test_sac_priority.py::test_channel_introspection::test_get_active_consumer_non_sac_highest_priority",
+              "t/unit/transport/virtual/test_sac_priority.py::test_queue_sac_properties::test_with_sac_classmethod_delivers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_queue_sac_properties::test_with_consumer_priority_classmethod_delivers",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_not_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_is_active_on",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_active_consumer_tags",
+              "t/unit/transport/virtual/test_sac_priority.py::test_with_priority_and_sac::test_delivers_to_highest_priority"
+            ],
+            "relative_path": "grading/verifier.log",
+            "sha256": "d44636039898844512471795e526fd23fdf342aa7793fea076306e21be97f349",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "8b4f88e3491397936c971b6800396f2bc9e004cc9cb4c02177c100417f34e1db",
+        "cli_override_record_sha256": "bf19d61e1b26acb49b28ac9d42321ef740fc41ea303178e504a213c07c44e436",
+        "request_archive_sha256": "f8fc63bf51fddc4a197fae207385439b2b7d086c7466ecf9fe7120d64aa2a444"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 36496,
+        "token_events": 25,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 2,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 25,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 25
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 371584,
+        "completed_turns": 1,
+        "input_tokens": 398848,
+        "output_tokens": 3710,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 402558
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:29:47+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:29:47+00:00",
+      "attempt_started_utc": "2026-11-28T22:26:39+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_wazero-multi-module-snapshots/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "a81a5cf53621e00bc600bc30501d591b22488decbcd472edd0b5ce2ad7af3cef",
+        "candidate_tree": "ca3c2e84e2df28fd8d0e7934c51c881c44126776",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/stock/0001",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "1a01a95d5e56eb2d36cb097448d8b00163eefdbb5f8ad46965d10290516b83ca",
+        "published_patch": "passing-artifacts/current-wazero-stock-repeat-3/implementation.patch",
+        "published_verifier_summary": "passing-artifacts/current-wazero-stock-repeat-3/verifier-summary.json",
+        "result_sha256": "c8e4d79aaa9b55251a80e710b35132a596166cc558dbb7cd736e6609dc990127",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              0
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "2384d68cccd9ebe6c0afbfadc6dd44051963279e0b6525dcde1537fe84ecae60",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "cd3244e862e2b92044f969f7376559171f1c71dca60c928fff582d9d4321428b",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 30176,
+        "token_events": 18,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 3,
+      "reward": 1.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 661760,
+        "completed_turns": 1,
+        "input_tokens": 702702,
+        "output_tokens": 8475,
+        "reasoning_output_tokens": 2349,
+        "total_tokens": 711177
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:34:29+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:34:29+00:00",
+      "attempt_started_utc": "2026-11-28T22:29:48+00:00",
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_wazero-multi-module-snapshots/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "04d422d76b40c085cf3b08b9ff733dc74d31c4a3a5897d7fb211d4f72eb83eb9",
+        "candidate_tree": "fe4eed8facd928891d0c1148c68c8605e682003a",
+        "native_artifact_path": "attempts/deepswe_wazero-multi-module-snapshots/adapt/0001",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae",
+        "result_sha256": "f73a7a1e8b72604489371883a6756127a4bd4fc095e0949a89b9c8053d89d5e6",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [
+              "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+              "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+            ],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "96314e6e9dcfce44f9f87183bf574c88f5f5f2260658a09c3a927236af84c2cc",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "937ade901e7d39de7647e86d7c84db2da2386b5493a4df3f9ccb9717d445c6ca",
+        "cli_override_record_sha256": "fcfd5c1aca254198781d1529eb19435d6242d3918feae023e032cbdc8dd08742",
+        "request_archive_sha256": "e7e5ad0b830fa882d95b0f65a3e3bf2d9e6584ae0d59a1b21917d317ba473f13"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 34895,
+        "token_events": 33,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93",
+      "repeat": 3,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 33,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 33
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 227712,
+        "completed_turns": 1,
+        "input_tokens": 250933,
+        "output_tokens": 4073,
+        "reasoning_output_tokens": 270,
+        "total_tokens": 255006
+      },
+      "arm": "stock",
+      "attempt_finished_utc": "2026-11-28T22:39:50+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:39:50+00:00",
+      "attempt_started_utc": "2026-11-28T22:34:30+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_kcp-go-multiplexed-kcp-streams/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "c113eaed65bf1dd68f49695544e09cb7ae5607ace2e54f72021d77a2d2462850",
+        "candidate_tree": "36224dd4c8805fbe4477ab8c500137e890a4ca8f",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/stock/0001",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "39e50f8be173b590e71567bd6c82ccc7ab0634c2ee8f2a9f0c5bbbe4add5286e",
+        "published_patch": "passing-artifacts/current-kcp-stock-repeat-3/implementation.patch",
+        "published_verifier_summary": "passing-artifacts/current-kcp-stock-repeat-3/verifier-summary.json",
+        "result_sha256": "8d651d83202ea0e59d08b19438c770f31dc8cccfd749b8fb1101a70dc369eaef",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              0
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "2e844225ad839308ee9a3ea08206f1eeba2b961ce60561aac810c110d4af7f4d",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "8ac7b58f8eb06c19717533cea4684229c0cae6e12472847087083de46286d122",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20413,
+        "token_events": 16,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 3,
+      "reward": 1.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 443392,
+        "completed_turns": 1,
+        "input_tokens": 483827,
+        "output_tokens": 6855,
+        "reasoning_output_tokens": 1418,
+        "total_tokens": 490682
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-28T22:49:00+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-28T22:49:00+00:00",
+      "attempt_started_utc": "2026-11-28T22:39:51+00:00",
+      "base_commit": "56b1fffecd743df1e7490235e69b51c44701f34c",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_kcp-go-multiplexed-kcp-streams/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "398bac9f28e43466e2392aecae7f492a487228b185b2af6064f39b2bb4d9041c",
+        "candidate_tree": "a9a5a664cb62fc4adf93109318d55f4278326a9b",
+        "native_artifact_path": "attempts/deepswe_kcp-go-multiplexed-kcp-streams/adapt/0001",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "d5f1a7b45dd8dcae74e5822f9c47dc910487af4c6f5983dfd18a3e89316b8b97",
+        "published_patch": "passing-artifacts/current-kcp-adapt-repeat-3/implementation.patch",
+        "published_verifier_summary": "passing-artifacts/current-kcp-adapt-repeat-3/verifier-summary.json",
+        "result_sha256": "8a27f1bc16953263dea439623707baed5cae384a409c9ea342f36557c63a4a2a",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              0
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              0
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "13b5173504d524786ec4132fb2b83817bac16d8ed4f796c5c6db0dafe49f33e3",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "d32863dd8b4a5818359de5db2080c052765ba3b0cf0b34d55ac366c2cf163ca4",
+        "cli_override_record_sha256": "38b79c90690483007998fe6e2c760fe37359269505d0d21f31fc16a47c36ba87",
+        "request_archive_sha256": "59492184f83d1e8a23cf930cfa576f2259c66f4922b02fc910ad7ef79b186ca4"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 27098,
+        "token_events": 26,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2",
+      "repeat": 3,
+      "reward": 1.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 26,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 26
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 173696,
+        "completed_turns": 1,
+        "input_tokens": 204440,
+        "output_tokens": 3118,
+        "reasoning_output_tokens": 29,
+        "total_tokens": 207558
+      },
+      "arm": "stock",
+      "attempt_finished_utc": null,
+      "attempt_last_checkpoint_utc": "2026-11-28T23:19:56+00:00",
+      "attempt_started_utc": "2026-11-28T22:49:01+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_kombu-single-active-consumer-priority/stock",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "d148a077d0b4f59ae1083e1c42a65b1e0b45fb4cb9bef7a62c7362812e16db35",
+        "candidate_tree": "d82a69a2497d899e407b99816e24240b8795199c",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/stock/0001",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "bd603c5c123bc320402c38d131e297acc4b5fa8321d9b3c7ef5beb37785f7425",
+        "result_sha256": "d76a1f90f1a71943bf9c2762c81a8659f3547eeda00bc192df6c1a09a7946edb",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [],
+            "build_failed": false,
+            "feature_exit_codes": [],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading/verifier.log",
+            "sha256": "7843118fbc7fbc17eaa6f1adc1318026158b9f2da9245ed4454dbd53388728c0",
+            "undefined_symbols": []
+          },
+          {
+            "baseline_exit_codes": [],
+            "build_failed": false,
+            "feature_exit_codes": [],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [],
+            "relative_path": "grading-retry-0001/verifier.log",
+            "sha256": "7843118fbc7fbc17eaa6f1adc1318026158b9f2da9245ed4454dbd53388728c0",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8",
+        "cli_override_record_sha256": "2e901c9e7bbee61fab3d68c0def19fa0cc72b5038dbd423a187ddc6adc000314",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0001",
+      "grading_attempt_count": 2,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": "2026-11-28T23:49:56+00:00",
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 29230,
+        "token_events": 11,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "grading",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 3,
+      "reward": null,
+      "service_tier": {
+        "actual_tier_known_for_every_request": false,
+        "captured_request_count": 0,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [],
+        "requested_config": "fast",
+        "response_tier_counts": {},
+        "stock_wire_capture_available": false
+      },
+      "status": "unscored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": "outer_verifier_timeout",
+      "verifier_timeout_records": [
+        {
+          "at": "2026-11-28T23:19:54+00:00",
+          "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+          "relative_path": "grading/timeout.json",
+          "sha256": "12fcd8f11817451d804364c64d8f44262904e7c20640ddf00aa252cbb89f82f0",
+          "timeout_sec": 1800.0
+        },
+        {
+          "at": "2026-11-28T23:49:56+00:00",
+          "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+          "relative_path": "grading-retry-0001/timeout.json",
+          "sha256": "ded27c27d18a347353e8ac3f15f998d03f39989b07ed7c17bfbd6138f1906bab",
+          "timeout_sec": 1800.0
+        }
+      ]
+    },
+    {
+      "actor_cpus": {
+        "effective": 2,
+        "requested": 2,
+        "runtime_adapter_sha256": "e142c7952e108b6ba300db96a7b1cb0b92a8b00954d950929c7000c3283fba93"
+      },
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "agent_settings": {
+        "context_window": 48000,
+        "lane": "subscription",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium"
+      },
+      "agent_usage": {
+        "cached_input_tokens": 416256,
+        "completed_turns": 1,
+        "input_tokens": 463609,
+        "output_tokens": 6600,
+        "reasoning_output_tokens": 976,
+        "total_tokens": 470209
+      },
+      "arm": "adapt",
+      "attempt_finished_utc": "2026-11-29T03:47:00+00:00",
+      "attempt_last_checkpoint_utc": "2026-11-29T03:47:00+00:00",
+      "attempt_started_utc": "2026-11-29T03:44:20+00:00",
+      "base_commit": "3c5c1bd86376ee73d52a4cc770bdaeab15bbc2f3",
+      "continuations": 0,
+      "draw_id": "repeat-3/deepswe_kombu-single-active-consumer-priority/adapt",
+      "effective_settings_passed": true,
+      "evidence": {
+        "candidate_source_sha256": "6f0c3d9f27606eaf0165a499503488597145971512d24fbcbea470f71b852fdc",
+        "candidate_tree": "8f9a9ba804fbdf9f42fd76c1a05f23ffd357b091",
+        "native_artifact_path": "attempts/deepswe_kombu-single-active-consumer-priority/adapt/0002",
+        "native_repeat": "repeat-3",
+        "patch_sha256": "b1c4cf20527447c9acd0d4ea0cf4dc87822ac1626c3cdabfdcf9a965c98a4119",
+        "result_sha256": "ad75095d7f65cb94a8cd3173477bcd2208a8cfcc400b77139978d6e115037f8c",
+        "verifier_logs": [
+          {
+            "baseline_exit_codes": [
+              1
+            ],
+            "build_failed": false,
+            "feature_exit_codes": [
+              1
+            ],
+            "named_go_test_failures": [],
+            "pytest_failed_tests": [
+              "t/unit/transport/virtual/test_base.py::test_Channel::test_basic_cancel_not_in_active_queues",
+              "t/unit/transport/virtual/test_sac_priority.py::test_basic_consumer_priority::test_cancel_high_priority_falls_through_to_next",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_standby_promoted_on_cancel",
+              "t/unit/transport/virtual/test_sac_priority.py::test_single_active_consumer::test_highest_priority_standby_promoted",
+              "t/unit/transport/virtual/test_sac_priority.py::test_on_cancel_notify_chaining::test_chaining",
+              "t/unit/transport/virtual/test_sac_priority.py::test_registry_snapshot::test_snapshot_structure",
+              "t/unit/transport/virtual/test_sac_priority.py::test_promote_consumer::test_promote_fires_on_cancel_for_demoted",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_not_consuming_from_sac",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_is_active_on",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_sac_methods::test_active_consumer_tags",
+              "t/unit/transport/virtual/test_sac_priority.py::test_consumer_events::test_sac_demotion_events_logged"
+            ],
+            "relative_path": "grading/verifier.log",
+            "sha256": "8f64b13fe95736c7c8024490461e035b3cf5d653b55df37dbe26f41e4aa7aaca",
+            "undefined_symbols": []
+          }
+        ]
+      },
+      "fast_evidence": {
+        "adapter_record_sha256": "662d039aa047ec3c4757edb5319b6854488398167d95b941d6326375a8ca2ff5",
+        "cli_override_record_sha256": "34b7a5ff7ad32d54bbf3377d18d1e47022370c5d146b7ead111eebf7236baa89",
+        "request_archive_sha256": "ee76b4082ed0ef8bfb621fb96ea4e96aab197a0075c1f96c99c48e6163b6bf18"
+      },
+      "fresh_actor": true,
+      "generation_attempt": "0002",
+      "grading_attempt_count": 1,
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "last_grading_timeout_utc": null,
+      "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 32576,
+        "token_events": 20,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "native_status": "scored",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc",
+      "repeat": 3,
+      "reward": 0.0,
+      "service_tier": {
+        "actual_tier_known_for_every_request": true,
+        "captured_request_count": 20,
+        "expected_wire": "priority",
+        "native_cli_override_count": 1,
+        "reported_response_tiers": [
+          "default"
+        ],
+        "requested_config": "fast",
+        "response_tier_counts": {
+          "default": 20
+        },
+        "stock_wire_capture_available": true
+      },
+      "status": "scored",
+      "task": "deepswe_kombu-single-active-consumer-priority",
+      "unscored_reason": null,
+      "verifier_timeout_records": []
+    }
+  ],
+  "environment": {
+    "controller": "darwin/arm64",
+    "docker_engine": "Docker Desktop",
+    "emulation_backend": "unconfirmed",
+    "machine_id": "942a54372ed0022477ea0681f575a14a202673f6ef8aa009fc8cf53a0f4acdfe",
+    "project_and_verifier": "linux/amd64 Docker",
+    "recorded_docker_server_version": "29.5.3"
+  },
+  "excluded_generation_attempts": [
+    {
+      "arm": "adapt",
+      "generation_attempt": "0001",
+      "included_in_scored_denominator": false,
+      "reward": null,
+      "status": "quota",
+      "task": "deepswe_kombu-single-active-consumer-priority"
+    }
+  ],
+  "execution_order": "repeat, then Wazero/KCP/Kombu, then stock/ADAPT",
+  "execution_policy": {
+    "adaptive_maintainer": false,
+    "coding_allowance_seconds_per_draw": 3600,
+    "conditional_continue": "Final questions only; up to eight continuations within the same coding allowance.",
+    "full_specification_at_start": true,
+    "hidden_feature_tests_available_during_coding": false,
+    "testing_instruction": "Do not add or run tests unless the user asks you to test or verify implementation.",
+    "verifier": "Supplied project test scripts; no LLM judge used for these tasks."
+  },
+  "family": "DeepSWE",
+  "format": "swe-interact-repeated-subset-manifest-v1",
+  "limitations": [
+    "Three draws per task/arm; sampling seed and temperature unavailable.",
+    "All cases were previously studied by the host; earlier implementations and feedback were not supplied to fresh actors.",
+    "Data-structure pytest validation is skipped by the supplied build on macOS.",
+    "Fast may be served at the default tier; stock response-tier capture is unavailable.",
+    "Three fresh draws per task do not isolate causal mechanisms or establish context-retention benefit."
+  ],
+  "model_seed": null,
+  "owner": {
+    "id": "victor-p",
+    "name": "Victor Phisitkul"
+  },
+  "passing_artifacts": {
+    "current_batch_passes": 5,
+    "index_file": "passing-artifacts/index.json",
+    "index_sha256": "c4a1a42492044cc3e48a5d2380ff15052026f3da8ea8fe4669b369274bd72f31",
+    "previous_run_passes": 0
+  },
+  "planned_draws": 18,
+  "primary_campaign": false,
+  "privacy": "Portable export contains metadata, scores and hashes; no auth files, raw request bodies, private binaries or absolute host paths.",
+  "provenance": {
+    "codex_version": "0.159.0",
+    "compiled_runner_sha256": "96fb6d40ce455c428280639ca82e426f3f6a34454acd55bc30f360e516464373",
+    "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+    "endpoint_adapter_sha256": "d498628215b340c7c3c297b9393682cf9b14c93c6f0e413c79a9c9310dbf44b7",
+    "fast_delegate_sha256": "be12044c682ac071ca105f178514bc0a170984d350f78844bf4623e70519ef5a",
+    "fast_endpoint_sha256": "8722a49c72fc4eee405ec3a98e0a1b411f0ea7d15f3f2cd4e495bb6b691e0dfd",
+    "harness_sources": {
+      "campaign.py": "76552a092d7829dee47a8de2b62ec2ce4800c904a99d65b89879c8e90de5a09d",
+      "codex_continue.py": "ddbbbc256dd7d4c25e6c1478dc7b4e902ca380f905197176f8e2075977a9d723",
+      "provenance.py": "14f0f2853a18bc055bc9d85d34b45249aa4241237b15df574d6fde115ef8c3c8",
+      "review.py": "b4b716ad7dad1848b6ad5132f1465fb414022511c11709aacfce4ab9c7986186",
+      "run.py": "ffd37cfd233212fc856cf73bdc09db0b8dcb3b86e541b43b20f2918b644417d2",
+      "task_terminal.py": "c9b89ef24a3e7465679f1239e0580f10f46a4eeb2ed6d2f8f515cfe5138a0cbf"
+    },
+    "model_catalog_sha256": "a5e25107506f0934cb62144c093c72bf8c7fa5de1436f4aa02fe54769d789618",
+    "native_manifests": [
+      {
+        "path": "repeat-1/manifest.json",
+        "repeat": 1,
+        "sha256": "854c3ea60806ca42b4ee0fdf28acc778d15a030efcdfcb2264e652e4570e22f7"
+      },
+      {
+        "path": "repeat-2/manifest.json",
+        "repeat": 2,
+        "sha256": "854c3ea60806ca42b4ee0fdf28acc778d15a030efcdfcb2264e652e4570e22f7"
+      },
+      {
+        "path": "repeat-3/manifest.json",
+        "repeat": 3,
+        "sha256": "854c3ea60806ca42b4ee0fdf28acc778d15a030efcdfcb2264e652e4570e22f7"
+      }
+    ],
+    "release_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "runner_commit": "6f7ffd2b207de83f12e07b23a049532a15308539",
+    "source_audit_sha256": "476030c4d9da555eddb7f4d3656ba90c17dbbb99b3410a3a13d994bb2bb96c2f",
+    "source_plan_sha256": "59a1ff937ad8b801f7d06e407d4f1a29dfacf2ccfbae108bd1c9c3944552165a",
+    "tier_metadata_parser_sha256": "24689b5d06e971005078d2273c642df13eedaf984534a48ad57fe6a23ceb6a21"
+  },
+  "repeats_per_task_per_arm": 3,
+  "results": {
+    "by_arm": {
+      "adapt": {
+        "failed": 7,
+        "pass_rate": 0.2222222222222222,
+        "pass_rate_percent": 22.22222222222222,
+        "passed": 2,
+        "scored": 9,
+        "unscored": 0
+      },
+      "stock": {
+        "failed": 5,
+        "pass_rate": 0.375,
+        "pass_rate_percent": 37.5,
+        "passed": 3,
+        "scored": 8,
+        "unscored": 1
+      }
+    },
+    "by_task": [
+      {
+        "label": "Wazero",
+        "results": {
+          "adapt": {
+            "failed": 3,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 1,
+            "pass_rate": 0.6666666666666666,
+            "pass_rate_percent": 66.66666666666667,
+            "passed": 2,
+            "rewards_by_repeat": [
+              1.0,
+              0.0,
+              1.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          }
+        },
+        "task": "deepswe_wazero-multi-module-snapshots"
+      },
+      {
+        "label": "KCP",
+        "results": {
+          "adapt": {
+            "failed": 1,
+            "pass_rate": 0.6666666666666666,
+            "pass_rate_percent": 66.66666666666667,
+            "passed": 2,
+            "rewards_by_repeat": [
+              1.0,
+              0.0,
+              1.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 2,
+            "pass_rate": 0.3333333333333333,
+            "pass_rate_percent": 33.333333333333336,
+            "passed": 1,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          }
+        },
+        "task": "deepswe_kcp-go-multiplexed-kcp-streams"
+      },
+      {
+        "label": "Kombu",
+        "results": {
+          "adapt": {
+            "failed": 3,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scored": 3,
+            "unscored": 0
+          },
+          "stock": {
+            "failed": 2,
+            "pass_rate": 0.0,
+            "pass_rate_percent": 0.0,
+            "passed": 0,
+            "rewards_by_repeat": [
+              0.0,
+              0.0,
+              null
+            ],
+            "scored": 2,
+            "unscored": 1
+          }
+        },
+        "task": "deepswe_kombu-single-active-consumer-priority"
+      }
+    ],
+    "common_scored_pairs": {
+      "by_arm": {
+        "adapt": {
+          "failed": 6,
+          "pass_rate": 0.25,
+          "pass_rate_percent": 25.0,
+          "passed": 2,
+          "scored": 8,
+          "unscored": 0
+        },
+        "stock": {
+          "failed": 5,
+          "pass_rate": 0.375,
+          "pass_rate_percent": 37.5,
+          "passed": 3,
+          "scored": 8,
+          "unscored": 0
+        }
+      },
+      "pair_count": 8
+    }
+  },
+  "run_id": "victor-p-threecase-fast-requested-20261128",
+  "scope": "Independent repeated single-turn DeepSWE subset; separate from the primary 75-task campaign and earlier 25-task batch.",
+  "service_tier": {
+    "adapt_actual_response_tiers": [
+      "default"
+    ],
+    "expected_wire": "priority",
+    "note": "Fast requested explicitly. Response-reported tiers are preserved; priority service is not assumed.",
+    "requested_config": "fast",
+    "speedup_measured": false,
+    "stock_actual_served_tier": "unknown: shipped harness has no HTTP body capture"
+  },
+  "split": "singleturn",
+  "status": "closed_with_unscored_arms",
+  "task_order": [
+    "deepswe_wazero-multi-module-snapshots",
+    "deepswe_kcp-go-multiplexed-kcp-streams",
+    "deepswe_kombu-single-active-consumer-priority"
+  ],
+  "tasks": {
+    "deepswe_kcp-go-multiplexed-kcp-streams": {
+      "actor_prompt_sha256": "cbfedb6a72e2463836a0a5a95a803662b75d2e2538416c8cdd0628569d80d116",
+      "definition_sha256": {
+        "multiturn": "2c94fa7120b35f9f80644cb52cdeca3c794e7fec191d0ca7061a81149972f68c",
+        "singleturn": "51d7c77f3ec12e1a6acf484b56014dc0c2931c2a65f7b995f8f678a337daffb7"
+      },
+      "family": "DeepSWE",
+      "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+      "prompt_sha256": "4a6ca517cf7bf7ad349e492a116997e404bd28a7114b6f409afbc965793beea2"
+    },
+    "deepswe_kombu-single-active-consumer-priority": {
+      "actor_prompt_sha256": "c2cfe7cb454b9937c39f0ced0f655dd5c97b687a36ea859ec863127aa316a7bb",
+      "definition_sha256": {
+        "multiturn": "c69587c7b134861f8c9ffe450f5a680d0073d6e5633f628ef62de73c1c5ad2de",
+        "singleturn": "9adb5dba1f5781be2a376d0282d96b40a098fa07134e93d34261d266fcf446e5"
+      },
+      "family": "DeepSWE",
+      "image_id": "sha256:532b2458f9a85e47354912fda4c36ce47d1d1232f43a0ef6f35827e82a131a9e",
+      "prompt_sha256": "b5b29541383998df2dcc73e96536ee4a1100b1d346ba1d56b6633042455563bc"
+    },
+    "deepswe_wazero-multi-module-snapshots": {
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "definition_sha256": {
+        "multiturn": "ed9b13500af126a369d18a634b44180c00c5f36663b1810351acb10d783b7893",
+        "singleturn": "b0c66b4dffb612ed3d79c20c391684807b6dd74446698721a368f347a44de155"
+      },
+      "family": "DeepSWE",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "prompt_sha256": "af7bf8e8a26d855a499d1ead903d2c2805bb83178699a4119a74f1023026cd93"
+    }
+  },
+  "temperature": null,
+  "updated_utc": "2026-11-29T03:47:40.557484+00:00",
+  "verifier_controls": {
+    "fresh_controls_passed": true,
+    "known_good_expected_reward": 1,
+    "positive_control_source": "Earlier frozen Wazero stock patch, isolated from all new actor contexts.",
+    "untouched_expected_reward": 0
+  }
+}

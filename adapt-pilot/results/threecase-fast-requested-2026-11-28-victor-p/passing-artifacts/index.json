@@ -1,0 +1,90 @@
+{
+  "current_batch_passes": 5,
+  "current_batch_totals": {
+    "adapt": {
+      "passed": 2,
+      "scored": 9
+    },
+    "stock": {
+      "passed": 3,
+      "scored": 8
+    }
+  },
+  "entries": [
+    {
+      "arm": "stock",
+      "included_in_current_18_draws": true,
+      "label": "current-wazero-stock-repeat-1",
+      "patch_file": "current-wazero-stock-repeat-1/implementation.patch",
+      "patch_sha256": "d50ecc4789a360526af08adb6c1fdf8914e56bba98250a79f3fc383b08fb7b38",
+      "repeat": 1,
+      "reward": 1,
+      "scope": "current_repeat_batch",
+      "source_experiment": "swe-threecase-fast-20261128",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "verifier_summary_file": "current-wazero-stock-repeat-1/verifier-summary.json",
+      "verifier_summary_sha256": "f6413fb512c698c194951ef1f9212abf8d84ac2e0071099b9ccdcb0a56a31cc2"
+    },
+    {
+      "arm": "adapt",
+      "included_in_current_18_draws": true,
+      "label": "current-kcp-adapt-repeat-1",
+      "patch_file": "current-kcp-adapt-repeat-1/implementation.patch",
+      "patch_sha256": "83ff2900725bf9ce6f33f0be901fea40dd15a688be0d0339157df303c8bf055f",
+      "repeat": 1,
+      "reward": 1,
+      "scope": "current_repeat_batch",
+      "source_experiment": "swe-threecase-fast-20261128",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "verifier_summary_file": "current-kcp-adapt-repeat-1/verifier-summary.json",
+      "verifier_summary_sha256": "6efd5f16350b513a7305426e2d48944100eab21b20e90eb2027beef37803b637"
+    },
+    {
+      "arm": "stock",
+      "included_in_current_18_draws": true,
+      "label": "current-wazero-stock-repeat-3",
+      "patch_file": "current-wazero-stock-repeat-3/implementation.patch",
+      "patch_sha256": "1a01a95d5e56eb2d36cb097448d8b00163eefdbb5f8ad46965d10290516b83ca",
+      "repeat": 3,
+      "reward": 1,
+      "scope": "current_repeat_batch",
+      "source_experiment": "swe-threecase-fast-20261128",
+      "task": "deepswe_wazero-multi-module-snapshots",
+      "verifier_summary_file": "current-wazero-stock-repeat-3/verifier-summary.json",
+      "verifier_summary_sha256": "bcd2b48ee67cfa8d316161ff4372430850d9728dedeb00f67ee3192d1e3add29"
+    },
+    {
+      "arm": "stock",
+      "included_in_current_18_draws": true,
+      "label": "current-kcp-stock-repeat-3",
+      "patch_file": "current-kcp-stock-repeat-3/implementation.patch",
+      "patch_sha256": "39e50f8be173b590e71567bd6c82ccc7ab0634c2ee8f2a9f0c5bbbe4add5286e",
+      "repeat": 3,
+      "reward": 1,
+      "scope": "current_repeat_batch",
+      "source_experiment": "swe-threecase-fast-20261128",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "verifier_summary_file": "current-kcp-stock-repeat-3/verifier-summary.json",
+      "verifier_summary_sha256": "67f3e67147d637f6479581e10e51b71c82f1cff31315a2aac0dfb177f4d97939"
+    },
+    {
+      "arm": "adapt",
+      "included_in_current_18_draws": true,
+      "label": "current-kcp-adapt-repeat-3",
+      "patch_file": "current-kcp-adapt-repeat-3/implementation.patch",
+      "patch_sha256": "d5f1a7b45dd8dcae74e5822f9c47dc910487af4c6f5983dfd18a3e89316b8b97",
+      "repeat": 3,
+      "reward": 1,
+      "scope": "current_repeat_batch",
+      "source_experiment": "swe-threecase-fast-20261128",
+      "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+      "verifier_summary_file": "current-kcp-adapt-repeat-3/verifier-summary.json",
+      "verifier_summary_sha256": "56e59b484f511df34068fdd5640d4ab5ccee5c08503758d686f33d7cacb8cb27"
+    }
+  ],
+  "exported_utc": "2026-11-29T03:47:40.526752+00:00",
+  "format": "swe-interact-passing-artifacts-v1",
+  "note": "Only verified passes from the new Fast-requested 18-draw cohort. Earlier cohorts remain separate.",
+  "previous_run_passes": 0,
+  "total_available_verified_pass_artifacts": 5
+}

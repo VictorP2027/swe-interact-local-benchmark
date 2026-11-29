@@ -14,6 +14,7 @@ The assessment includes documented native-runtime fallbacks, recovered artifacts
 
 ## Contents
 
+- [Nov 28 three-case Fast-requested stock/ADAPT rerun](adapt-pilot/results/threecase-fast-requested-2026-11-28-victor-p/README.md): **18 coding draws; 17 scored, 1 unscored; stock 3/8, ADAPT 2/9**. GPT-6 Luna / medium; requested tier and actual-tier evidence recorded separately. [Status](adapt-pilot/results/threecase-fast-requested-2026-11-28-victor-p/status.json) · [Manifest](adapt-pilot/results/threecase-fast-requested-2026-11-28-victor-p/manifest.json).
 - [Three-case Fast-requested stock/ADAPT rerun](adapt-pilot/results/threecase-fast-requested-2026-11-27-victor-p/README.md): **18 scored outcomes; stock 1/9, ADAPT 4/9**. GPT-6 Luna / medium; requested tier and actual-tier evidence recorded separately. [Status](adapt-pilot/results/threecase-fast-requested-2026-11-27-victor-p/status.json) · [Manifest](adapt-pilot/results/threecase-fast-requested-2026-11-27-victor-p/manifest.json).
 - [Three-case stock/ADAPT repeats](adapt-pilot/results/threecase-repeat-2026-11-24-victor-p/README.md): **18 scored outcomes; stock 0/9, ADAPT 2/9**. This is a separate experiment. [Status](adapt-pilot/results/threecase-repeat-2026-11-24-victor-p/status.json) · [Manifest](adapt-pilot/results/threecase-repeat-2026-11-24-victor-p/manifest.json).
 - [All 75 task outcomes](results/README.md) and [machine-readable summary](results/summary.json).

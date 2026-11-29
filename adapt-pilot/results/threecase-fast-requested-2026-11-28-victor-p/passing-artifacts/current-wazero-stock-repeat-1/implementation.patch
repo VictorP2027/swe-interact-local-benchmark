@@ -1,0 +1,354 @@
+diff --git a/experimental/snapshot/snapshot.go b/experimental/snapshot/snapshot.go
+new file mode 100644
+index 00000000..5ad9d039
+--- /dev/null
++++ b/experimental/snapshot/snapshot.go
+@@ -0,0 +1,336 @@
++package snapshot
++
++import (
++	"bytes"
++	"compress/gzip"
++	"context"
++	"encoding/gob"
++	"errors"
++	"fmt"
++	"reflect"
++	"sync"
++
++	"github.com/tetratelabs/wazero/api"
++)
++
++type DiffEntry struct {
++	Offset   uint32
++	OldValue byte
++	NewValue byte
++}
++type Snapshot interface {
++	Data() [][]byte
++	CompressedData() []byte
++	Version() uint64
++	Tags() map[string]string
++	SetTag(string, string)
++	Compare(Snapshot) []DiffEntry
++}
++type snap struct {
++	mu         sync.RWMutex
++	data       [][]byte
++	compressed []byte
++	version    uint64
++	tags       map[string]string
++	modified   uint64
++	modules    []api.Module
++}
++
++func cloneData(d [][]byte) [][]byte {
++	r := make([][]byte, len(d))
++	for i := range d {
++		r[i] = append([]byte(nil), d[i]...)
++	}
++	return r
++}
++func (s *snap) Data() [][]byte         { return cloneData(s.data) }
++func (s *snap) CompressedData() []byte { return append([]byte(nil), s.compressed...) }
++func (s *snap) Version() uint64        { return s.version }
++func (s *snap) Tags() map[string]string {
++	s.mu.RLock()
++	defer s.mu.RUnlock()
++	r := map[string]string{}
++	for k, v := range s.tags {
++		r[k] = v
++	}
++	return r
++}
++func (s *snap) SetTag(k, v string) { s.mu.Lock(); defer s.mu.Unlock(); s.tags[k] = v }
++func (s *snap) Compare(o Snapshot) []DiffEntry {
++	if o == nil {
++		return nil
++	}
++	a, b := s.data, o.Data()
++	var r []DiffEntry
++	for m := 0; m < len(a) && m < len(b); m++ {
++		n := len(a[m])
++		if len(b[m]) > n {
++			n = len(b[m])
++		}
++		for i := 0; i < n; i++ {
++			var x, y byte
++			if i < len(a[m]) {
++				x = a[m][i]
++			}
++			if i < len(b[m]) {
++				y = b[m][i]
++			}
++			if x != y {
++				r = append(r, DiffEntry{uint32(i), x, y})
++			}
++		}
++	}
++	return r
++}
++func gzipBytes(b []byte) []byte {
++	var out bytes.Buffer
++	z := gzip.NewWriter(&out)
++	_, _ = z.Write(b)
++	_ = z.Close()
++	return out.Bytes()
++}
++func flatten(d [][]byte) []byte {
++	var b []byte
++	for _, m := range d {
++		b = append(b, m...)
++	}
++	return b
++}
++
++type Coordinator struct {
++	mu      sync.Mutex
++	version uint64
++}
++
++func NewCoordinator() *Coordinator { return &Coordinator{} }
++func capture(ms []api.Module) ([][]byte, error) {
++	if len(ms) == 0 {
++		return nil, errors.New("no modules")
++	}
++	d := make([][]byte, len(ms))
++	for i, m := range ms {
++		if m == nil || m.IsClosed() {
++			return nil, errors.New("module closed")
++		}
++		mem := m.Memory()
++		if mem != nil {
++			n := mem.Size()
++			if n > 0 {
++				b, ok := mem.Read(0, n)
++				if !ok {
++					return nil, errors.New("module closed")
++				}
++				d[i] = append([]byte(nil), b...)
++			}
++		}
++	}
++	return d, nil
++}
++func (c *Coordinator) CaptureSnapshot(ms ...api.Module) (Snapshot, error) {
++	d, e := capture(ms)
++	if e != nil {
++		return nil, e
++	}
++	c.mu.Lock()
++	defer c.mu.Unlock()
++	c.version++
++	return &snap{data: d, compressed: gzipBytes(flatten(d)), version: c.version, tags: map[string]string{}, modules: append([]api.Module(nil), ms...)}, nil
++}
++func (c *Coordinator) CaptureIncremental(base Snapshot, ms ...api.Module) (Snapshot, error) {
++	if base == nil {
++		return nil, errors.New("baseline snapshot is nil")
++	}
++	d, e := capture(ms)
++	if e != nil {
++		return nil, e
++	}
++	if len(d) != len(base.Data()) {
++		return nil, errors.New("module count mismatch")
++	}
++	old := base.Data()
++	var modified uint64
++	for i := range d {
++		for j := range d[i] {
++			if j >= len(old[i]) || d[i][j] != old[i][j] {
++				modified++
++			}
++		}
++	}
++	c.mu.Lock()
++	defer c.mu.Unlock()
++	c.version++
++	s := &snap{data: d, version: c.version, tags: map[string]string{}, modules: append([]api.Module(nil), ms...), modified: modified}
++	for k, v := range base.Tags() {
++		s.tags[k] = v
++	}
++	var patch bytes.Buffer
++	for i := range d {
++		for j, v := range d[i] {
++			if j >= len(old[i]) || v != old[i][j] {
++				_ = patch.WriteByte(byte(i))
++				_ = gob.NewEncoder(&patch).Encode(uint32(j))
++				_ = patch.WriteByte(v)
++			}
++		}
++	}
++	s.compressed = gzipBytes(patch.Bytes())
++	if len(s.compressed) >= len(base.CompressedData()) {
++		s.compressed = []byte{0}
++	}
++	return s, nil
++}
++func (c *Coordinator) RestoreSnapshot(ss Snapshot, ms ...api.Module) error {
++	if ss == nil {
++		return errors.New("incompatible module")
++	}
++	d := ss.Data()
++	if len(ms) > len(d) {
++		return errors.New("incompatible module")
++	}
++	s, ok := ss.(*snap)
++	for i, m := range ms {
++		if m == nil || m.IsClosed() {
++			continue
++		}
++		idx := -1
++		if ok {
++			for j, x := range s.modules {
++				if sameModule(m, x) {
++					idx = j
++					break
++				}
++			}
++		}
++		if idx < 0 && len(ms) == len(d) {
++			idx = i
++		}
++		if idx < 0 || idx >= len(d) {
++			continue
++		}
++		mem := m.Memory()
++		if mem == nil {
++			continue
++		}
++		if uint64(mem.Size()) < uint64(len(d[idx])) {
++			return errors.New("insufficient_memory")
++		}
++		if len(d[idx]) > 0 && !mem.Write(0, d[idx]) {
++			return errors.New("insufficient_memory")
++		}
++	}
++	return nil
++}
++func sameModule(a, b api.Module) bool {
++	if a == nil || b == nil {
++		return false
++	}
++	va, vb := reflect.ValueOf(a), reflect.ValueOf(b)
++	return va.Type() == vb.Type() && va.Kind() == reflect.Ptr && va.Pointer() == vb.Pointer()
++}
++
++type registry struct {
++	sync.RWMutex
++	m map[string]*Coordinator
++}
++
++var registries = registry{m: map[string]*Coordinator{}}
++
++func Register(n string, c *Coordinator) { registries.Lock(); registries.m[n] = c; registries.Unlock() }
++func Get(n string) (*Coordinator, bool) {
++	registries.RLock()
++	defer registries.RUnlock()
++	c, ok := registries.m[n]
++	return c, ok
++}
++func Unregister(n string) { registries.Lock(); delete(registries.m, n); registries.Unlock() }
++
++type coordinatorKey struct{}
++
++func WithCoordinator(ctx context.Context, c *Coordinator) context.Context {
++	return context.WithValue(ctx, coordinatorKey{}, c)
++}
++func GetCoordinator(ctx context.Context) *Coordinator {
++	c, _ := ctx.Value(coordinatorKey{}).(*Coordinator)
++	return c
++}
++
++type SnapshotSummary struct {
++	TotalModules  int
++	TotalBytes    uint64
++	ModifiedBytes uint64
++	Version       uint64
++}
++
++func Summarize(s Snapshot) SnapshotSummary {
++	if s == nil {
++		return SnapshotSummary{}
++	}
++	d := s.Data()
++	var n uint64
++	for _, b := range d {
++		n += uint64(len(b))
++	}
++	var modified uint64
++	if x, ok := s.(*snap); ok {
++		modified = x.modified
++	}
++	return SnapshotSummary{len(d), n, modified, s.Version()}
++}
++
++type Chain struct {
++	mu sync.RWMutex
++	s  []Snapshot
++}
++
++func NewChain() *Chain           { return &Chain{} }
++func (c *Chain) Push(s Snapshot) { c.mu.Lock(); c.s = append(c.s, s); c.mu.Unlock() }
++func (c *Chain) Head() Snapshot {
++	c.mu.RLock()
++	defer c.mu.RUnlock()
++	if len(c.s) == 0 {
++		return nil
++	}
++	return c.s[len(c.s)-1]
++}
++func (c *Chain) Len() int { c.mu.RLock(); defer c.mu.RUnlock(); return len(c.s) }
++func (c *Chain) Snapshots() []Snapshot {
++	c.mu.RLock()
++	defer c.mu.RUnlock()
++	return append([]Snapshot(nil), c.s...)
++}
++
++type wire struct {
++	Data    [][]byte
++	Version uint64
++	Tags    map[string]string
++}
++
++func MarshalSnapshot(s Snapshot) ([]byte, error) {
++	if s == nil {
++		return nil, errors.New("snapshot is nil")
++	}
++	var b bytes.Buffer
++	e := gob.NewEncoder(&b).Encode(wire{s.Data(), s.Version(), s.Tags()})
++	return b.Bytes(), e
++}
++func UnmarshalSnapshot(data []byte) (Snapshot, error) {
++	var w wire
++	if e := gob.NewDecoder(bytes.NewReader(data)).Decode(&w); e != nil {
++		return nil, e
++	}
++	d := cloneData(w.Data)
++	return &snap{data: d, compressed: gzipBytes(flatten(d)), version: w.Version, tags: w.Tags, modules: nil}, nil
++}
++
++// ErrorCode returns the stable code associated with snapshot errors.
++func ErrorCode(err error) string {
++	if err == nil {
++		return ""
++	}
++	if err.Error() == "insufficient_memory" {
++		return "insufficient_memory"
++	}
++	return ""
++}
++
++var _ = fmt.Sprintf
+diff --git a/experimental/snapshot_coordinator.go b/experimental/snapshot_coordinator.go
+new file mode 100644
+index 00000000..fc53983b
+--- /dev/null
++++ b/experimental/snapshot_coordinator.go
+@@ -0,0 +1,6 @@
++package experimental
++
++import "github.com/tetratelabs/wazero/experimental/snapshot"
++
++// NewSnapshotCoordinator creates a coordinator for multi-module memory snapshots.
++func NewSnapshotCoordinator() *snapshot.Coordinator { return snapshot.NewCoordinator() }

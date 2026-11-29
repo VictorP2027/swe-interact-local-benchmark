@@ -1,0 +1,22 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "CASE_STUDY.md": "bb80d3bed182863c00e0057702201ad44c9285404376170e6b6a58444bf12ea9",
+    "README.md": "d28dbf2d923546c2998100fcae011ede509767e0ee93ec61500865c691342d69",
+    "manifest.json": "ffba14b738b9ecf6e85199e02122f8d9c2cb64a98df98592934b6dd5d92b4d5c",
+    "passing-artifacts/CHECKSUMS.json": "b623811c43b2b1b5f096ca3c02dc1bf62e0a0bc1d0998b260ddb36a2c03830e5",
+    "passing-artifacts/README.md": "c840cad4397351155364717a9077ca7b6ce3152d081d11104416b9bf920a0930",
+    "passing-artifacts/current-kcp-adapt-repeat-1/implementation.patch": "83ff2900725bf9ce6f33f0be901fea40dd15a688be0d0339157df303c8bf055f",
+    "passing-artifacts/current-kcp-adapt-repeat-1/verifier-summary.json": "6efd5f16350b513a7305426e2d48944100eab21b20e90eb2027beef37803b637",
+    "passing-artifacts/current-kcp-adapt-repeat-3/implementation.patch": "d5f1a7b45dd8dcae74e5822f9c47dc910487af4c6f5983dfd18a3e89316b8b97",
+    "passing-artifacts/current-kcp-adapt-repeat-3/verifier-summary.json": "56e59b484f511df34068fdd5640d4ab5ccee5c08503758d686f33d7cacb8cb27",
+    "passing-artifacts/current-kcp-stock-repeat-3/implementation.patch": "39e50f8be173b590e71567bd6c82ccc7ab0634c2ee8f2a9f0c5bbbe4add5286e",
+    "passing-artifacts/current-kcp-stock-repeat-3/verifier-summary.json": "67f3e67147d637f6479581e10e51b71c82f1cff31315a2aac0dfb177f4d97939",
+    "passing-artifacts/current-wazero-stock-repeat-1/implementation.patch": "d50ecc4789a360526af08adb6c1fdf8914e56bba98250a79f3fc383b08fb7b38",
+    "passing-artifacts/current-wazero-stock-repeat-1/verifier-summary.json": "f6413fb512c698c194951ef1f9212abf8d84ac2e0071099b9ccdcb0a56a31cc2",
+    "passing-artifacts/current-wazero-stock-repeat-3/implementation.patch": "1a01a95d5e56eb2d36cb097448d8b00163eefdbb5f8ad46965d10290516b83ca",
+    "passing-artifacts/current-wazero-stock-repeat-3/verifier-summary.json": "bcd2b48ee67cfa8d316161ff4372430850d9728dedeb00f67ee3192d1e3add29",
+    "passing-artifacts/index.json": "c4a1a42492044cc3e48a5d2380ff15052026f3da8ea8fe4669b369274bd72f31",
+    "status.json": "4d7d07cfce9ef0128b70f4a06b2f8bbf71f66e92605f29bad8e5b468d8a82a51"
+  }
+}
