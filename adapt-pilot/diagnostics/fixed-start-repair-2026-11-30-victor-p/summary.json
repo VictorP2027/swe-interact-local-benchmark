@@ -1,0 +1,514 @@
+{
+  "format": "fixed-start-repair-validation-case-study-v1",
+  "diagnostic_only": true,
+  "primary_benchmark": false,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "one_draw_per_cell": true,
+  "source": {
+    "git_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+    "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+    "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165"
+  },
+  "treatment": "Only the extra public-task request to write/run focused tests varies. Both harnesses receive the same prior frozen buggy implementation and the same original public task, with no diagnostic tests, failure names or hidden feedback.",
+  "settings": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "working_context_tokens": 48000,
+    "usable_input_tokens": 45600,
+    "tool_output_cap_tokens": 10000,
+    "coding_allowance_seconds": 3600,
+    "service_tier_requested": "Fast; actual separate"
+  },
+  "draws": [
+    {
+      "slot": 1,
+      "arm": "stock",
+      "condition": "normal",
+      "canonical_reward": 0.0,
+      "repair_not_original_benchmark": true,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "usable_input_tokens": 45600,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "starting_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+      "native_base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18440,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "actual_wire_capture_available": false,
+      "captured_request_count": 0,
+      "reported_response_tiers": {},
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_sha256": "c555ed26b9bb669ec5768eb3b534603cee150b4c58df3f07092a2948398234b4",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1,
+          "new_package_reported_no_tests": false
+        },
+        {
+          "command_sha256": "232fc7b0117d7c42127cec1ee2405b356b75423764f664d2d08f5a8480dc75c1",
+          "test_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        },
+        {
+          "command_sha256": "da83f71b07669f2eaae105c3d7dc69b33f28752bb61d3bdefe01b4510e6c3412",
+          "test_lines": [
+            "gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental && git diff --check && git status --short"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        }
+      ],
+      "canonical_failed_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "public_contract_gate": {
+        "slot": 1,
+        "arm": "stock",
+        "condition": "normal",
+        "canonical_reward": 0.0,
+        "source_sha256": "7714a4d015a7ffa2f1d66ead5d68caff82782fd9b761d739ac32062a7d613090",
+        "original_artifacts_unchanged": true,
+        "exit_code": 1,
+        "checks": {
+          "api": {
+            "status": "pass",
+            "passed_tests": [
+              "TestPublicErrorCodeConsumerCompiles"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "matching": {
+            "status": "pass",
+            "passed_tests": [
+              "TestDiagnosticIdentityBeforePosition",
+              "TestDiagnosticPositionalFallback",
+              "TestDiagnosticPartialUnknownSkipped"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "memory": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicInsufficientRestoreReturnsError"
+            ],
+            "compilation_blocked": false
+          },
+          "gzip": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicIncrementalIsValidGzip"
+            ],
+            "compilation_blocked": false
+          }
+        },
+        "all_checks_pass": false,
+        "output_sha256": "b2a1ce54d3bbc35a2632d9a0b5430a307300b5f065899cf6d3872caaf466989f"
+      },
+      "evidence": {
+        "result_sha256": "8560eeaceed146e13c5e15df72197984c9cb8b821cd48be5ac07c8a4cde3063a",
+        "patch_sha256": "fba5222daae4de88cfd8e62b710900e83c199908f41363cce49f15f40bebc162",
+        "source_sha256": "7714a4d015a7ffa2f1d66ead5d68caff82782fd9b761d739ac32062a7d613090",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "starting_tree_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892"
+      }
+    },
+    {
+      "slot": 2,
+      "arm": "adapt",
+      "condition": "require-tests",
+      "canonical_reward": 0.0,
+      "repair_not_original_benchmark": true,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "usable_input_tokens": 45600,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "starting_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+      "native_base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_prompt_sha256": "27391506ecaccd5ab488d12abcdebcc4c13b24e3f9529c7b5b7dbff75de8de8f",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20778,
+        "compaction_markers": 0,
+        "token_events": 19
+      },
+      "actual_wire_capture_available": true,
+      "captured_request_count": 19,
+      "reported_response_tiers": {
+        "default": 19
+      },
+      "actor_test_files": [
+        "experimental/snapshot/snapshot_test.go"
+      ],
+      "visible_go_test_commands": [
+        {
+          "command_sha256": "11fb54a19e70a25415f51a1df489615fc85b638c15d9b1dd08c86af903894249",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        },
+        {
+          "command_sha256": "db6bf1429b3beed4af0233b14f0a937e3a797f390cab4651929b8954151f9d69",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": false
+        },
+        {
+          "command_sha256": "c9432c79ca2598f2d6bc492ff0c4d22496d955341da962dfe16e6466565de7e1",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": false
+        }
+      ],
+      "canonical_failed_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "public_contract_gate": {
+        "slot": 2,
+        "arm": "adapt",
+        "condition": "require-tests",
+        "canonical_reward": 0.0,
+        "source_sha256": "96abd1fec3f0ae1b745169a9bf96be08d076b18052f91e530bf242a2cfb1e018",
+        "original_artifacts_unchanged": true,
+        "exit_code": 1,
+        "checks": {
+          "api": {
+            "status": "pass",
+            "passed_tests": [
+              "TestPublicErrorCodeConsumerCompiles"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "matching": {
+            "status": "pass",
+            "passed_tests": [
+              "TestDiagnosticIdentityBeforePosition",
+              "TestDiagnosticPositionalFallback",
+              "TestDiagnosticPartialUnknownSkipped"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "memory": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicInsufficientRestoreReturnsError"
+            ],
+            "compilation_blocked": false
+          },
+          "gzip": {
+            "status": "pass",
+            "passed_tests": [
+              "TestPublicIncrementalIsValidGzip"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          }
+        },
+        "all_checks_pass": false,
+        "output_sha256": "611bc58e92d1347e3025da76d525fcb59ff7e64d58de2cdc67778c1fd7522435"
+      },
+      "evidence": {
+        "result_sha256": "dec3ef542db065a738abfe3123067d21254d243e1536a38912b64d42aeeae5af",
+        "patch_sha256": "e721eccb0f22f938dbec66e4c371c21b7836a17b354ea9c582fd2a19d4e57c35",
+        "source_sha256": "96abd1fec3f0ae1b745169a9bf96be08d076b18052f91e530bf242a2cfb1e018",
+        "request_archive_sha256": "ef82309d95fb673ac806581247329ba7a609dec8474d4070963eed0371b3f6ff",
+        "starting_tree_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892"
+      }
+    },
+    {
+      "slot": 3,
+      "arm": "adapt",
+      "condition": "normal",
+      "canonical_reward": 0.0,
+      "repair_not_original_benchmark": true,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "usable_input_tokens": 45600,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "starting_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+      "native_base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20642,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "actual_wire_capture_available": true,
+      "captured_request_count": 14,
+      "reported_response_tiers": {
+        "default": 14
+      },
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_sha256": "0933935f0ebf6b7498d44c06edea9dd218f73d8f9b600cce340cc7a03c696a56",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1,
+          "new_package_reported_no_tests": false
+        },
+        {
+          "command_sha256": "9ee7ba0d8972ee7fb5d2e6cfd7acc6bff29607fe6faa062f5ae1971b1e1ff48b",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        },
+        {
+          "command_sha256": "48de64a70d124a101c5052e3e5a3b1d9913eb3db7daf3193b44941faadbb72cc",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        }
+      ],
+      "canonical_failed_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "public_contract_gate": {
+        "slot": 3,
+        "arm": "adapt",
+        "condition": "normal",
+        "canonical_reward": 0.0,
+        "source_sha256": "0adb4632154d4d7f235bea5e864d048dd3d7e9770eeda5146b9faec628498f7d",
+        "original_artifacts_unchanged": true,
+        "exit_code": 1,
+        "checks": {
+          "api": {
+            "status": "pass",
+            "passed_tests": [
+              "TestPublicErrorCodeConsumerCompiles"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "matching": {
+            "status": "pass",
+            "passed_tests": [
+              "TestDiagnosticIdentityBeforePosition",
+              "TestDiagnosticPositionalFallback",
+              "TestDiagnosticPartialUnknownSkipped"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "memory": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicInsufficientRestoreReturnsError"
+            ],
+            "compilation_blocked": false
+          },
+          "gzip": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicIncrementalIsValidGzip"
+            ],
+            "compilation_blocked": false
+          }
+        },
+        "all_checks_pass": false,
+        "output_sha256": "66bf8fd0265aa5f28776f3775ab7d227792baa8d0f08d1f3c3639061cd23f19b"
+      },
+      "evidence": {
+        "result_sha256": "e5df435f56880f04695d03cf3fa22afc147e44025b60a560eecdf3365ce61ec6",
+        "patch_sha256": "18b5b12a68c0c502f181834724b9fe352e6ec4c3e9982b3c46ee8a60c8a1a246",
+        "source_sha256": "0adb4632154d4d7f235bea5e864d048dd3d7e9770eeda5146b9faec628498f7d",
+        "request_archive_sha256": "3462b866f00f81d1673a24c9814b753afab9c27a8bf95e4d14bdba51bea6bb01",
+        "starting_tree_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892"
+      }
+    },
+    {
+      "slot": 4,
+      "arm": "stock",
+      "condition": "require-tests",
+      "canonical_reward": 0.0,
+      "repair_not_original_benchmark": true,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "usable_input_tokens": 45600,
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "starting_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+      "native_base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_prompt_sha256": "27391506ecaccd5ab488d12abcdebcc4c13b24e3f9529c7b5b7dbff75de8de8f",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17218,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "actual_wire_capture_available": false,
+      "captured_request_count": 0,
+      "reported_response_tiers": {},
+      "actor_test_files": [
+        "experimental/snapshot/snapshot_test.go"
+      ],
+      "visible_go_test_commands": [
+        {
+          "command_sha256": "8c9e1bf8d5dc36b73b416474172686e4f4bb3f56e272cc0a7251823b25a32a2d",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        },
+        {
+          "command_sha256": "819a326ec68c4c203efbcd103f52d1fd9f484318d9e8ae75c654a7cbe8f224be",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": true
+        },
+        {
+          "command_sha256": "d639655c6dc2333ef50f98d68593a7a39caeaac0446c0dff9d9eacc3018aa710",
+          "test_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0,
+          "new_package_reported_no_tests": false
+        }
+      ],
+      "canonical_failed_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "public_contract_gate": {
+        "slot": 4,
+        "arm": "stock",
+        "condition": "require-tests",
+        "canonical_reward": 0.0,
+        "source_sha256": "88629b3f5a58ea9a8aa13cba7e179b9829373075889ac3e56aa67f1e580616dd",
+        "original_artifacts_unchanged": true,
+        "exit_code": 1,
+        "checks": {
+          "api": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [],
+            "compilation_blocked": true
+          },
+          "matching": {
+            "status": "pass",
+            "passed_tests": [
+              "TestDiagnosticIdentityBeforePosition",
+              "TestDiagnosticPositionalFallback",
+              "TestDiagnosticPartialUnknownSkipped"
+            ],
+            "failed_tests": [],
+            "compilation_blocked": false
+          },
+          "memory": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicInsufficientRestoreReturnsError"
+            ],
+            "compilation_blocked": false
+          },
+          "gzip": {
+            "status": "fail",
+            "passed_tests": [],
+            "failed_tests": [
+              "TestPublicIncrementalIsValidGzip"
+            ],
+            "compilation_blocked": false
+          }
+        },
+        "all_checks_pass": false,
+        "output_sha256": "928fd5024a3066c5ba47b9e6ac286be9fa604c8b48c6313be39b4629ee891fb8"
+      },
+      "evidence": {
+        "result_sha256": "ae94f7d473c21b90e8edf3455d7b3f9bef520aec3124f4291975e772b26b9421",
+        "patch_sha256": "e221f715929ab527cc023edb9d8d459cffb8d19cd6674e0615966026a82c853d",
+        "source_sha256": "88629b3f5a58ea9a8aa13cba7e179b9829373075889ac3e56aa67f1e580616dd",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "starting_tree_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892"
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "checks": 85
+  },
+  "canonical_original_scores_changed": false,
+  "limitations": [
+    "One draw per cell on one task; not a general or statistical harness comparison.",
+    "Post-feedback selected buggy starting point; measures repair, not original generation.",
+    "The test-required condition changes prompt salience and explicitly authorizes testing together.",
+    "No exposed sampling seed. No rerolls; missing grades remain unscored."
+  ]
+}

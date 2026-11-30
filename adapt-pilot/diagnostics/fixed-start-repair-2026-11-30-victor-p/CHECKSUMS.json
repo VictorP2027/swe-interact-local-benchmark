@@ -1,0 +1,20 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "diagnostics/required-memory/summary.json": "62a791c55d64699ff74b3e336f84b9a11ea25bc116aaea5ba02d392188b80007",
+    "diagnostics/required-memory/return-error.patch": "26159cccecd6ec5ea9dc0ed1a596529145c442844b394ec272a40fdf8975a640",
+    "summary.json": "56cfeec79fc251f7dd68cb99f4e33cffb42faf21a6fc585f1e2f1461489d1ef9",
+    "README.md": "1250741e02ccfe4662a9964f28e4fc4f6e935539c2e8ea0da4ac47d4c98ff709",
+    "CASE.md": "3b5db2ac55aa87a07993030f895fbfb2ec41bbc70f93c99cca0466d62cf60728",
+    "public-contract-gate/summary.json": "ecd7efb0d0e025bca3e5aa37b19c22c661fec5201c534d2ab7822077a7c2b187",
+    "public-contract-gate/sources/api.go.txt": "ae2ca33e85e4116101915ee843c4cc8ed0397c28e8dd91f92ec90f336300490b",
+    "public-contract-gate/sources/matching.go.txt": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "public-contract-gate/sources/memory.go.txt": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "public-contract-gate/sources/gzip.go.txt": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6",
+    "patches/starting-implementation.patch": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+    "patches/draw-01.patch": "fba5222daae4de88cfd8e62b710900e83c199908f41363cce49f15f40bebc162",
+    "patches/draw-02.patch": "e721eccb0f22f938dbec66e4c371c21b7836a17b354ea9c582fd2a19d4e57c35",
+    "patches/draw-03.patch": "18b5b12a68c0c502f181834724b9fe352e6ec4c3e9982b3c46ee8a60c8a1a246",
+    "patches/draw-04.patch": "e221f715929ab527cc023edb9d8d459cffb8d19cd6674e0615966026a82c853d"
+  }
+}

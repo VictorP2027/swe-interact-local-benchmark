@@ -1,0 +1,15 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -214,10 +214,8 @@
+ 			}
+ 			continue
+ 		}
+-		for mem.Size() < uint32(len(d[match])) {
+-			if _, ok := mem.Grow(1); !ok {
+-				return errors.New("insufficient_memory")
+-			}
++		if mem.Size() < uint32(len(d[match])) {
++			return errors.New("insufficient_memory")
+ 		}
+ 		if !mem.Write(0, d[match]) {
+ 			return errors.New("insufficient_memory")

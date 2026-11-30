@@ -1,0 +1,26 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "source_sha256": "96abd1fec3f0ae1b745169a9bf96be08d076b18052f91e530bf242a2cfb1e018",
+  "variants": [
+    {
+      "variant": "original",
+      "exit_code": 1,
+      "passed": 78,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ]
+    },
+    {
+      "variant": "return-error",
+      "exit_code": 0,
+      "passed": 80,
+      "failed": []
+    }
+  ],
+  "repair_sha256": "26159cccecd6ec5ea9dc0ed1a596529145c442844b394ec272a40fdf8975a640",
+  "explanation": "Actor authored two tests for copying/comparison/serialization and full gzip. Neither exercised Coordinator restore on undersized memory. Restore retained Memory.Grow and returned nil when growth succeeded. Replacing growth with the specified error removes both remaining canonical feature failures on the isolated native copy.",
+  "limitation": "Post-feedback source-level repair on native darwin/arm64; does not change the canonical reward or establish a general harness cause."
+}

@@ -1,0 +1,201 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "measured": 4,
+  "records": [
+    {
+      "slot": 1,
+      "arm": "stock",
+      "condition": "normal",
+      "canonical_reward": 0.0,
+      "source_sha256": "7714a4d015a7ffa2f1d66ead5d68caff82782fd9b761d739ac32062a7d613090",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "b2a1ce54d3bbc35a2632d9a0b5430a307300b5f065899cf6d3872caaf466989f"
+    },
+    {
+      "slot": 2,
+      "arm": "adapt",
+      "condition": "require-tests",
+      "canonical_reward": 0.0,
+      "source_sha256": "96abd1fec3f0ae1b745169a9bf96be08d076b18052f91e530bf242a2cfb1e018",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "611bc58e92d1347e3025da76d525fcb59ff7e64d58de2cdc67778c1fd7522435"
+    },
+    {
+      "slot": 3,
+      "arm": "adapt",
+      "condition": "normal",
+      "canonical_reward": 0.0,
+      "source_sha256": "0adb4632154d4d7f235bea5e864d048dd3d7e9770eeda5146b9faec628498f7d",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "66bf8fd0265aa5f28776f3775ab7d227792baa8d0f08d1f3c3639061cd23f19b"
+    },
+    {
+      "slot": 4,
+      "arm": "stock",
+      "condition": "require-tests",
+      "canonical_reward": 0.0,
+      "source_sha256": "88629b3f5a58ea9a8aa13cba7e179b9829373075889ac3e56aa67f1e580616dd",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "928fd5024a3066c5ba47b9e6ac286be9fa604c8b48c6313be39b4629ee891fb8"
+    }
+  ],
+  "source_sha256": {
+    "api": "ae2ca33e85e4116101915ee843c4cc8ed0397c28e8dd91f92ec90f336300490b",
+    "matching": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "memory": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "gzip": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6"
+  },
+  "platform": "native darwin/arm64 Go1.27.3; canonical grades linux/amd64",
+  "limitation": "Retrospective targeted probes; no complete correctness claim or general pass-rate estimate."
+}
