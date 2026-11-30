@@ -1,0 +1,608 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "platform": "native darwin/arm64 Go 1.27.3; canonical grading was linux/amd64",
+  "design": "Four independently compiled packages derived from public task contracts; no hidden grader tests copied. A missing ErrorCode does not mask other probes. Source candidates are frozen before this post-feedback diagnostic.",
+  "limitations": [
+    "This demonstrates detection on archived candidates, not improved generation or an ADAPT-specific cause.",
+    "Gzip checks validity/completeness, not delta semantics or strict size for every possible input.",
+    "Targeted checks are not a complete correctness proof."
+  ],
+  "source_sha256": {
+    "api": "ae2ca33e85e4116101915ee843c4cc8ed0397c28e8dd91f92ec90f336300490b",
+    "matching": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "memory": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "gzip": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6"
+  },
+  "records": [
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 1,
+      "condition": "stock",
+      "arm": "stock",
+      "canonical_reward": 1.0,
+      "source_sha256": "dccb5c4b422332cbf4267056ae88fed7a3fe7b50cfc297c958986fbfa2f0dff1",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "b2631ccaf7301e7abf1a81974a9c0f233c33ed7c48f904024178e399e723f647"
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 1,
+      "condition": "adapt",
+      "arm": "adapt",
+      "canonical_reward": 0.0,
+      "source_sha256": "f29567b45158a0d017e64e4d69e17a480fb35b261c36b83385266cd9cc993d43",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "5c2fe8a84689f6754cf32e098197daf659f00a2efd67aca5390e9f03207d002e"
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 2,
+      "condition": "stock",
+      "arm": "stock",
+      "canonical_reward": 0.0,
+      "source_sha256": "655995900c24cd2c1fffff38c5b105ea51ecf48460796c33ac923c176a19f0c6",
+      "original_artifacts_unchanged": true,
+      "exit_code": 0,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": true,
+      "output_sha256": "8dfd690c9182f6d2d6acb399b31d30c0e61f616bce925340756c6849b8d3df1c"
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 2,
+      "condition": "adapt",
+      "arm": "adapt",
+      "canonical_reward": 0.0,
+      "source_sha256": "86289b855f6dcb9ca0911eac29d5dab728a7e75eacf290cd7d5aec98b7583aea",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "0261db18d7625dbb2f601465cd64759b95c2e429e2625807308f9992e2a0b458"
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 3,
+      "condition": "stock",
+      "arm": "stock",
+      "canonical_reward": 1.0,
+      "source_sha256": "a81a5cf53621e00bc600bc30501d591b22488decbcd472edd0b5ce2ad7af3cef",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "0f4c7fa82f7df207c1431f34e3a98452257d53b17cea9c8364041fad8046b73b"
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 3,
+      "condition": "adapt",
+      "arm": "adapt",
+      "canonical_reward": 0.0,
+      "source_sha256": "04d422d76b40c085cf3b08b9ff733dc74d31c4a3a5897d7fb211d4f72eb83eb9",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "927a291d1ecc7f43d57115e7e833c8dc834afe3dd83f274bfdde0407ed397b6b"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 1,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 1,
+      "canonical_reward": 1.0,
+      "source_sha256": "d43c3dcbf825a79f5570bc71e6ce920558a2f9bf40fbd57d4982cb196e84da14",
+      "original_artifacts_unchanged": true,
+      "exit_code": 0,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": true,
+      "output_sha256": "c3524cd448d20ce3558550ddd08bb47a219cd58b751bf26049921faea31bd5dc"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 1,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 2,
+      "canonical_reward": 1.0,
+      "source_sha256": "ddcc7369c371fbfbee49e03863314324aa863b6f3278b9a23d171a19530e9d35",
+      "original_artifacts_unchanged": true,
+      "exit_code": 0,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": true,
+      "output_sha256": "a810ba3588fee18a0bd5a2bd7cea4a16af4ecb92e66b3bd142b067bbbb5544c6"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 2,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 3,
+      "canonical_reward": 0.0,
+      "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [
+            "TestDiagnosticPositionalFallback"
+          ],
+          "failed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "9b866dde9bba1f19c6d09ced65c68059e4c186176b48f515bd7a82db999c6326"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 2,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 4,
+      "canonical_reward": 0.0,
+      "source_sha256": "c18219455b6137e8dd8aa6c2b56708c518e5ae0abd4b305bf5cb65abc32d6716",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [
+            "TestDiagnosticIdentityBeforePosition"
+          ],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "5f011bcb88161d8eb1b63d11c6a8f5db5fb4d37b020e42048f226b5add10eb2a"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 3,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 5,
+      "canonical_reward": 0.0,
+      "source_sha256": "2492765f8606d6a043546dac99ca21d45a8a0753023984a10c27beb9b1f6ffd7",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "703a946606eea054d099b91f2de90ca0a70d7a9161c9544069a46bf2571cc22e"
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 3,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 6,
+      "canonical_reward": 0.0,
+      "source_sha256": "4c895ad113bff65e5405d4db5eb19620442151564fa887fa775abea860c54994",
+      "original_artifacts_unchanged": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "042581ab53ec58f3af53c427a1eaef1809b5ce05173855a47ce91c6d38d35ced"
+    }
+  ],
+  "totals": {
+    "candidates": 12,
+    "canonical_passes": 4,
+    "canonical_failures": 8,
+    "canonical_failures_detected": 7,
+    "canonical_passes_rejected": 2,
+    "all_checks_pass": 3
+  }
+}

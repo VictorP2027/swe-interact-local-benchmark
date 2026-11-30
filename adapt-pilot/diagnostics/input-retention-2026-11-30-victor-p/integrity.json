@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "protected_local_artifact_count": 82,
+  "original_artifacts_unchanged": true,
+  "source_records_matched": [
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "stock",
+      "repeat": 1,
+      "matched": true
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "adapt",
+      "repeat": 1,
+      "matched": true
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "stock",
+      "repeat": 2,
+      "matched": true
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "adapt",
+      "repeat": 2,
+      "matched": true
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "stock",
+      "repeat": 3,
+      "matched": true
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "condition": "adapt",
+      "repeat": 3,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "original",
+      "repeat": 1,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "explicit",
+      "repeat": 1,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "explicit",
+      "repeat": 2,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "original",
+      "repeat": 2,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "original",
+      "repeat": 3,
+      "matched": true
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "condition": "explicit",
+      "repeat": 3,
+      "matched": true
+    }
+  ],
+  "no_new_model_runs": true,
+  "canonical_scores_changed": false
+}

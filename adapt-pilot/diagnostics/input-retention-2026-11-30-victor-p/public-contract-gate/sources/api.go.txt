@@ -1,0 +1,5 @@
+package publiccontractapi
+import("testing";"github.com/tetratelabs/wazero/experimental/snapshot")
+// Compile a consumer of the function explicitly named by the public task.
+func useErrorCode(err error) string { return snapshot.ErrorCode(err) }
+func TestPublicErrorCodeConsumerCompiles(t *testing.T) {}
