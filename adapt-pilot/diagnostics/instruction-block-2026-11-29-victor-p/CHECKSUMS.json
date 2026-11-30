@@ -1,0 +1,11 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "summary.json": "fa2ad524b573b7af003e874c3f452fa19dbf97bb09085ccd5116ff1f4283873f",
+    "README.md": "637fe693832e3cb906b64049bf5560d71787c1b81c0bc0c1c8da52c1e50679e0",
+    "diagnostics/identity-first/summary.json": "1afc9215fca5b961ae949447e9d8db38213093b52552314582705deceb22f9e0",
+    "diagnostics/identity-first/on-identity-first.patch": "d5579a5d78208b427752b30ad49d36b352969cc41c677b95e793ad46e1e6534a",
+    "diagnostics/identity-first/off-identity-first.patch": "f6aa01dc5b91f2c9accbd2a7aad464bfb4154a6808539ae65070b7edcbe74fb3",
+    "diagnostics/gzip-validity/summary.json": "93c6da3b2cd303f631c1e765c85776e46c15e2a6e945126608aee7b3deec8ace"
+  }
+}

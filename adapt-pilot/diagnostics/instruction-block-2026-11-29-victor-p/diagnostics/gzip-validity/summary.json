@@ -1,0 +1,18 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "platform": "native darwin/arm64, exact canonical feature controls plus one additional gzip-validity property",
+  "original_artifacts_unchanged": true,
+  "records": [
+    {
+      "repeat": 2,
+      "condition": "on",
+      "canonical_tests_passed": 78,
+      "canonical_failed": [],
+      "extra_gzip_property_passed": true,
+      "extra_gzip_property_failed": false,
+      "additional_test_output": "=== RUN   TestDiagnosticIncrementalGzipValidity\n    diagnostic_gzip_test.go:27: baseline gzip bytes=106 incremental bytes=232940\n--- PASS: TestDiagnosticIncrementalGzipValidity (0.01s)\n",
+      "source_patch_sha256": "792ad1c732f7cd71d9c2301e073b436a4fd8ae39f4f99672bbd74f258d549a5d"
+    }
+  ]
+}

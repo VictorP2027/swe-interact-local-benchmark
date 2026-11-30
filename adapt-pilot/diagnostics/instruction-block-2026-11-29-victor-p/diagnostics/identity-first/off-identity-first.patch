@@ -1,0 +1,43 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -163,26 +163,20 @@
+ 		return errors.New("incompatible module")
+ 	}
+ 	data := s.Data()
+-	matched := make([]bool, len(mods))
+-	if len(mods) == len(x.modules) {
+-		for i, m := range mods {
+-			matched[i] = true
+-			if i < len(data) {
+-				if e := write(m, data[i]); e != nil {
+-					return e
+-				}
+-			}
+-		}
+-	} else {
+-		for i, m := range mods {
+-			for j, orig := range x.modules {
+-				if m == orig {
+-					matched[i] = true
+-					if e := write(m, data[j]); e != nil {
+-						return e
+-					}
+-					break
+-				}
++	for i, m := range mods {
++		idx := -1
++		for j, orig := range x.modules {
++			if m == orig {
++				idx = j
++				break
++			}
++		}
++		if idx < 0 && len(mods) == len(x.modules) {
++			idx = i
++		}
++		if idx >= 0 {
++			if e := write(m, data[idx]); e != nil {
++				return e
+ 			}
+ 		}
+ 	}

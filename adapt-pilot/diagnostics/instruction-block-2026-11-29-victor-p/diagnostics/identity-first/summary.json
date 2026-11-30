@@ -1,0 +1,39 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "platform": "native darwin/arm64; controls reproduced canonical failure patterns",
+  "original_artifacts_unchanged": true,
+  "variants": [
+    {
+      "variant": "on-original",
+      "exit_code": 1,
+      "passed": 76,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ]
+    },
+    {
+      "variant": "on-identity-first",
+      "exit_code": 0,
+      "passed": 78,
+      "failed": []
+    },
+    {
+      "variant": "off-original",
+      "exit_code": 1,
+      "passed": 76,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ]
+    },
+    {
+      "variant": "off-identity-first",
+      "exit_code": 0,
+      "passed": 78,
+      "failed": []
+    }
+  ],
+  "mechanism": "Both conditions used position immediately when target count equaled capture count. The task requires identity first, with position only as fallback. The identity-first-only repair removes both failures in both conditions."
+}
