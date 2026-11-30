@@ -1,0 +1,32 @@
+{
+  "assertions": {
+    "legacy_migration": "passed",
+    "timestamp_recency": "passed",
+    "ttl_expiry": "passed"
+  },
+  "counted_in_trial_totals": false,
+  "edit": {
+    "from": "if (seq.isolateSlowThreshold > 0) {",
+    "to": "if (seq.isolateSlowThreshold >= 0) {"
+  },
+  "exit_code": 0,
+  "image_id": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b",
+  "modified_patch_sha256": "b8c9e3defc17f09e68ab4b206cb67b7c1c0d54a03cc8aa1816a39baffead8c03",
+  "original_patch_sha256": "8bd8e4137111f68fd936ddca00aefa8c59eb94351874c6b38150cb89033833f5",
+  "reward": 0.0,
+  "source_result": "attempts/08/scripted-multi-turn/24000/adapt/result.json",
+  "status": "scored",
+  "upstream_base": "647e6ade3b99523e3a0387a65fccfe918c331236",
+  "verifier_counts": {
+    "baseline": {
+      "failed": 6,
+      "passed": 2,
+      "total": 8
+    },
+    "feature": {
+      "failed": 13,
+      "passed": 58,
+      "total": 71
+    }
+  }
+}

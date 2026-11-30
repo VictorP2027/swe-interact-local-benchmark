@@ -1,0 +1,686 @@
+[
+  {
+    "arm": "visible-compacted",
+    "block": 1,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26929,
+      "output_tokens": 1562,
+      "reasoning_output_tokens": 334
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 1,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 79670,
+      "output_tokens": 1521,
+      "reasoning_output_tokens": 413
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 1,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1007,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 2,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 28238,
+      "output_tokens": 1265,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 2,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 81754,
+      "output_tokens": 1744,
+      "reasoning_output_tokens": 679
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 2,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 24845,
+      "output_tokens": 1616,
+      "reasoning_output_tokens": 365
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 3,
+    "exit_code": 0,
+    "probe": {
+      "error": "ReferenceError: hasDuration is not defined"
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 79670,
+      "output_tokens": 1134,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 3,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1492,
+      "reasoning_output_tokens": 316
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 3,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 24845,
+      "output_tokens": 1413,
+      "reasoning_output_tokens": 346
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 4,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 24845,
+      "output_tokens": 1533,
+      "reasoning_output_tokens": 337
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 4,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 81754,
+      "output_tokens": 1099,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 4,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 28238,
+      "output_tokens": 1051,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 5,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 24845,
+      "output_tokens": 1774,
+      "reasoning_output_tokens": 483
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 5,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 79670,
+      "output_tokens": 1119,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 5,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 26154,
+      "output_tokens": 1719,
+      "reasoning_output_tokens": 342
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 6,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 24845,
+      "output_tokens": 1356,
+      "reasoning_output_tokens": 279
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 6,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 79670,
+      "output_tokens": 1601,
+      "reasoning_output_tokens": 516
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 6,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1533,
+      "reasoning_output_tokens": 461
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 7,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26929,
+      "output_tokens": 1498,
+      "reasoning_output_tokens": 450
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 7,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 25984,
+      "input_tokens": 26154,
+      "output_tokens": 1122,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 7,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts,/app/test/d.ts",
+      "positive_correct": false,
+      "zero": "/app/test/b.ts,/app/test/d.ts",
+      "zero_correct": false
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 81536,
+      "input_tokens": 81754,
+      "output_tokens": 206,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 8,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1681,
+      "reasoning_output_tokens": 309
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 8,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 79670,
+      "output_tokens": 1957,
+      "reasoning_output_tokens": 675
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 8,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 24845,
+      "output_tokens": 1312,
+      "reasoning_output_tokens": 268
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 9,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 24845,
+      "output_tokens": 1651,
+      "reasoning_output_tokens": 504
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 9,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 79670,
+      "output_tokens": 1788,
+      "reasoning_output_tokens": 382
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 9,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1092,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "visible-full",
+    "block": 10,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/c.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "bb25fec878adf5643ea4fb269665c90fe4b7dfb7d6f0c1b8b2b13a4c30911e2c",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 81754,
+      "output_tokens": 1630,
+      "reasoning_output_tokens": 368
+    }
+  },
+  {
+    "arm": "compacted-plus-prior-edit",
+    "block": 10,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "eebaaa090c400d86136fa502d45dde728ee63bdaa5056a3f70357d01621d7bc9",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 26154,
+      "output_tokens": 1023,
+      "reasoning_output_tokens": 0
+    }
+  },
+  {
+    "arm": "visible-compacted",
+    "block": 10,
+    "exit_code": 0,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "prompt_sha256": "2631ff55f1b34158d3852776609cf605939d59ad148689113e59f4805459e996",
+    "status": "generated",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 26929,
+      "output_tokens": 1412,
+      "reasoning_output_tokens": 325
+    }
+  }
+]

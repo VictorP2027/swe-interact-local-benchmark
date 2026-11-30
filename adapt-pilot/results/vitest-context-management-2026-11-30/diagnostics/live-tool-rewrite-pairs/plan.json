@@ -1,0 +1,48 @@
+{
+  "acknowledgement_limits": {
+    "early": 8000,
+    "late": 175000
+  },
+  "base_commit": "647e6ade3b99523e3a0387a65fccfe918c331236",
+  "blocks": 10,
+  "calibration": {
+    "after.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts",
+      "zero_correct": false
+    },
+    "before.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    }
+  },
+  "checkpoint_sha256": "92f9d6e37d92ef900008e2e70f686154d18eef19297a216c7451f87595deda7c",
+  "coding_seconds": 900,
+  "history_files": {
+    "history.txt": "b5e58140eb3c181ce474aa48f58c8ff45dbf343f81e77aa6ba85a74aa9020e39"
+  },
+  "image": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b",
+  "initial_limit": 175000,
+  "model": "gpt-6-luna",
+  "model_effort": "medium",
+  "primary": "any observed method reproduces the original rewrite probe signature",
+  "prompts": {
+    "acknowledgement": "71ca69b5a6108d525bf670b246cd9711789f8b81e74cdab08f2e136fcc858231",
+    "action": "986b72ee331d041d4d8e1b194da328ed8eda7ecf5690dad4fd35644f10c6bf16",
+    "prefix": "c528d713bb240151831941f5ce99726742f81eacb3e6b598f0f08f36866a53dc"
+  },
+  "rewrite_limit": 175000,
+  "schedule_seed": 224,
+  "secondary": "canonical verifier reward and exact expiry assertion result on the final frozen patch",
+  "snapshot_watch_sha256": "d0f0599d15d1728a0e5b128a00544cccbff090ac8af3bcfe4ea31a3d8adaf902",
+  "window": 196608
+}

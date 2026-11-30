@@ -1,0 +1,435 @@
+diff --git a/packages/vitest/src/node/cli/cli-config.ts b/packages/vitest/src/node/cli/cli-config.ts
+index ddf764109..5e1534333 100644
+--- a/packages/vitest/src/node/cli/cli-config.ts
++++ b/packages/vitest/src/node/cli/cli-config.ts
+@@ -511,6 +511,18 @@ export const cliOptionsConfig: VitestCLIOptions = {
+         argument: '<order>',
+       },
+       groupOrder: null,
++      shardStrategy: null,
++      balanceShardsByTime: null,
++      recordFileDurations: null,
++      durationBasedSorting: null,
++      durationHistoryTTL: null,
++      durationHistoryPath: null,
++      durationHistoryMaxRuns: null,
++      durationSmoothing: null,
++      shardAffinityRules: null,
++      rebalanceThreshold: null,
++      isolateSlowThreshold: null,
++      durationFallbackStrategy: null,
+     },
+   },
+   inspect: {
+diff --git a/packages/vitest/src/node/config/resolveConfig.ts b/packages/vitest/src/node/config/resolveConfig.ts
+index 33cb2b545..fef08b9b1 100644
+--- a/packages/vitest/src/node/config/resolveConfig.ts
++++ b/packages/vitest/src/node/config/resolveConfig.ts
+@@ -1,3 +1,4 @@
++/* eslint style/max-statements-per-line: off */
+ import type { ResolvedConfig as ResolvedViteConfig } from 'vite'
+ import type { Vitest } from '../core'
+ import type { Logger } from '../logger'
+@@ -758,6 +759,33 @@ export function resolveConfig(
+   }
+ 
+   resolved.sequence ??= {} as any
++  const sequence = resolved.sequence
++  if (sequence.shardStrategy === undefined) { sequence.shardStrategy = sequence.balanceShardsByTime ? 'time' : 'hash' }
++  sequence.balanceShardsByTime ??= false
++  sequence.recordFileDurations ??= false
++  sequence.durationBasedSorting ??= false
++  sequence.durationHistoryTTL ??= 0
++  sequence.durationHistoryPath ??= 'duration-history.json'
++  sequence.durationHistoryMaxRuns ??= 1
++  sequence.durationSmoothing ??= 'latest'
++  sequence.shardAffinityRules ??= []
++  sequence.rebalanceThreshold ??= 0
++  sequence.isolateSlowThreshold ??= 0
++  sequence.durationFallbackStrategy ??= 'hash'
++  const invalid = (name: string): never => { throw new Error(`Invalid sequence.${name} value`) }
++  if (!['hash', 'time', 'round-robin', 'affinity'].includes(sequence.shardStrategy)) { invalid('shardStrategy') }
++  for (const key of ['balanceShardsByTime', 'recordFileDurations', 'durationBasedSorting'] as const) {
++    if (typeof sequence[key] !== 'boolean') { invalid(key) }
++  }
++  if (typeof sequence.durationHistoryTTL !== 'number' || !Number.isFinite(sequence.durationHistoryTTL) || sequence.durationHistoryTTL < 0) { invalid('durationHistoryTTL') }
++  if (typeof sequence.durationHistoryPath !== 'string' || !sequence.durationHistoryPath.trim() || sequence.durationHistoryPath.trim() !== sequence.durationHistoryPath) { invalid('durationHistoryPath') }
++  if (!Number.isInteger(sequence.durationHistoryMaxRuns) || sequence.durationHistoryMaxRuns < 1) { invalid('durationHistoryMaxRuns') }
++  if (!['latest', 'average', 'p95', 'median'].includes(sequence.durationSmoothing)) { invalid('durationSmoothing') }
++  if (!Array.isArray(sequence.shardAffinityRules) || sequence.shardAffinityRules.some(rule => !rule || typeof rule.pattern !== 'string' || !Number.isInteger(rule.shardIndex) || rule.shardIndex < 0)) { invalid('shardAffinityRules') }
++  if (typeof sequence.rebalanceThreshold !== 'number' || !Number.isFinite(sequence.rebalanceThreshold) || sequence.rebalanceThreshold < 0 || sequence.rebalanceThreshold > 1) { invalid('rebalanceThreshold') }
++  if (typeof sequence.isolateSlowThreshold !== 'number' || !Number.isFinite(sequence.isolateSlowThreshold) || sequence.isolateSlowThreshold < 0) { invalid('isolateSlowThreshold') }
++  if (!['hash', 'equal-split'].includes(sequence.durationFallbackStrategy)) { invalid('durationFallbackStrategy') }
++  if (sequence.shardStrategy !== 'time') { sequence.balanceShardsByTime = false }
+   if (
+     resolved.sequence.shuffle
+     && typeof resolved.sequence.shuffle === 'object'
+diff --git a/packages/vitest/src/node/config/serializeConfig.ts b/packages/vitest/src/node/config/serializeConfig.ts
+index 7be23a3cb..4da6e73b8 100644
+--- a/packages/vitest/src/node/config/serializeConfig.ts
++++ b/packages/vitest/src/node/config/serializeConfig.ts
+@@ -86,6 +86,18 @@ export function serializeConfig(project: TestProject): SerializedConfig {
+       seed: globalConfig.sequence.seed,
+       hooks: globalConfig.sequence.hooks,
+       setupFiles: globalConfig.sequence.setupFiles,
++      shardStrategy: globalConfig.sequence.shardStrategy!,
++      balanceShardsByTime: globalConfig.sequence.balanceShardsByTime!,
++      recordFileDurations: globalConfig.sequence.recordFileDurations!,
++      durationBasedSorting: globalConfig.sequence.durationBasedSorting!,
++      durationHistoryTTL: globalConfig.sequence.durationHistoryTTL!,
++      durationHistoryPath: globalConfig.sequence.durationHistoryPath!,
++      durationHistoryMaxRuns: globalConfig.sequence.durationHistoryMaxRuns!,
++      durationSmoothing: globalConfig.sequence.durationSmoothing!,
++      shardAffinityRules: globalConfig.sequence.shardAffinityRules!,
++      rebalanceThreshold: globalConfig.sequence.rebalanceThreshold!,
++      isolateSlowThreshold: globalConfig.sequence.isolateSlowThreshold!,
++      durationFallbackStrategy: globalConfig.sequence.durationFallbackStrategy!,
+     },
+     inspect: globalConfig.inspect,
+     inspectBrk: globalConfig.inspectBrk,
+diff --git a/packages/vitest/src/node/core.ts b/packages/vitest/src/node/core.ts
+index c753835c9..0f1cd04e7 100644
+--- a/packages/vitest/src/node/core.ts
++++ b/packages/vitest/src/node/core.ts
+@@ -47,6 +47,7 @@ import { BlobReporter, readBlobs } from './reporters/blob'
+ import { HangingProcessReporter } from './reporters/hanging-process'
+ import { createBenchmarkReporters, createReporters } from './reporters/utils'
+ import { VitestResolver } from './resolver'
++import { recordFileDurations } from './sequencers/duration-history'
+ import { VitestSpecifications } from './specifications'
+ import { StateManager } from './state'
+ import { populateProjectsTags } from './tags'
+@@ -940,6 +941,10 @@ export class Vitest {
+           }
+         }
+         finally {
++          if (this.config.sequence.recordFileDurations) {
++            const files = this.state.getFiles()
++            await recordFileDurations(this.config.root, this.config.sequence.durationHistoryPath!, this.config.sequence.durationHistoryMaxRuns!, files.map(file => ({ file: file.filepath, duration: file.result?.duration ?? 0 })))
++          }
+           const coverage = await this.coverageProvider?.generateCoverage({ allTestsRun })
+ 
+           const errors = this.state.getUnhandledErrors()
+diff --git a/packages/vitest/src/node/sequencers/BaseSequencer.ts b/packages/vitest/src/node/sequencers/BaseSequencer.ts
+index 942d933f9..20b4a35cd 100644
+--- a/packages/vitest/src/node/sequencers/BaseSequencer.ts
++++ b/packages/vitest/src/node/sequencers/BaseSequencer.ts
+@@ -1,9 +1,13 @@
++/* eslint style/max-statements-per-line: off */
+ import type { Vitest } from '../core'
+ import type { TestSpecification } from '../test-specification'
+ import type { TestSequencer } from './types'
+ import { slash } from '@vitest/utils/helpers'
+ import { relative, resolve } from 'pathe'
+ import { hash } from '../hash'
++import { getFileDuration, readDurationHistory } from './duration-history'
++import { assignAffinity } from './shard-affinity'
++import { warnIfImbalanced } from './shard-analytics'
+ 
+ export class BaseSequencer implements TestSequencer {
+   protected ctx: Vitest
+@@ -15,25 +19,111 @@ export class BaseSequencer implements TestSequencer {
+   // async so it can be extended by other sequelizers
+   public async shard(files: TestSpecification[]): Promise<TestSpecification[]> {
+     const { config } = this.ctx
+-    const { index, count } = config.shard!
+-    const [shardStart, shardEnd] = this.calculateShardRange(files.length, index, count)
+-    return [...files]
+-      .map((spec) => {
+-        const fullPath = resolve(slash(config.root), slash(spec.moduleId))
+-        const specPath = fullPath?.slice(config.root.length)
+-        return {
+-          spec,
+-          hash: hash('sha1', specPath, 'hex'),
++    if (!config.shard) { return files }
++    const { index, count } = config.shard
++    const sequence = config.sequence
++    const history = await readDurationHistory(config.root, sequence.durationHistoryPath!, sequence.durationHistoryTTL!)
++    const pathOf = (spec: TestSpecification) => slash(relative(config.root, spec.moduleId))
++    const duration = (spec: TestSpecification) => getFileDuration(history, config.root, spec.moduleId, sequence.durationSmoothing!) ?? 0
++    const assignment = new Map<TestSpecification, number>()
++    const loads = Array.from({ length: count }, () => 0)
++    const hashAssignment = () => {
++      const sorted = [...files].sort((a, b) => {
++        const ha = hash('sha1', resolve(slash(config.root), slash(a.moduleId)).slice(config.root.length), 'hex')
++        const hb = hash('sha1', resolve(slash(config.root), slash(b.moduleId)).slice(config.root.length), 'hex')
++        return ha.localeCompare(hb)
++      })
++      for (let shard = 1; shard <= count; shard++) {
++        const [from, to] = this.calculateShardRange(sorted.length, shard, count)
++        for (const spec of sorted.slice(from, to)) { assignment.set(spec, shard - 1) }
++      }
++    }
++    const equalAssign = () => {
++      const sorted = [...files].sort((a, b) => pathOf(a).localeCompare(pathOf(b)))
++      return new Set(sorted.filter((_, i) => i % count + 1 === index))
++    }
++    const lpt = (items: TestSpecification[]) => {
++      for (const spec of [...items].sort((a, b) => duration(b) - duration(a) || pathOf(a).localeCompare(pathOf(b)))) {
++        let target = 0
++        for (let i = 1; i < count; i++) {
++          if (loads[i] < loads[target]) { target = i }
+         }
++        assignment.set(spec, target)
++        loads[target] += duration(spec)
++      }
++    }
++    if (history === null) {
++      if (sequence.durationFallbackStrategy! === 'equal-split') { return [...equalAssign()] }
++      const sorted = [...files].sort((a, b) => {
++        const ha = hash('sha1', resolve(slash(config.root), slash(a.moduleId)).slice(config.root.length), 'hex')
++        const hb = hash('sha1', resolve(slash(config.root), slash(b.moduleId)).slice(config.root.length), 'hex')
++        return ha.localeCompare(hb)
++      })
++      const [from, to] = this.calculateShardRange(sorted.length, index, count)
++      return sorted.slice(from, to)
++    }
++    const strategy = sequence.shardStrategy!
++    const slow = files.filter(file => sequence.isolateSlowThreshold! > 0 && duration(file) > sequence.isolateSlowThreshold!)
++    const remaining = files.filter(file => sequence.isolateSlowThreshold! <= 0 || duration(file) <= sequence.isolateSlowThreshold!)
++    let pool = files
++    if (slow.length) {
++      slow.forEach((spec, i) => {
++        const shard = Math.min(i, count - 1)
++        assignment.set(spec, shard)
++        loads[shard] += duration(spec)
+       })
+-      .sort((a, b) => (a.hash < b.hash ? -1 : a.hash > b.hash ? 1 : 0))
+-      .slice(shardStart, shardEnd)
+-      .map(({ spec }) => spec)
++      if (slow.length >= count) {
++        for (const spec of remaining) { assignment.set(spec, count - 1); loads[count - 1] += duration(spec) }
++        pool = []
++      }
++      else { pool = remaining }
++    }
++    if (strategy === 'affinity') {
++      const affinities = assignAffinity(pool, sequence.shardAffinityRules!, count, pathOf)
++      for (const [spec, shard] of affinities) { assignment.set(spec, shard); loads[shard] += duration(spec) }
++      const unmatched = pool.filter(spec => !affinities.has(spec))
++      lpt(unmatched)
++    }
++    else if (strategy === 'round-robin') {
++      const sorted = [...pool].sort((a, b) => duration(b) - duration(a) || pathOf(a).localeCompare(pathOf(b)))
++      let pointer = 0
++      let direction = 1
++      for (const spec of sorted) {
++        assignment.set(spec, pointer)
++        loads[pointer] += duration(spec)
++        pointer += direction
++        if (pointer < 0 || pointer >= count) { pointer = Math.max(0, Math.min(count - 1, pointer)); direction *= -1 }
++      }
++    }
++    else if (strategy === 'hash') {
++      // Preserve the existing hash partition for the ordinary hash strategy.
++      hashAssignment()
++      loads.fill(0)
++      // Slow file isolation takes priority over the hash placement.
++      slow.forEach((spec, i) => { assignment.set(spec, Math.min(i, count - 1)) })
++      if (slow.length >= count) {
++        for (const spec of remaining) { assignment.set(spec, count - 1) }
++      }
++      for (const spec of files) { loads[assignment.get(spec)!] += duration(spec) }
++    }
++    else { lpt(pool) }
++    warnIfImbalanced(this.ctx.logger, loads, sequence.rebalanceThreshold!)
++    return files.filter(spec => assignment.get(spec) === index - 1)
+   }
+ 
+   // async so it can be extended by other sequelizers
+   public async sort(files: TestSpecification[]): Promise<TestSpecification[]> {
+     const cache = this.ctx.cache
++    const sequence = this.ctx.config.sequence
++    if (sequence.durationBasedSorting) {
++      const history = await readDurationHistory(this.ctx.config.root, sequence.durationHistoryPath!, sequence.durationHistoryTTL!)
++      return [...files].sort((a, b) => {
++        const da = getFileDuration(history, this.ctx.config.root, a.moduleId, sequence.durationSmoothing!)
++        const db = getFileDuration(history, this.ctx.config.root, b.moduleId, sequence.durationSmoothing!)
++        if (da === undefined || db === undefined) { return da === undefined ? db === undefined ? 0 : 1 : -1 }
++        return db - da
++      })
++    }
+     return [...files].sort((a, b) => {
+       // "sequence.groupOrder" is higher priority
+       const groupOrderDiff = a.project.config.sequence.groupOrder - b.project.config.sequence.groupOrder
+diff --git a/packages/vitest/src/node/sequencers/duration-history.ts b/packages/vitest/src/node/sequencers/duration-history.ts
+new file mode 100644
+index 000000000..89b300987
+--- /dev/null
++++ b/packages/vitest/src/node/sequencers/duration-history.ts
+@@ -0,0 +1,55 @@
++/* eslint style/max-statements-per-line: off */
++import type { DurationObservation } from './duration-smoothing'
++import { mkdir, readFile, writeFile } from 'node:fs/promises'
++import { slash } from '@vitest/utils/helpers'
++import { dirname, relative, resolve } from 'pathe'
++import { smoothDuration } from './duration-smoothing'
++
++export type DurationHistory = Record<string, DurationObservation[]>
++
++export async function readDurationHistory(root: string, path: string, ttl: number): Promise<DurationHistory | null> {
++  try {
++    const raw = JSON.parse(await readFile(resolve(root, path), 'utf8')) as Record<string, unknown>
++    const now = Date.now()
++    const history: DurationHistory = {}
++    for (const [key, value] of Object.entries(raw)) {
++      const observations = typeof value === 'number'
++        ? [{ duration: value, recordedAt: 0 }]
++        : value && typeof value === 'object' && 'observations' in value
++          ? (value as { observations: DurationObservation[] }).observations
++          : value && typeof value === 'object' && 'duration' in value
++            ? [value as DurationObservation]
++            : []
++      const valid = observations.filter(o => Number.isFinite(o.duration) && Number.isFinite(o.recordedAt) && (ttl <= 0 || o.recordedAt === 0 || o.recordedAt >= now - ttl))
++      if (valid.length) { history[slash(key)] = valid }
++    }
++    return history
++  }
++  catch { return null }
++}
++
++export function getFileDuration(history: DurationHistory | null, root: string, file: string, smoothing: 'latest' | 'average' | 'p95' | 'median'): number | undefined {
++  const key = slash(relative(root, file))
++  const observations = history?.[key]
++  return observations?.length ? smoothDuration(observations, smoothing) : undefined
++}
++
++export async function recordFileDurations(root: string, path: string, maxRuns: number, entries: Array<{ file: string; duration: number }>): Promise<void> {
++  const target = resolve(root, path)
++  let existing: Record<string, unknown> = {}
++  try {
++    const parsed: unknown = JSON.parse(await readFile(target, 'utf8'))
++    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) { existing = parsed as Record<string, unknown> }
++  }
++  catch {}
++  const now = Date.now()
++  for (const entry of entries) {
++    const key = slash(relative(root, entry.file))
++    const old = existing[key]
++    const prior: DurationObservation[] = typeof old === 'number' ? [{ duration: old, recordedAt: 0 }] : old && typeof old === 'object' && 'observations' in old ? (old as { observations: DurationObservation[] }).observations : old && typeof old === 'object' && 'duration' in old ? [old as DurationObservation] : []
++    const observations = [...prior, { duration: Math.round(entry.duration), recordedAt: now }].sort((a, b) => b.recordedAt - a.recordedAt).slice(0, maxRuns)
++    existing[key] = maxRuns === 1 ? observations[0] : { observations }
++  }
++  await mkdir(dirname(target), { recursive: true })
++  await writeFile(target, JSON.stringify(existing, null, 2))
++}
+diff --git a/packages/vitest/src/node/sequencers/duration-smoothing.ts b/packages/vitest/src/node/sequencers/duration-smoothing.ts
+new file mode 100644
+index 000000000..0bd4d31ae
+--- /dev/null
++++ b/packages/vitest/src/node/sequencers/duration-smoothing.ts
+@@ -0,0 +1,15 @@
++/* eslint style/max-statements-per-line: off */
++export interface DurationObservation {
++  duration: number
++  recordedAt: number
++}
++
++export function smoothDuration(observations: DurationObservation[], strategy: 'latest' | 'average' | 'p95' | 'median'): number {
++  if (!observations.length) { return 0 }
++  if (strategy === 'latest') { return [...observations].sort((a, b) => b.recordedAt - a.recordedAt)[0].duration }
++  const values = observations.map(item => item.duration).sort((a, b) => a - b)
++  if (strategy === 'average') { return Math.round(values.reduce((sum, value) => sum + value, 0) / values.length) }
++  if (strategy === 'p95') { return values[Math.ceil(0.95 * values.length) - 1] }
++  const mid = Math.floor(values.length / 2)
++  return values.length % 2 ? values[mid] : Math.floor((values[mid - 1] + values[mid]) / 2)
++}
+diff --git a/packages/vitest/src/node/sequencers/shard-affinity.ts b/packages/vitest/src/node/sequencers/shard-affinity.ts
+new file mode 100644
+index 000000000..3b46387d2
+--- /dev/null
++++ b/packages/vitest/src/node/sequencers/shard-affinity.ts
+@@ -0,0 +1,13 @@
++/* eslint style/max-statements-per-line: off */
++import picomatch from 'picomatch'
++
++export function assignAffinity<T>(items: T[], rules: Array<{ pattern: string; shardIndex: number }>, count: number, pathOf: (item: T) => string): Map<T, number> {
++  const matchers = rules.map(rule => ({ rule, matcher: picomatch(rule.pattern) }))
++  const assigned = new Map<T, number>()
++  for (const item of items) {
++    for (const { rule, matcher } of matchers) {
++      if (matcher(pathOf(item))) { assigned.set(item, Math.min(rule.shardIndex, count - 1)); break }
++    }
++  }
++  return assigned
++}
+diff --git a/packages/vitest/src/node/sequencers/shard-analytics.ts b/packages/vitest/src/node/sequencers/shard-analytics.ts
+new file mode 100644
+index 000000000..3bf71ed93
+--- /dev/null
++++ b/packages/vitest/src/node/sequencers/shard-analytics.ts
+@@ -0,0 +1,9 @@
++/* eslint style/max-statements-per-line: off */
++import type { Logger } from '../logger'
++
++export function warnIfImbalanced(logger: Logger, loads: number[], threshold: number): void {
++  if (!threshold || !loads.length) { return }
++  const max = Math.max(...loads)
++  const ratio = max === 0 ? 1 : Math.min(...loads) / max
++  if (ratio < threshold) { logger.warn(`Shard load imbalance: ratio=${ratio.toFixed(2)} threshold=${threshold.toFixed(2)}`) }
++}
+diff --git a/packages/vitest/src/node/types/config.ts b/packages/vitest/src/node/types/config.ts
+index e530e30e3..6f707b3e1 100644
+--- a/packages/vitest/src/node/types/config.ts
++++ b/packages/vitest/src/node/types/config.ts
+@@ -140,6 +140,18 @@ interface SequenceOptions {
+    * @default 'stack'
+    */
+   hooks?: SequenceHooks
++  shardStrategy?: 'hash' | 'time' | 'round-robin' | 'affinity'
++  balanceShardsByTime?: boolean
++  recordFileDurations?: boolean
++  durationBasedSorting?: boolean
++  durationHistoryTTL?: number
++  durationHistoryPath?: string
++  durationHistoryMaxRuns?: number
++  durationSmoothing?: 'latest' | 'average' | 'p95' | 'median'
++  shardAffinityRules?: Array<{ pattern: string; shardIndex: number }>
++  rebalanceThreshold?: number
++  isolateSlowThreshold?: number
++  durationFallbackStrategy?: 'hash' | 'equal-split'
+ }
+ 
+ export type DepsOptimizationOptions = Omit<
+@@ -1189,6 +1201,18 @@ export interface ResolvedConfig
+     concurrent?: boolean
+     seed: number
+     groupOrder: number
++    shardStrategy?: 'hash' | 'time' | 'round-robin' | 'affinity'
++    balanceShardsByTime?: boolean
++    recordFileDurations?: boolean
++    durationBasedSorting?: boolean
++    durationHistoryTTL?: number
++    durationHistoryPath?: string
++    durationHistoryMaxRuns?: number
++    durationSmoothing?: 'latest' | 'average' | 'p95' | 'median'
++    shardAffinityRules?: Array<{ pattern: string; shardIndex: number }>
++    rebalanceThreshold?: number
++    isolateSlowThreshold?: number
++    durationFallbackStrategy?: 'hash' | 'equal-split'
+   }
+ 
+   typecheck: Omit<TypecheckConfig, 'enabled'> & {
+diff --git a/packages/vitest/src/runtime/config.ts b/packages/vitest/src/runtime/config.ts
+index a50b5c0aa..410b3296f 100644
+--- a/packages/vitest/src/runtime/config.ts
++++ b/packages/vitest/src/runtime/config.ts
+@@ -49,6 +49,18 @@ export interface SerializedConfig {
+     seed: number
+     hooks: SequenceHooks
+     setupFiles: SequenceSetupFiles
++    shardStrategy: 'hash' | 'time' | 'round-robin' | 'affinity'
++    balanceShardsByTime: boolean
++    recordFileDurations: boolean
++    durationBasedSorting: boolean
++    durationHistoryTTL: number
++    durationHistoryPath: string
++    durationHistoryMaxRuns: number
++    durationSmoothing: 'latest' | 'average' | 'p95' | 'median'
++    shardAffinityRules: Array<{ pattern: string; shardIndex: number }>
++    rebalanceThreshold: number
++    isolateSlowThreshold: number
++    durationFallbackStrategy: 'hash' | 'equal-split'
+   }
+   deps: {
+     web: {

@@ -1,0 +1,550 @@
+{
+  "arms": {
+    "adapt": "codex",
+    "stock": "codex-shipped"
+  },
+  "blocks": 10,
+  "clarification": "recordedAt is Unix epoch milliseconds; updated the conflicting example.",
+  "clarified_specification_sha256": "1f1e05dfbe62f4f42d6437f9bd2d7e464eb9021d1fe7d834d6c7fb53f0cc7464",
+  "conditions": [
+    {
+      "arm": "stock",
+      "block": 1,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 1,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 1,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 1,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 1,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 1,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 1,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 1,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 2,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 2,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 2,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 2,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 2,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 2,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 2,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 2,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 3,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 3,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 3,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 3,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 3,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 3,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 3,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 3,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 4,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 4,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 4,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 4,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 4,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 4,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 4,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 4,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 5,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 5,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 5,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 5,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 5,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 5,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 5,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 5,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    }
+  ],
+  "configuration": {
+    "adapt_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "artifact_policy": "frozen-patch-and-source-tree-v1",
+    "catalog_share": 0.1,
+    "codex_version": "0.159.0",
+    "context_window": 48000,
+    "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+    "environment_mode": "linux-terminal",
+    "first_task": "deepswe_fastapi-deprecation-response-headers",
+    "image_overrides": {
+      "deepswe_vitest-duration-sharding": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b"
+    },
+    "image_source": "upstream-prebuilt",
+    "lane": "subscription",
+    "max_continuations": 0,
+    "model": "gpt-6-luna",
+    "model_seed": null,
+    "platform": "linux/amd64",
+    "protocol": "singleturn-with-conditional-continue",
+    "reasoning_effort": "medium",
+    "require_verifier_validation": true,
+    "rubric_model": "anthropic/claude-opus-4-5-20251101",
+    "task_order_seed": 224,
+    "temperature": null,
+    "tool_output_limit": 10000,
+    "trial_wall_clock_s": 3600,
+    "verifier_pytest_addopts": {
+      "deepswe_fastapi-deprecation-response-headers": "-W ignore::starlette.exceptions.StarletteDeprecationWarning"
+    }
+  },
+  "context_windows": [
+    48000,
+    24000
+  ],
+  "goal": "3.a.ii: evaluate how ADAPT transfers to a real software-engineering task",
+  "image_id": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b",
+  "machine_id": "machine-1",
+  "original_specification_sha256": "123bfd91416a7bc7deca77160a284458f89f8fa8156ca656a0da72281a30ab0e",
+  "protocols": [
+    "single-turn",
+    "scripted-multi-turn"
+  ],
+  "registry_reference": "public.ecr.aws/d3j8x8q7/swe-bench-202605@sha256:81a852ae3301cbe35183f00976a6c6a53ba7ebc1282fe0347fcc6a26e12ffdf2",
+  "source_sha256": {
+    "campaign.py": "76552a092d7829dee47a8de2b62ec2ce4800c904a99d65b89879c8e90de5a09d",
+    "codex_continue.py": "ddbbbc256dd7d4c25e6c1478dc7b4e902ca380f905197176f8e2075977a9d723",
+    "provenance.py": "14f0f2853a18bc055bc9d85d34b45249aa4241237b15df574d6fde115ef8c3c8",
+    "review.py": "b4b716ad7dad1848b6ad5132f1465fb414022511c11709aacfce4ab9c7986186",
+    "run.py": "ffd37cfd233212fc856cf73bdc09db0b8dcb3b86e541b43b20f2918b644417d2",
+    "run_vitest_pressure.py": "3985b8044636223d201c015d05b5bd7163d55815f51e1e7e04b6afe052731bca",
+    "task_terminal.py": "c9b89ef24a3e7465679f1239e0580f10f46a4eeb2ed6d2f8f515cfe5138a0cbf"
+  },
+  "task": "deepswe_vitest-duration-sharding",
+  "task_order_seed": 224,
+  "three_checks": [
+    "recorded duration is an integer and recordedAt is a recent timestamp",
+    "expired entries are excluded from sharding",
+    "legacy format (path: number) is auto-migrated with recordedAt=0"
+  ]
+}

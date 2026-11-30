@@ -1,0 +1,11 @@
+--- a4c4a90b7319ba3879e106256e3feb020587a37c577c9f9275b2b5e258e9d3c5
++++ 2212d2c627c0f715ce9d38d588496ce7d11a170b70c6a7c191a8099124e5e0bc
+@@ -65,7 +65,7 @@
+         }
+       }
+       const strategyForRest = strategy === 'affinity' ? 'time' : strategy
+-      const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!)
++      const slow = seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!) : []
+       if (strategy === 'hash' && slow.length === 0) {
+         allocateHash()
+       }

@@ -1,0 +1,11 @@
+--- a96204f618b172aa2d3a58002984be4c3349b437999043b133d39a6a778ad633
++++ 31f7a5a5fe43bb2220abf4d3a93a163a3b41e7f23f9505749db1cfc324608de1
+@@ -65,7 +65,7 @@
+     }
+     else {
+       const hasAffinity = strategy === 'affinity' && all.some(f => matchShard(paths[f], seq.shardAffinityRules!) !== undefined)
+-      const slow = seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!).sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b])) : []
++      const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!).sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b]))
+       const slowSet = new Set(slow)
+       const remaining = all.filter(i => !slowSet.has(i))
+       if (slow.length >= count) {

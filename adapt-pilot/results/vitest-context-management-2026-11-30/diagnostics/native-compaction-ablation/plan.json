@@ -1,0 +1,43 @@
+{
+  "allow_tool_attempts_only_if_rejected": "code-mode host is disabled",
+  "blocks": 10,
+  "calibration": {
+    "after.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts",
+      "zero_correct": false
+    },
+    "before.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    }
+  },
+  "checkpoint_hash": "92f9d6e37d92ef900008e2e70f686154d18eef19297a216c7451f87595deda7c",
+  "disabled_features": [
+    "code_mode_host",
+    "shell_tool",
+    "unified_exec"
+  ],
+  "effort": "medium",
+  "limits": {
+    "early": 16000,
+    "late": 110000
+  },
+  "model": "gpt-6-luna",
+  "primary": "replicate zero-threshold, positive-threshold, and hash probe outcomes of the exact recorded rewrite",
+  "probe_hash": "5be08c0592a801fa536acd91551ca2680ce1ac53599fe6900d1b829fc1b58ff9",
+  "prompt_hashes": {
+    "action": "3fee2ff1cc85d36c90cd6782c2add8ad66479821b70c14aef17a4f9f3915348c",
+    "prefix": "e5f96eee21a715e409ba10af67cbccf8675e740526c819bd8eaa549b6d1f2f48"
+  },
+  "window": 131072
+}

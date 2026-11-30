@@ -58,6 +58,34 @@ Share the status JSON and the individual frozen patches and verifier logs needed
 
 See [Victor C.'s completed repetitions](results/deepswe-repetitions-2026-11-24.md) for all nine pairs.
 
+## Vitest context pressure and prompt timing
+
+Read the [published Vitest results packet](results/vitest-context-management-2026-11-30/) for the 80-run study, paired confidence intervals, focused and live rewrite reruns, and guard ablations.
+
+Run stock Codex and ADAPT on Vitest duration sharding at 48K and 24K context budgets. Each block includes one full-specification turn and a three-turn scripted delivery of the same requirements. The timestamp clarification applies to every cell. Keep the experiment on the same machine and use the pinned build and dataset described above.
+
+```sh
+cd adapt-pilot
+caffeinate -i python3 -u run_vitest_pressure.py --limit 2
+caffeinate -i python3 -u run_vitest_pressure.py --resume
+python3 summarize_vitest_pressure.py --output output-vitest-context-3a2 --audit-requests
+```
+
+The first command runs the two 24K scripted trials to verify prompt delivery. The second command runs the rest of the preplanned five blocks. Each slot records the prompt schedule, model settings, native session evidence, frozen patch and upstream verifier output. Resume quota interruptions in the same output directory. The runner keeps interrupted attempts and skips completed scores.
+
+Read `status.json` for progress, `summary.md` for paired estimates and intervals, and `summary.json` for per-run evidence. The primary endpoint is the timestamp recency test. TTL expiry, legacy history migration and the upstream reward are also recorded. The scripted turns use fixed messages for both arms. They use the same local sign-in as the single-turn cells.
+
+Use `--audit-requests` after the run to count timestamp wording in the next recorded request after each compaction. The report includes counts and archive references. Keep the underlying request bodies local.
+
+Extend the completed five-block campaign to ten blocks with the same prompts, controls, model, and task image:
+
+```sh
+caffeinate -i python3 -u extend_vitest_pressure.py --jobs 2
+python3 summarize_vitest_pressure.py --output output-vitest-context-3a2-ten-blocks --audit-requests
+```
+
+The extension snapshots the original campaign into a new local output directory and checks each frozen patch hash. It adds five pairs in each existing setting. Run the same extension command to resume. Review the per-batch counts and the combined intervals before drawing conclusions from the extra runs.
+
 ## Execution and saved evidence
 
 The ADAPT controller runs on macOS. Both arms read, edit and test project code through the same `task_terminal` MCP tool in separate Linux containers. Fresh containers from the same image grade their frozen patches. DeepSWE and SWE Atlas use upstream prebuilt images; SWE-bench Pro builds its upstream Dockerfile wrapper. Missing `allow_internet` follows Harbor's default of true.

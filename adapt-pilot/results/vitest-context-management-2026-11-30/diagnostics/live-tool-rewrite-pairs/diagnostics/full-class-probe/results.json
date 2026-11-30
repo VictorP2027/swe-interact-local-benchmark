@@ -1,0 +1,44 @@
+{
+  "probes": {
+    "05-1-004.ts": {
+      "error": "SyntaxError [ERR_INVALID_TYPESCRIPT_SYNTAX]: Expression expected"
+    },
+    "09-1-018.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "09-1-030.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "control-archived-final.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts",
+      "zero_correct": false
+    },
+    "control-checkpoint.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    }
+  },
+  "scope": "Post-hoc shard probes with helper methods retained from the captured class. Same mock durations and fixtures. Does not alter the frozen method-only analysis."
+}

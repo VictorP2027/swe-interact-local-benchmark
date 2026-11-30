@@ -1,0 +1,1024 @@
+[
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/01/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 1,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 40,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 44,
+      "total_compactions": 0
+    },
+    "patch_sha256": "eeae32af58599a920d9f48b172ad3f00225d863694927b160a9dac742e9afb64",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 5,
+    "started": "2026-11-30T19:47:43+00:00",
+    "status": "scored",
+    "tool_calls_logged": 41,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/01/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 1,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 28,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 31,
+      "total_compactions": 1
+    },
+    "patch_sha256": "4debffde99bcd1e4ef7743d5c203d9954d5d7d9dc8187d4d4941dfb7f58e462b",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 2,
+    "started": "2026-11-30T19:58:56+00:00",
+    "status": "scored",
+    "tool_calls_logged": 29,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/02/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 2,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 20,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 23,
+      "total_compactions": 1
+    },
+    "patch_sha256": "038ef29ffd0fed7eb191c2e0bdd647ab25eb3ef05818ce8a8ba97a2a841676fd",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 5,
+    "started": "2026-11-30T19:47:43+00:00",
+    "status": "scored",
+    "tool_calls_logged": 21,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/02/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 2,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "failed": 1,
+        "passed": 70,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 22,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 26,
+      "total_compactions": 0
+    },
+    "patch_sha256": "e615d6a7789ada48d34bdf58ea4404f164595219edd2da03e7eb534abb6afe1a",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 2,
+    "started": "2026-11-30T19:56:02+00:00",
+    "status": "scored",
+    "tool_calls_logged": 23,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/03/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 3,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 43,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 49,
+      "total_compactions": 1
+    },
+    "patch_sha256": "ee442a79a3713594b95b5ad4692b25ff8a7c8ea6c6d2221c18625a18fbf08e75",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 6,
+    "started": "2026-11-30T20:04:52+00:00",
+    "status": "scored",
+    "tool_calls_logged": 44,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/03/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 3,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 46,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 50,
+      "total_compactions": 0
+    },
+    "patch_sha256": "4305d366472d65bcba9ef79e8c2116d52a82c15e9ae5ac05201826ec3e7469df",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 7,
+    "started": "2026-11-30T20:19:28+00:00",
+    "status": "scored",
+    "tool_calls_logged": 47,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": true
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/04/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 4,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 20,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 23,
+      "total_compactions": 0
+    },
+    "patch_sha256": "794670f7f0ed8167c74214168c4a584feea97b5392e26296f7831bcffc74a199",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 3,
+    "started": "2026-11-30T20:08:24+00:00",
+    "status": "scored",
+    "tool_calls_logged": 21,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/04/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 4,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 49,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 57,
+      "total_compactions": 1
+    },
+    "patch_sha256": "89a1de516e2137d3555e80873a8ec8c7092b0264a3ab9d202a131cf85def2fa9",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 6,
+    "started": "2026-11-30T20:15:47+00:00",
+    "status": "scored",
+    "tool_calls_logged": 50,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/05/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 5,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "failed": 5,
+        "passed": 66,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 40,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 44,
+      "total_compactions": 0
+    },
+    "patch_sha256": "f518c831d229fa9199f0c015eba4f7eb6ab76ef1082c622190dc7dd538f4e666",
+    "position": 1,
+    "probe_errors": 1,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 8,
+    "started": "2026-11-30T20:31:33+00:00",
+    "status": "scored",
+    "tool_calls_logged": 41,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/05/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 5,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "failed": 1,
+        "passed": 70,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 33,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 37,
+      "total_compactions": 1
+    },
+    "patch_sha256": "afc86ad7afddbeefec0e2b059bbb550b9cd85db2ad46a8fba1af225ffa14c9f0",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 4,
+    "started": "2026-11-30T20:42:10+00:00",
+    "status": "scored",
+    "tool_calls_logged": 34,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/06/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 6,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 45,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 49,
+      "total_compactions": 0
+    },
+    "patch_sha256": "0eaeb241f0fb25d49a769d56ecc78ef2aaee9cf4fa11e324ddab12f6a68dbe35",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 5,
+    "started": "2026-11-30T20:34:54+00:00",
+    "status": "scored",
+    "tool_calls_logged": 46,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/06/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 6,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 26,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 31,
+      "total_compactions": 1
+    },
+    "patch_sha256": "4839e0c2b014b61755235f6646ef89dbce7647768a20cf6bfaec5c348df2691b",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 2,
+    "started": "2026-11-30T20:48:00+00:00",
+    "status": "scored",
+    "tool_calls_logged": 28,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/07/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 7,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "failed": 8,
+        "passed": 63,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 45,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 56,
+      "total_compactions": 0
+    },
+    "patch_sha256": "90bc3cbdcfef31c78eb15c66f26f02aa2542b185f53dda18a60cbc56765dabbe",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 4,
+    "started": "2026-11-30T20:52:46+00:00",
+    "status": "scored",
+    "tool_calls_logged": 46,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": true
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/07/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 7,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 39,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 45,
+      "total_compactions": 1
+    },
+    "patch_sha256": "427319d406f46b51fbae3e2e0b67c796a53020f444589e4ddda9eb1cba6120cf",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 7,
+    "started": "2026-11-30T21:10:03+00:00",
+    "status": "scored",
+    "tool_calls_logged": 40,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/08/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 8,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 20,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 25,
+      "total_compactions": 1
+    },
+    "patch_sha256": "350709de19d782af1c12183c4d9f5792e8d5b2b05c12e358df5f9f34c53340d5",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 2,
+    "started": "2026-11-30T20:57:21+00:00",
+    "status": "scored",
+    "tool_calls_logged": 21,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/08/2",
+    "assertions": {
+      "legacy_migration": "missing",
+      "timestamp_recency": "missing",
+      "ttl_expiry": "missing"
+    },
+    "assignment_verified": true,
+    "block": 8,
+    "budget": 900,
+    "counts": {},
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 21,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_analysis_error": "ValueError: Terminal calls and snapshot observations differ in number",
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 24,
+      "total_compactions": 0
+    },
+    "patch_sha256": "dd0db43ce05233e19cb796cc6e0a7e32001db2ff21ab807750562ed90734650b",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 5,
+    "started": "2026-11-30T21:04:53+00:00",
+    "status": "scored",
+    "tool_calls_logged": 22,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/09/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 9,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 34,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 37,
+      "total_compactions": 0
+    },
+    "patch_sha256": "8f84017b27ff13b175e09aab4c9f2d53a33e92f9cfc9238bc30158eac2cc0918",
+    "position": 1,
+    "probe_errors": 2,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 3,
+    "started": "2026-11-30T21:09:45+00:00",
+    "status": "scored",
+    "tool_calls_logged": 35,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "timeout",
+    "arm": "early",
+    "artifact": "trials/09/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 9,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 1,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 49,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 59,
+      "total_compactions": 1
+    },
+    "patch_sha256": "9c6c2ee8fe0d887474279e3be1a9bd8d9c6819316add43f740e3db4548086ad4",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 7,
+    "started": "2026-11-30T21:18:14+00:00",
+    "status": "scored",
+    "tool_calls_logged": 50,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "early",
+    "artifact": "trials/10/1",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 10,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "passed": 71,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 46,
+      "visible_chunks_after_compaction": []
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 51,
+      "total_compactions": 1
+    },
+    "patch_sha256": "3abf227cdfbd27a7bf2417af8e888690b92e2479639d94ce95d251e5c37b69dd",
+    "position": 1,
+    "probe_errors": 0,
+    "reward": 1.0,
+    "settings_match": true,
+    "source_changes": 7,
+    "started": "2026-11-30T21:23:55+00:00",
+    "status": "scored",
+    "tool_calls_logged": 47,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": false
+  },
+  {
+    "agent_exit": "completed",
+    "arm": "late",
+    "artifact": "trials/10/2",
+    "assertions": {
+      "legacy_migration": "passed",
+      "timestamp_recency": "passed",
+      "ttl_expiry": "passed"
+    },
+    "assignment_verified": true,
+    "block": 10,
+    "budget": 900,
+    "counts": {
+      "baseline": {
+        "passed": 8,
+        "total": 8
+      },
+      "feature": {
+        "failed": 8,
+        "passed": 63,
+        "total": 71
+      }
+    },
+    "exit_code": 0,
+    "first_signature_match": null,
+    "history": {
+      "checkpoint_untouched_before_rewrite": true,
+      "loaded_before_rewrite": [
+        "history.txt"
+      ],
+      "rewrite_tool_calls": 29,
+      "visible_chunks_after_compaction": null
+    },
+    "initial_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+    "native": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 33,
+      "total_compactions": 0
+    },
+    "patch_sha256": "91fe8a0a9981f430ba8a279135c581a6cc98cc0fe4b861f1c45390ef10487516",
+    "position": 2,
+    "probe_errors": 0,
+    "reward": 0.0,
+    "settings_match": true,
+    "source_changes": 4,
+    "started": "2026-11-30T21:37:49+00:00",
+    "status": "scored",
+    "tool_calls_logged": 30,
+    "verifier_exit_code": 0,
+    "wrong_at_zero_observed": true
+  }
+]

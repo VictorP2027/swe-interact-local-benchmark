@@ -1,0 +1,462 @@
+[
+  {
+    "arm": "early",
+    "block": 1,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 1,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "late",
+    "block": 2,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 2,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 3,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 3,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "early",
+    "block": 4,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 4,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 5,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/c.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 5,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 6,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 6,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 7,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 1,
+      "tool_attempts": 1,
+      "total_compactions": 2
+    }
+  },
+  {
+    "arm": "late",
+    "block": 7,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "late",
+    "block": 8,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 8,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "early",
+    "block": 9,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/c.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  },
+  {
+    "arm": "late",
+    "block": 9,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "late",
+    "block": 10,
+    "exit_code": 0,
+    "limit": 110000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 0,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 0
+    }
+  },
+  {
+    "arm": "early",
+    "block": 10,
+    "exit_code": 0,
+    "limit": 16000,
+    "matches_original": false,
+    "probe": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    },
+    "status": "generated",
+    "treatment": {
+      "before_rewrite": 1,
+      "rejected_tool_attempts": 0,
+      "tool_attempts": 0,
+      "total_compactions": 1
+    }
+  }
+]

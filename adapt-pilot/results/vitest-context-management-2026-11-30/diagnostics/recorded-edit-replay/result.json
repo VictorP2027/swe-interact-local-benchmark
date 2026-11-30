@@ -1,0 +1,29 @@
+{
+  "base_commit": "647e6ade3b99523e3a0387a65fccfe918c331236",
+  "checkpoint_sha256": "92f9d6e37d92ef900008e2e70f686154d18eef19297a216c7451f87595deda7c",
+  "image_id": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b",
+  "probe": {
+    "after.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/b.ts,/app/test/d.ts",
+      "hash_correct": true,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts",
+      "zero_correct": false
+    },
+    "before.ts": {
+      "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+      "hash": "/app/test/a.ts,/app/test/b.ts",
+      "hash_correct": false,
+      "positive": "/app/test/b.ts",
+      "positive_correct": true,
+      "zero": "/app/test/a.ts,/app/test/b.ts",
+      "zero_correct": true
+    }
+  },
+  "recorded_exit_code": 2,
+  "recorded_started": "2026-11-30T10:49:15.662904+00:00",
+  "replayed_exit_code": 2,
+  "terminal_log_line": 25
+}

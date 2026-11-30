@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "early": {
+      "any_compaction": 10,
+      "attempted": 10,
+      "canonical_passes": 9,
+      "canonical_scores": 10,
+      "fully_probed_or_positive": 10,
+      "signature_matches": 0,
+      "treatment_and_tools_verified": 10,
+      "wrong_at_zero": 0
+    },
+    "late": {
+      "any_compaction": 0,
+      "attempted": 10,
+      "canonical_passes": 5,
+      "canonical_scores": 10,
+      "fully_probed_or_positive": 8,
+      "signature_matches": 0,
+      "treatment_and_tools_verified": 10,
+      "wrong_at_zero": 3
+    }
+  },
+  "early_minus_late": {
+    "ci95": [
+      -0.42175251622837917,
+      0.42175251622837917
+    ],
+    "estimate": 0.0,
+    "exact_sign_p": 1.0,
+    "losses": 0,
+    "matched_blocks": 8,
+    "ties": 8,
+    "wins": 0
+  }
+}

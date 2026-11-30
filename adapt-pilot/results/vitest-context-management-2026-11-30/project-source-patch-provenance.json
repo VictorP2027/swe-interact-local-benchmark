@@ -1,0 +1,14 @@
+[
+  {
+    "path": "attempts/08/scripted-multi-turn/24000/adapt/project-source.patch",
+    "original_patch_sha256": "8bd8e4137111f68fd936ddca00aefa8c59eb94351874c6b38150cb89033833f5",
+    "export_sha256": "9a8eeae975e721d08f1e52d28d6c2f3013d5b4dd853da706ea93c5922e2dfdf2",
+    "scope": "Vitest source hunks only"
+  },
+  {
+    "path": "diagnostics/block08-isolation-ablation/adapt-enable-isolation-at-zero/project-source.patch",
+    "original_patch_sha256": "b8c9e3defc17f09e68ab4b206cb67b7c1c0d54a03cc8aa1816a39baffead8c03",
+    "export_sha256": "a78460a582ba403bc77db645de18146b3baa323fa49314e6d02811d39b52ef17",
+    "scope": "Vitest source hunks only"
+  }
+]

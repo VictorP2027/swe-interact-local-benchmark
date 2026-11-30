@@ -11,4 +11,5 @@ node_modules/
 
 # Local benchmark workspaces and raw traces
 adapt-pilot/output*/
+adapt-pilot/.output*.lock
 adapt-pilot/.image-cycle.lock

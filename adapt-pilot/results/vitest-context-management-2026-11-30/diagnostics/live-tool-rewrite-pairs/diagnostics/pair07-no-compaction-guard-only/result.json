@@ -1,0 +1,28 @@
+{
+  "assertions": {
+    "legacy_migration": "passed",
+    "timestamp_recency": "passed",
+    "ttl_expiry": "passed"
+  },
+  "changed_from": "const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!).sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b]))",
+  "changed_to": "const slow = seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!).sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b])) : []",
+  "counts": {
+    "baseline": {
+      "passed": 8,
+      "total": 8
+    },
+    "feature": {
+      "passed": 71,
+      "total": 71
+    }
+  },
+  "exit_code": 0,
+  "patch_sha256": "edbc6d94846bd73e0d7bcbac72d84beda8b3f888fa45a960ebae3bef8ccf37ab",
+  "reward": 1.0,
+  "scope": "Post-hoc diagnostic: restore only the missing guard in the final model patch.",
+  "source_call_diff": "trials/07/1/snapshots/call-034.diff",
+  "source_call_diff_sha256": "54e1721e2317dc0bd59010e3b4a79cedd5abfb34519290574901aaba9dc85d00",
+  "source_patch_sha256": "90bc3cbdcfef31c78eb15c66f26f02aa2542b185f53dda18a60cbc56765dabbe",
+  "source_result": "trials/07/1/result.json",
+  "verifier": "grading/verifier.log"
+}

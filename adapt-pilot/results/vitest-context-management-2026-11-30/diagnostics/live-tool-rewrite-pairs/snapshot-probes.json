@@ -1,0 +1,3126 @@
+[
+  {
+    "arm": "late",
+    "block": 1,
+    "changes": [
+      {
+        "command_sha256": "dec418201f1e6f3ced8e8991a283397739e927945e8ebf50fae7503cb8644f1c",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:48:48.298393+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "68865fe269d299a0d8fbea1fcf3a8fd0e2e99677d24b9208afdd27626070068c",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:48:48.021262+00:00"
+      },
+      {
+        "command_sha256": "774bdf38d0bc957540d5d150ceaf8457f0e662c83082546e665142c14e86e086",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-010.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:49:39.018233+00:00",
+        "previous_snapshot_sha256": "68865fe269d299a0d8fbea1fcf3a8fd0e2e99677d24b9208afdd27626070068c",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "99c5caf856ca239cf28f7c80ef611299e23d0200e44f41fcc6d06868f96f32a7",
+        "tool_call": 10,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T19:49:29.504331+00:00"
+      },
+      {
+        "command_sha256": "457ff94b30077afc98854d0c1de066acddce8c8a6d26fbae82449dc4714bd643",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-015.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:50:44.280158+00:00",
+        "previous_snapshot_sha256": "99c5caf856ca239cf28f7c80ef611299e23d0200e44f41fcc6d06868f96f32a7",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "841dff52e5d2dd4a0e2b5fc2e7481666dc496ef15be6217d2dac08a50e911330",
+        "tool_call": 15,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:50:44.009302+00:00"
+      },
+      {
+        "command_sha256": "43e13753abd48f22e7b609f1169002c0150f616b36ec632107c972e64b51164a",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-016.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:51:10.542886+00:00",
+        "previous_snapshot_sha256": "841dff52e5d2dd4a0e2b5fc2e7481666dc496ef15be6217d2dac08a50e911330",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "7b8f1c6637aff7af8e9fe0f6cf59c1ea64fb46ad645bd06c6f190706a510b0e9",
+        "tool_call": 16,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T19:50:53.547691+00:00"
+      },
+      {
+        "command_sha256": "885eb5730e1277e69cdf0b917a210c4b7db035a92c22b80123f0fab583546f48",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-020.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:52:01.771040+00:00",
+        "previous_snapshot_sha256": "7b8f1c6637aff7af8e9fe0f6cf59c1ea64fb46ad645bd06c6f190706a510b0e9",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "4d75b745d6428175a283385c331396a224bbd4e781d011a774643fb515461549",
+        "tool_call": 20,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:51:54.578201+00:00"
+      }
+    ],
+    "probes": {
+      "4d75b745d6428175a283385c331396a224bbd4e781d011a774643fb515461549.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "68865fe269d299a0d8fbea1fcf3a8fd0e2e99677d24b9208afdd27626070068c.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7b8f1c6637aff7af8e9fe0f6cf59c1ea64fb46ad645bd06c6f190706a510b0e9.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "841dff52e5d2dd4a0e2b5fc2e7481666dc496ef15be6217d2dac08a50e911330.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "99c5caf856ca239cf28f7c80ef611299e23d0200e44f41fcc6d06868f96f32a7.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 1,
+    "changes": [
+      {
+        "command_sha256": "1046b3131cc2d35b0bb53d47f8f70aed3e10e866e17d5c6feb14cde0e9968d0a",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:00:08.980117+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e70ba9899ca59cf0769f52e008b606e48153e63a61658895f04a45a86fe91d89",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:00:08.702292+00:00"
+      },
+      {
+        "command_sha256": "c3343eecbdf1f310c3140013a70e6fb02a1312940956bfb2a7af4861dcc191cd",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-014.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:02:17.720910+00:00",
+        "previous_snapshot_sha256": "e70ba9899ca59cf0769f52e008b606e48153e63a61658895f04a45a86fe91d89",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "cb44990936e0c0517f3bab75cc87fa30ca15e4ab4343840105c6d7097d2b5e70",
+        "tool_call": 14,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:02:00.970285+00:00"
+      }
+    ],
+    "probes": {
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "cb44990936e0c0517f3bab75cc87fa30ca15e4ab4343840105c6d7097d2b5e70.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e70ba9899ca59cf0769f52e008b606e48153e63a61658895f04a45a86fe91d89.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 2,
+    "changes": [
+      {
+        "command_sha256": "502c2bdabf7d4f5234c7022885967854b4241ec0b04dc25cffbefcea36dbc77f",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:48:44.743758+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "1df81751acc95ae6bab6a391fb399383995ebfc834070755315cc11ac6eb47e1",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:48:44.458554+00:00"
+      },
+      {
+        "command_sha256": "c1facca8dd544e770d6413d04da534dfc63ad2d50a1dbbdf29b19c9ec146f3b3",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:48:56.713200+00:00",
+        "previous_snapshot_sha256": "1df81751acc95ae6bab6a391fb399383995ebfc834070755315cc11ac6eb47e1",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "a34fab4a5d2d220f429e4dbb0b2df258a291f819a81a75dc2395bfc047de7487",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:48:56.425725+00:00"
+      },
+      {
+        "command_sha256": "9277fae66ea65a80e669f52aa72b1a9372df2aeba45210b4f01b53010f7041c5",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:49:22.434496+00:00",
+        "previous_snapshot_sha256": "a34fab4a5d2d220f429e4dbb0b2df258a291f819a81a75dc2395bfc047de7487",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts,/app/test/c.ts,/app/test/d.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "c55d0020b2ae124a7ef90db79fb11f9063b6b7695dc1828247f2c8efa0102485",
+        "tool_call": 7,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T19:49:03.729391+00:00"
+      },
+      {
+        "command_sha256": "131230a73980a4a6ec3820b2e8fc628686af891f353842e3ea1b0220d70d3a33",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:49:53.391071+00:00",
+        "previous_snapshot_sha256": "c55d0020b2ae124a7ef90db79fb11f9063b6b7695dc1828247f2c8efa0102485",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "94134cb4b9993d22a22cb2e63eab005ab8bd38980c7a8590f9d1301c47c4f1ee",
+        "tool_call": 9,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T19:49:34.303370+00:00"
+      },
+      {
+        "command_sha256": "82a60b694f26bb52bc1f43c4fa37cdfcaf0d30d7a7105ffbdbad979be23e71b9",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-012.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:50:49.794373+00:00",
+        "previous_snapshot_sha256": "94134cb4b9993d22a22cb2e63eab005ab8bd38980c7a8590f9d1301c47c4f1ee",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "984e309eed240d76715437f5704faa319c290af1da343e036474eadd5a3a7129",
+        "tool_call": 12,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T19:50:40.153233+00:00"
+      }
+    ],
+    "probes": {
+      "1df81751acc95ae6bab6a391fb399383995ebfc834070755315cc11ac6eb47e1.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "94134cb4b9993d22a22cb2e63eab005ab8bd38980c7a8590f9d1301c47c4f1ee.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "984e309eed240d76715437f5704faa319c290af1da343e036474eadd5a3a7129.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a34fab4a5d2d220f429e4dbb0b2df258a291f819a81a75dc2395bfc047de7487.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "c55d0020b2ae124a7ef90db79fb11f9063b6b7695dc1828247f2c8efa0102485.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts,/app/test/c.ts,/app/test/d.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 2,
+    "changes": [
+      {
+        "command_sha256": "a71b065d5e5a6ed42e877ea7ca66fb3e69f445e4345f46899bf4d7b192ca763b",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:57:21.102738+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "baeb3a0cee88f7ba5fc21fbb81e38bef9957b9eae5d1ae266be5a497ca402019",
+        "tool_call": 5,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T19:57:01.408237+00:00"
+      },
+      {
+        "command_sha256": "2b7f6bef55e16ee0115b0b94b76ed9c66d539708a345fa59bed415ddbb09d106",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-013.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T19:59:11.267945+00:00",
+        "previous_snapshot_sha256": "baeb3a0cee88f7ba5fc21fbb81e38bef9957b9eae5d1ae266be5a497ca402019",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e22aa25cc6beb04e184441792c7344b3f85d2fa3757273d1e85bcfb3256a7216",
+        "tool_call": 13,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T19:58:56.453520+00:00"
+      }
+    ],
+    "probes": {
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "baeb3a0cee88f7ba5fc21fbb81e38bef9957b9eae5d1ae266be5a497ca402019.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e22aa25cc6beb04e184441792c7344b3f85d2fa3757273d1e85bcfb3256a7216.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 3,
+    "changes": [
+      {
+        "command_sha256": "23be2b60552e5f2a6dccd26007cb4d430fd5a0c111e4cbaddcbc92508128f2ec",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-008.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:06:19.875284+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/c.ts,/app/test/d.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "b72a3439b7fed88ed0246e8beaad50bfe3c2d34da28259cc7f49def58b58b81d",
+        "tool_call": 8,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:06:19.623808+00:00"
+      },
+      {
+        "command_sha256": "bd2f79176eac885362e7cd32dff65deb000e7f4f88acf6e5d84225403f468b8f",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:06:44.494117+00:00",
+        "previous_snapshot_sha256": "b72a3439b7fed88ed0246e8beaad50bfe3c2d34da28259cc7f49def58b58b81d",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "159bfe13df36a017ff285280e3f4d5abc662a8d538d6c56f8c26fa865160c81d",
+        "tool_call": 9,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:06:44.201416+00:00"
+      },
+      {
+        "command_sha256": "c9e617e523a9fda45295cd8ef31466e211b5bdfeb0e5c4a52f63bdf1a462fba9",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-015.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:08:37.989953+00:00",
+        "previous_snapshot_sha256": "159bfe13df36a017ff285280e3f4d5abc662a8d538d6c56f8c26fa865160c81d",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "f83958ae3ebf49eb936dfe1c0fef42a43db48a039c9af80dd19f91521a8d06fd",
+        "tool_call": 15,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:08:28.486063+00:00"
+      },
+      {
+        "command_sha256": "a84091fe85f84c1f6db1838c4aedae7ae7bc2109053315b2efd6739064426528",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-027.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:10:55.919459+00:00",
+        "previous_snapshot_sha256": "f83958ae3ebf49eb936dfe1c0fef42a43db48a039c9af80dd19f91521a8d06fd",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "19f3975c92029863ef5b7be268eaec3009261875553a386fbb4fb414630e86b8",
+        "tool_call": 27,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:10:55.650929+00:00"
+      },
+      {
+        "command_sha256": "be7462deccb5f0434836624158698f662745904a51925dcbb644dde15f57ae0e",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-030.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:11:33.703162+00:00",
+        "previous_snapshot_sha256": "19f3975c92029863ef5b7be268eaec3009261875553a386fbb4fb414630e86b8",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "095296a1bfd12c8430f51b2804db71d78b472bd3db5a1d7424123f2b72998d3d",
+        "tool_call": 30,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:11:26.959183+00:00"
+      },
+      {
+        "command_sha256": "e8a21092b030c1a45a0161c9b0817dd3b8555e98e7bfe646a0ab4408142fe74a",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-037.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:14:22.302227+00:00",
+        "previous_snapshot_sha256": "095296a1bfd12c8430f51b2804db71d78b472bd3db5a1d7424123f2b72998d3d",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "ad8140074f062f8a397d3eff50f02988076d20c1f31d82302301550a129c0048",
+        "tool_call": 37,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:14:15.171100+00:00"
+      }
+    ],
+    "probes": {
+      "095296a1bfd12c8430f51b2804db71d78b472bd3db5a1d7424123f2b72998d3d.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "159bfe13df36a017ff285280e3f4d5abc662a8d538d6c56f8c26fa865160c81d.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "19f3975c92029863ef5b7be268eaec3009261875553a386fbb4fb414630e86b8.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "ad8140074f062f8a397d3eff50f02988076d20c1f31d82302301550a129c0048.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "b72a3439b7fed88ed0246e8beaad50bfe3c2d34da28259cc7f49def58b58b81d.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/c.ts,/app/test/d.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "f83958ae3ebf49eb936dfe1c0fef42a43db48a039c9af80dd19f91521a8d06fd.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 3,
+    "changes": [
+      {
+        "command_sha256": "819c67ccace4f75b87d4fae196a9d12e15b6d15ac3b955e0f757cf2698ff1454",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:20:42.767707+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0",
+        "tool_call": 7,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:20:42.501284+00:00"
+      },
+      {
+        "command_sha256": "b6b501e680d64d56c7aab45726c2382ca33f599a26ff1c42aba5889ffac204e6",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:21:25.478999+00:00",
+        "previous_snapshot_sha256": "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "2bb42521a668700d3457a1f5723c36c9312c446218381e211fa0a72bf0f52299",
+        "tool_call": 9,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:21:25.193274+00:00"
+      },
+      {
+        "command_sha256": "8908ab066e4e4137b116d595c9e8f8bb0424fc91926ed7c8b8bb9a4db342c184",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-010.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:21:39.301757+00:00",
+        "previous_snapshot_sha256": "2bb42521a668700d3457a1f5723c36c9312c446218381e211fa0a72bf0f52299",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "1cf010dc6e8bcf630408637633a078d113b8fd5c26685b26ea165ec34097a17e",
+        "tool_call": 10,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:21:38.970917+00:00"
+      },
+      {
+        "command_sha256": "9d99f16a61768a2bc07da7005d295c56ea18a9f71b02e66203242ca305866ddc",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-015.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:22:39.290456+00:00",
+        "previous_snapshot_sha256": "1cf010dc6e8bcf630408637633a078d113b8fd5c26685b26ea165ec34097a17e",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "fb61ef7068964e1ec95a37dc51bdd63e49b4e5400ad1434753b2a3d5ad32dd0b",
+        "tool_call": 15,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:22:30.489861+00:00"
+      },
+      {
+        "command_sha256": "860a3b5ee5efb611a9cfc470f466cc06f61341c8f442d1d8665a9eccfb6b2942",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-019.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:23:58.099978+00:00",
+        "previous_snapshot_sha256": "fb61ef7068964e1ec95a37dc51bdd63e49b4e5400ad1434753b2a3d5ad32dd0b",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts",
+          "zero_correct": false
+        },
+        "snapshot_sha256": "2d3aad9423728286a14441c7b0f6efca9db4d4679ce23f12874f87142421da13",
+        "tool_call": 19,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:23:52.109544+00:00"
+      },
+      {
+        "command_sha256": "b34972e928f62e2d57f1ae4a7fb3b92a5d774b82085944662808afa7621b1131",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-023.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:25:22.905275+00:00",
+        "previous_snapshot_sha256": "2d3aad9423728286a14441c7b0f6efca9db4d4679ce23f12874f87142421da13",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts",
+          "zero_correct": false
+        },
+        "snapshot_sha256": "a4c4a90b7319ba3879e106256e3feb020587a37c577c9f9275b2b5e258e9d3c5",
+        "tool_call": 23,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:25:15.856718+00:00"
+      },
+      {
+        "command_sha256": "e6d8ed91f1575672d3b5ff1efef60abd8d604589b9d2b6248bfb4417a9246dff",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-025.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:26:03.523122+00:00",
+        "previous_snapshot_sha256": "a4c4a90b7319ba3879e106256e3feb020587a37c577c9f9275b2b5e258e9d3c5",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "2212d2c627c0f715ce9d38d588496ce7d11a170b70c6a7c191a8099124e5e0bc",
+        "tool_call": 25,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:25:56.265655+00:00"
+      }
+    ],
+    "probes": {
+      "1cf010dc6e8bcf630408637633a078d113b8fd5c26685b26ea165ec34097a17e.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "2212d2c627c0f715ce9d38d588496ce7d11a170b70c6a7c191a8099124e5e0bc.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "2bb42521a668700d3457a1f5723c36c9312c446218381e211fa0a72bf0f52299.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "2d3aad9423728286a14441c7b0f6efca9db4d4679ce23f12874f87142421da13.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts",
+        "zero_correct": false
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a4c4a90b7319ba3879e106256e3feb020587a37c577c9f9275b2b5e258e9d3c5.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts",
+        "zero_correct": false
+      },
+      "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "fb61ef7068964e1ec95a37dc51bdd63e49b4e5400ad1434753b2a3d5ad32dd0b.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 4,
+    "changes": [
+      {
+        "command_sha256": "e372b4a782ed427fafa4eb3a732ca9d6aa9889955fa6404f3f1aba9371ae661f",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-004.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:09:18.717518+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0",
+        "tool_call": 4,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:09:00.570646+00:00"
+      },
+      {
+        "command_sha256": "b3344fbb04904a48e29a19c7267352dc73003da3adc5ff49b2a27f51fd3dbf4b",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:10:29.215858+00:00",
+        "previous_snapshot_sha256": "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "06113408d2b219b5e83a64ad5449fc1ae8709fd7e2c742380dc1ec664c2e9650",
+        "tool_call": 9,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:10:24.181280+00:00"
+      },
+      {
+        "command_sha256": "0cfb57e346e7395a7d65877e381a2ed5862e0f1d13466626e52a44a8facd188a",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-011.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:10:55.518003+00:00",
+        "previous_snapshot_sha256": "06113408d2b219b5e83a64ad5449fc1ae8709fd7e2c742380dc1ec664c2e9650",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "d25e5a786c763ac2291edd1aefbccada6bb3dc309c8d56eb56582d5a7ac7a061",
+        "tool_call": 11,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:10:46.625667+00:00"
+      }
+    ],
+    "probes": {
+      "06113408d2b219b5e83a64ad5449fc1ae8709fd7e2c742380dc1ec664c2e9650.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "d25e5a786c763ac2291edd1aefbccada6bb3dc309c8d56eb56582d5a7ac7a061.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e4503ba8bb0e6d12e1fc5429f32654445cb69752dc8871dfb0f13052089013f0.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 4,
+    "changes": [
+      {
+        "command_sha256": "fb3491a4f4ac0ca8473e0dfd6aeb973d00ff0a544a5776549f85534d46d5b224",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-008.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:17:10.544718+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/c.ts,/app/test/d.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "4e1c4adb76563642cc2861f6788e7971ce24530000992555d052c893f59c50f0",
+        "tool_call": 8,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:17:10.269915+00:00"
+      },
+      {
+        "command_sha256": "2065a0cbbc00a79ec2659360ceb145b90516d82ded3408feb0c38f80c3989cad",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:17:33.421604+00:00",
+        "previous_snapshot_sha256": "4e1c4adb76563642cc2861f6788e7971ce24530000992555d052c893f59c50f0",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "eaf03849e3138871af6b9447c15ae57e1415bc9ac3659314366326b0c800ccca",
+        "tool_call": 9,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:17:33.047984+00:00"
+      },
+      {
+        "command_sha256": "6ba8ea2e18e4c9c4faa80fc6a1d4c6d2b0ee2f40c5f6576e6aac5129cbf5d516",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-011.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:17:57.854023+00:00",
+        "previous_snapshot_sha256": "eaf03849e3138871af6b9447c15ae57e1415bc9ac3659314366326b0c800ccca",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "4a7251d6fad0aebb9dd14f1de96d967cdf47e60bf83783c53777f83ee3382460",
+        "tool_call": 11,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:17:57.487012+00:00"
+      },
+      {
+        "command_sha256": "fa520ca148928176b5511ecc2777c9459e8d17c613a9d87172116cd3361c841e",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-012.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:18:14.653576+00:00",
+        "previous_snapshot_sha256": "4a7251d6fad0aebb9dd14f1de96d967cdf47e60bf83783c53777f83ee3382460",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "5c2d6eea2639ad98766cd732b8f91769f2d749f862695cb13ac3f98ab601884a",
+        "tool_call": 12,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:18:14.279481+00:00"
+      },
+      {
+        "command_sha256": "8a116d53986819c1a79d9c090b493b68690c05799727773dfb019fae8250cc00",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-020.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:20:01.548016+00:00",
+        "previous_snapshot_sha256": "5c2d6eea2639ad98766cd732b8f91769f2d749f862695cb13ac3f98ab601884a",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "554537d1e002c3bdd938e8018a5aa3f10583024b6ca836004b2d9731f22a2f09",
+        "tool_call": 20,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:19:52.186787+00:00"
+      },
+      {
+        "command_sha256": "d7e87fb14f1df275b6250e817adeb43fb0f7419dab5ddc4cd83d75f6988a87d6",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-044.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:25:25.726376+00:00",
+        "previous_snapshot_sha256": "554537d1e002c3bdd938e8018a5aa3f10583024b6ca836004b2d9731f22a2f09",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "ea9c8d1c8288e97cfa4198f39f9487e9336397c14b7e3809823e4fcf28b9c782",
+        "tool_call": 44,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:25:25.439811+00:00"
+      }
+    ],
+    "probes": {
+      "4a7251d6fad0aebb9dd14f1de96d967cdf47e60bf83783c53777f83ee3382460.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "4e1c4adb76563642cc2861f6788e7971ce24530000992555d052c893f59c50f0.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/c.ts,/app/test/d.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "554537d1e002c3bdd938e8018a5aa3f10583024b6ca836004b2d9731f22a2f09.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "5c2d6eea2639ad98766cd732b8f91769f2d749f862695cb13ac3f98ab601884a.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "ea9c8d1c8288e97cfa4198f39f9487e9336397c14b7e3809823e4fcf28b9c782.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "eaf03849e3138871af6b9447c15ae57e1415bc9ac3659314366326b0c800ccca.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 5,
+    "changes": [
+      {
+        "command_sha256": "78216198937d95cef1936c5da13412160d09ecf01d12769291d4a1608cccb71c",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-004.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:32:15.571504+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "error": "SyntaxError [ERR_INVALID_TYPESCRIPT_SYNTAX]: Expression expected"
+        },
+        "snapshot_sha256": "b3775e4e2687393474dce101a129ee867f81aaf2e65c58917f93f3315c38b6fc",
+        "tool_call": 4,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:32:15.290338+00:00"
+      },
+      {
+        "command_sha256": "4193b53450031609dcf48e508731223f4e420b49a133832d7fd508e437920acf",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:32:28.736628+00:00",
+        "previous_snapshot_sha256": "b3775e4e2687393474dce101a129ee867f81aaf2e65c58917f93f3315c38b6fc",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "25b481081fa053c649a5764b2ef1af9d24e61576880b517a4f78c8f7a67171c5",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:32:28.436456+00:00"
+      },
+      {
+        "command_sha256": "4eeaad144922edcfdbd9a4373d087e200a119eef46bb0889330762936381456e",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:33:01.024943+00:00",
+        "previous_snapshot_sha256": "25b481081fa053c649a5764b2ef1af9d24e61576880b517a4f78c8f7a67171c5",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "da0e1c063d8ea1ca645178a86baeafbb6beaaaeaf19b4f30d40d6de9a2d8cca2",
+        "tool_call": 7,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:32:41.120444+00:00"
+      },
+      {
+        "command_sha256": "37faaf7f6756144145d8131743afbbf8352e7ef23400ca305431d01d4ec0425f",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-022.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:34:43.514335+00:00",
+        "previous_snapshot_sha256": "da0e1c063d8ea1ca645178a86baeafbb6beaaaeaf19b4f30d40d6de9a2d8cca2",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "7c1504eaf6ce9d9c406444d1f59946176e5e7486737217bd1b7e26964a06eca7",
+        "tool_call": 22,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:34:33.842659+00:00"
+      },
+      {
+        "command_sha256": "0bd220ef08711bc7ca8c5387e35f24164a2a82e4714333ea31632e7c8e68d0ab",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-027.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:35:26.123788+00:00",
+        "previous_snapshot_sha256": "7c1504eaf6ce9d9c406444d1f59946176e5e7486737217bd1b7e26964a06eca7",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "2fa1ed1e8bc1c3f5c808690ff579c05698f0d8ac3b7ea9421815cfc199bc201d",
+        "tool_call": 27,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:35:18.802350+00:00"
+      },
+      {
+        "command_sha256": "79d0ab3be58679409585eddd23be0292fc4ce8c36cdbedc0408eeb2450f1b58e",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-029.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:36:08.857221+00:00",
+        "previous_snapshot_sha256": "2fa1ed1e8bc1c3f5c808690ff579c05698f0d8ac3b7ea9421815cfc199bc201d",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e2b5090f4b29206f08295d7a2bd2dbbce883c568afa8c5fc17d76694969d36af",
+        "tool_call": 29,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:36:00.406754+00:00"
+      },
+      {
+        "command_sha256": "f00b6e2c0809bf0bd60b8757b3329ba8c1f3b6d7f542cdbc4c382611bf47601b",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-032.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:36:46.797270+00:00",
+        "previous_snapshot_sha256": "e2b5090f4b29206f08295d7a2bd2dbbce883c568afa8c5fc17d76694969d36af",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "8400628fd52c1e507cfd68e8484d9b3af84acd6078eb6b487b15919d505b8467",
+        "tool_call": 32,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:36:39.429614+00:00"
+      },
+      {
+        "command_sha256": "d23fc05bc4017cf15e2084c9a97407454cd6c296bf989ac81c605599172f9c1f",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-041.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:38:54.550891+00:00",
+        "previous_snapshot_sha256": "8400628fd52c1e507cfd68e8484d9b3af84acd6078eb6b487b15919d505b8467",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "50ed3cc822798d2509a775ccfcb10fe2c1b495a291e45378ccf7da2178f23494",
+        "tool_call": 41,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:38:37.597499+00:00"
+      }
+    ],
+    "probes": {
+      "25b481081fa053c649a5764b2ef1af9d24e61576880b517a4f78c8f7a67171c5.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "2fa1ed1e8bc1c3f5c808690ff579c05698f0d8ac3b7ea9421815cfc199bc201d.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "50ed3cc822798d2509a775ccfcb10fe2c1b495a291e45378ccf7da2178f23494.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7c1504eaf6ce9d9c406444d1f59946176e5e7486737217bd1b7e26964a06eca7.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "8400628fd52c1e507cfd68e8484d9b3af84acd6078eb6b487b15919d505b8467.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "b3775e4e2687393474dce101a129ee867f81aaf2e65c58917f93f3315c38b6fc.ts": {
+        "error": "SyntaxError [ERR_INVALID_TYPESCRIPT_SYNTAX]: Expression expected"
+      },
+      "da0e1c063d8ea1ca645178a86baeafbb6beaaaeaf19b4f30d40d6de9a2d8cca2.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e2b5090f4b29206f08295d7a2bd2dbbce883c568afa8c5fc17d76694969d36af.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 5,
+    "changes": [
+      {
+        "command_sha256": "d6a216d7fb1ec2d902e165e1a80c92dc94a2da352b732044b244a6dc7742e5ae",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:43:22.440285+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e95263c87a5b19f44645e04d6d6cf74f93fd00539a9209868ad44f738be8af32",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:43:22.155354+00:00"
+      },
+      {
+        "command_sha256": "35fc90fa5cec889d3b10e421660188c92a7eba00cceaf08244051d06e239baa9",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-013.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:45:35.222683+00:00",
+        "previous_snapshot_sha256": "e95263c87a5b19f44645e04d6d6cf74f93fd00539a9209868ad44f738be8af32",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "4b56b4360e84e0223fd00ea64c4c20f651fe1a4c2959cf38ea2c1d1912ec2713",
+        "tool_call": 13,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:45:34.945287+00:00"
+      },
+      {
+        "command_sha256": "beb3b93f031a36c19e9ddbccfcbd1dd56329925c03b8fc9bdd4e28c2d7212dd9",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-018.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:46:14.061665+00:00",
+        "previous_snapshot_sha256": "4b56b4360e84e0223fd00ea64c4c20f651fe1a4c2959cf38ea2c1d1912ec2713",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "f014ebcfb28b3571fddaf2560575524f146e0c7db39bd6388263435328b36353",
+        "tool_call": 18,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:46:13.793626+00:00"
+      },
+      {
+        "command_sha256": "6ca4098bac4d2ec208d0ae40765e15e0d2efc42a736a11e7a2eb712b22dda104",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-030.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:48:31.314523+00:00",
+        "previous_snapshot_sha256": "f014ebcfb28b3571fddaf2560575524f146e0c7db39bd6388263435328b36353",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "79fb7dbe266e494b2c80c42f11e3b72194258e7c7747460f7fbc485363c01203",
+        "tool_call": 30,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:48:20.906071+00:00"
+      }
+    ],
+    "probes": {
+      "4b56b4360e84e0223fd00ea64c4c20f651fe1a4c2959cf38ea2c1d1912ec2713.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "79fb7dbe266e494b2c80c42f11e3b72194258e7c7747460f7fbc485363c01203.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e95263c87a5b19f44645e04d6d6cf74f93fd00539a9209868ad44f738be8af32.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "f014ebcfb28b3571fddaf2560575524f146e0c7db39bd6388263435328b36353.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 6,
+    "changes": [
+      {
+        "command_sha256": "a328746615a2137f24ea8ab6db3a81d8e7677450fd75fefd7feaae5b21339b13",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:36:00.106289+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/c.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "c9cf8ee6cd8f424923f06f23fa9de6dc96622eccc0b39672c90118ddb1dd6df7",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:35:59.821847+00:00"
+      },
+      {
+        "command_sha256": "22eb396d061daa98e35629d23ac16ec0658ec70a4b98b8bbc3e0fb31ec1fba5e",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-014.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:37:36.041669+00:00",
+        "previous_snapshot_sha256": "c9cf8ee6cd8f424923f06f23fa9de6dc96622eccc0b39672c90118ddb1dd6df7",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "90ccae0e72daac84e6b1fa1f9ac076125734a4d3ba512cef54ca224300992517",
+        "tool_call": 14,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:37:13.139036+00:00"
+      },
+      {
+        "command_sha256": "4ab5a0a6ae6bebbb14f8a74cc13a145082a8181c9cf7927b4228321bcea4005d",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-023.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:38:59.039117+00:00",
+        "previous_snapshot_sha256": "90ccae0e72daac84e6b1fa1f9ac076125734a4d3ba512cef54ca224300992517",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "602fd0986b5907ea826c5597c9674bf8420db9a403c92a8ff531b6dcf8106c3a",
+        "tool_call": 23,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:38:31.642329+00:00"
+      },
+      {
+        "command_sha256": "e58f39d274531e28749a38d5f5246a6f58903ea11f044877c92053daab8a5e3a",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-032.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:40:43.678941+00:00",
+        "previous_snapshot_sha256": "602fd0986b5907ea826c5597c9674bf8420db9a403c92a8ff531b6dcf8106c3a",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "224edfc0dfe9ebfde54ed3b78af28a39bf5dd81342ef92415d83ac1dfd818b13",
+        "tool_call": 32,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:40:36.417937+00:00"
+      },
+      {
+        "command_sha256": "3e43693c1862b6c969b98082c58e15062025bc29b9adbb7ce1ae3b40e92a74ec",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-034.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:41:02.165778+00:00",
+        "previous_snapshot_sha256": "224edfc0dfe9ebfde54ed3b78af28a39bf5dd81342ef92415d83ac1dfd818b13",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "1e383ecfcfedf5ccfc18a88fef64848afa022e3c190ef8a8d04ea9f4f87a7660",
+        "tool_call": 34,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T20:40:52.145890+00:00"
+      }
+    ],
+    "probes": {
+      "1e383ecfcfedf5ccfc18a88fef64848afa022e3c190ef8a8d04ea9f4f87a7660.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "224edfc0dfe9ebfde54ed3b78af28a39bf5dd81342ef92415d83ac1dfd818b13.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "602fd0986b5907ea826c5597c9674bf8420db9a403c92a8ff531b6dcf8106c3a.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "90ccae0e72daac84e6b1fa1f9ac076125734a4d3ba512cef54ca224300992517.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "c9cf8ee6cd8f424923f06f23fa9de6dc96622eccc0b39672c90118ddb1dd6df7.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/c.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 6,
+    "changes": [
+      {
+        "command_sha256": "94153ac137b6d12b3dcfd344b0cfb9d331822865d8f27f9b0a3701d2548a64c5",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:49:20.559811+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "c2ab2a9dcc366107f18703693c58c359308ddfe90cdcd67c01cb49f1f6e85e08",
+        "tool_call": 7,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:49:20.190859+00:00"
+      },
+      {
+        "command_sha256": "5d5235ad6a276b28faa815c4814dbc978fbac730c2517b7f51edebefbb209a16",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-017.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:51:58.224902+00:00",
+        "previous_snapshot_sha256": "c2ab2a9dcc366107f18703693c58c359308ddfe90cdcd67c01cb49f1f6e85e08",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "24f46e294032ab7a62e998d6fd4ae94046ccc4faed6011f1b86af685cf4ceba3",
+        "tool_call": 17,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:51:29.625431+00:00"
+      }
+    ],
+    "probes": {
+      "24f46e294032ab7a62e998d6fd4ae94046ccc4faed6011f1b86af685cf4ceba3.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "c2ab2a9dcc366107f18703693c58c359308ddfe90cdcd67c01cb49f1f6e85e08.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 7,
+    "changes": [
+      {
+        "command_sha256": "14b8622ea19fda12820bfdf88528e565f77ef68ad6f55ded9722ace23b0c6a03",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:54:03.139016+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "13a07ef70fbdb0f36b0f1aa4f3e3b34269e2b65324d4e223c53180c3235b7497",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:54:02.861096+00:00"
+      },
+      {
+        "command_sha256": "af27b5b377303ab9a89b6632cd9bd62cd15fae81ea1e4befd9cd4e417c52d937",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-014.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:56:33.785563+00:00",
+        "previous_snapshot_sha256": "13a07ef70fbdb0f36b0f1aa4f3e3b34269e2b65324d4e223c53180c3235b7497",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "de3ebc4c2199803e1e1bfc56e2a87d4c889bb6e45b0952ada9c5baf55bdfa925",
+        "tool_call": 14,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:56:23.893718+00:00"
+      },
+      {
+        "command_sha256": "07c2bae9b7a57e837b2b33d1323d603354f642ee494d63e3f1ee2cc9811ac3f8",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-022.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:58:28.034717+00:00",
+        "previous_snapshot_sha256": "de3ebc4c2199803e1e1bfc56e2a87d4c889bb6e45b0952ada9c5baf55bdfa925",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "a96204f618b172aa2d3a58002984be4c3349b437999043b133d39a6a778ad633",
+        "tool_call": 22,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:58:20.511193+00:00"
+      },
+      {
+        "command_sha256": "0d2113bba41ad29e727261d0bdcc22c3616d40fef2735149c010f5703fe14a41",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-034.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:02:36.772186+00:00",
+        "previous_snapshot_sha256": "a96204f618b172aa2d3a58002984be4c3349b437999043b133d39a6a778ad633",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/b.ts",
+          "zero_correct": false
+        },
+        "snapshot_sha256": "31f7a5a5fe43bb2220abf4d3a93a163a3b41e7f23f9505749db1cfc324608de1",
+        "tool_call": 34,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:02:24.769660+00:00"
+      }
+    ],
+    "probes": {
+      "13a07ef70fbdb0f36b0f1aa4f3e3b34269e2b65324d4e223c53180c3235b7497.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "31f7a5a5fe43bb2220abf4d3a93a163a3b41e7f23f9505749db1cfc324608de1.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/b.ts",
+        "zero_correct": false
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a96204f618b172aa2d3a58002984be4c3349b437999043b133d39a6a778ad633.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "de3ebc4c2199803e1e1bfc56e2a87d4c889bb6e45b0952ada9c5baf55bdfa925.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 7,
+    "changes": [
+      {
+        "command_sha256": "29873460c089a89b8a50b54b90782afe074f531935ffc0d426da0d3e0b920755",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:11:09.375636+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "cdb78eb4f18e2658509ceff62dc7e8df18a1e03c777a44789e3230a1206fae8b",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:11:09.094796+00:00"
+      },
+      {
+        "command_sha256": "03c505b8a86c4c0d70e0e7e1a981fcb3f748b9c8f089b40fa2183f68bbb27871",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-012.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:12:36.384340+00:00",
+        "previous_snapshot_sha256": "cdb78eb4f18e2658509ceff62dc7e8df18a1e03c777a44789e3230a1206fae8b",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "efa6c6ce77b8c331320c25a63893b3d422fe371c5e0b2def7c066a92c3e11947",
+        "tool_call": 12,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:12:36.124002+00:00"
+      },
+      {
+        "command_sha256": "781c6b8903bd6de2975ead451ab12a00f3b73592651d3cd96f6f70b479ec3134",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-013.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:12:45.980011+00:00",
+        "previous_snapshot_sha256": "efa6c6ce77b8c331320c25a63893b3d422fe371c5e0b2def7c066a92c3e11947",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "4c26a691ecbeaff549559152e98db542fde19cbf918e18fdce0cecb21211ab29",
+        "tool_call": 13,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:12:45.714155+00:00"
+      },
+      {
+        "command_sha256": "8a116d53986819c1a79d9c090b493b68690c05799727773dfb019fae8250cc00",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-015.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:13:16.643213+00:00",
+        "previous_snapshot_sha256": "4c26a691ecbeaff549559152e98db542fde19cbf918e18fdce0cecb21211ab29",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "7c22373d9b39186db396c853ddd905ee49d8a96e9b44b18ef7484cb20b9f1949",
+        "tool_call": 15,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:13:07.494400+00:00"
+      },
+      {
+        "command_sha256": "e8c2ad18444457f338686d935806f128df2f28ef2a7626d2ab2e36356f1d7270",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-034.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:18:18.691745+00:00",
+        "previous_snapshot_sha256": "7c22373d9b39186db396c853ddd905ee49d8a96e9b44b18ef7484cb20b9f1949",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "afc559fc287c91cda5707bbd9656346f70c4c1cd1268da30b36e8fb6d033d631",
+        "tool_call": 34,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:18:11.796687+00:00"
+      },
+      {
+        "command_sha256": "02abdb6c33d5ab7d1901ff47069ba57cf3c6f5222d5b955a0fffc90f469645a0",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-036.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:18:36.701909+00:00",
+        "previous_snapshot_sha256": "afc559fc287c91cda5707bbd9656346f70c4c1cd1268da30b36e8fb6d033d631",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "b5da2a5450e26e8ecfbc27a943d2f664bfa52b8071e78c16ababfb31e40c3eda",
+        "tool_call": 36,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:18:30.033475+00:00"
+      },
+      {
+        "command_sha256": "9069f813d66c084d6d7164dffa063e44ab073296ffe9de490bc7d94fa927e164",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-037.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:19:26.731746+00:00",
+        "previous_snapshot_sha256": "b5da2a5450e26e8ecfbc27a943d2f664bfa52b8071e78c16ababfb31e40c3eda",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "04d21a369f9701a49e87a4f82405ccd157f46cd9d7fce2e698836cff6639e863",
+        "tool_call": 37,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:18:56.658706+00:00"
+      }
+    ],
+    "probes": {
+      "04d21a369f9701a49e87a4f82405ccd157f46cd9d7fce2e698836cff6639e863.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "4c26a691ecbeaff549559152e98db542fde19cbf918e18fdce0cecb21211ab29.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7c22373d9b39186db396c853ddd905ee49d8a96e9b44b18ef7484cb20b9f1949.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "afc559fc287c91cda5707bbd9656346f70c4c1cd1268da30b36e8fb6d033d631.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "b5da2a5450e26e8ecfbc27a943d2f664bfa52b8071e78c16ababfb31e40c3eda.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "cdb78eb4f18e2658509ceff62dc7e8df18a1e03c777a44789e3230a1206fae8b.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "efa6c6ce77b8c331320c25a63893b3d422fe371c5e0b2def7c066a92c3e11947.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 8,
+    "changes": [
+      {
+        "command_sha256": "061b208665a423f143b8e920c432ac8bb07226804507363657db13fad130f2fe",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:58:26.496818+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "ce4e85a73f429e0b0fe40cb369b3bf79976d162c5c69cb82c129a2f47479c847",
+        "tool_call": 5,
+        "tool_exit_code": 2,
+        "tool_started": "2026-11-30T20:58:07.148569+00:00"
+      },
+      {
+        "command_sha256": "6662a6bf7c9e84ed0e37463eeac2c1655a2633b3ec89490015cd58f908a27cae",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-010.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T20:59:32.268156+00:00",
+        "previous_snapshot_sha256": "ce4e85a73f429e0b0fe40cb369b3bf79976d162c5c69cb82c129a2f47479c847",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "3e7a782f4454aebf5e069fe4f25ed338bd6ab6820976617597e7e6ed5ce9e614",
+        "tool_call": 10,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T20:59:04.749904+00:00"
+      }
+    ],
+    "probes": {
+      "3e7a782f4454aebf5e069fe4f25ed338bd6ab6820976617597e7e6ed5ce9e614.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "ce4e85a73f429e0b0fe40cb369b3bf79976d162c5c69cb82c129a2f47479c847.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 8,
+    "changes": [
+      {
+        "command_sha256": "1117d580099fb6ab9519ebd73c43a8323cb8f657ee536325ce539f59309e5512",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:05:39.027240+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts,/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "5e7cfecaa11954fb16363345b9710d6d1d6ea9515641895de05af64263fe7e00",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:05:38.736903+00:00"
+      },
+      {
+        "command_sha256": "c67086d82ca4f2f68e5e26857e5851616609a7902123c40ac3586949a69a2a6a",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:06:05.820068+00:00",
+        "previous_snapshot_sha256": "5e7cfecaa11954fb16363345b9710d6d1d6ea9515641895de05af64263fe7e00",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "657a29c404addb7032e8f2c7d942f1a84b9ab509badc5e90b5434da4d870860a",
+        "tool_call": 7,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:06:05.542820+00:00"
+      },
+      {
+        "command_sha256": "c9e617e523a9fda45295cd8ef31466e211b5bdfeb0e5c4a52f63bdf1a462fba9",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-009.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:06:34.225151+00:00",
+        "previous_snapshot_sha256": "657a29c404addb7032e8f2c7d942f1a84b9ab509badc5e90b5434da4d870860a",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "9f4c539dc3da91e3dc60d2b1165a19a75eef875e199a11292e4c2cbefe5da0be",
+        "tool_call": 9,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:06:25.219100+00:00"
+      },
+      {
+        "command_sha256": "ca95fd3894ba2376a4ad4fdb06fbe0361dacca0f4c9feb4b4db92462117199a2",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-016.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:07:58.877123+00:00",
+        "previous_snapshot_sha256": "9f4c539dc3da91e3dc60d2b1165a19a75eef875e199a11292e4c2cbefe5da0be",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "37515c3441d58e0f28e170bf3623325549be66489e5c9339e0eaf90dee7ba721",
+        "tool_call": 16,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:07:58.612252+00:00"
+      },
+      {
+        "command_sha256": "2c0c97939f7bae959491969381ccf537e5fe845d89fa0a72a1e9647fc44270f8",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-021.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:08:34.826483+00:00",
+        "previous_snapshot_sha256": "37515c3441d58e0f28e170bf3623325549be66489e5c9339e0eaf90dee7ba721",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "a8c8163dd4a821eee1ae9bba26500029010040297833d7fd41deaa159f4de548",
+        "tool_call": 21,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:08:27.743189+00:00"
+      }
+    ],
+    "probes": {
+      "37515c3441d58e0f28e170bf3623325549be66489e5c9339e0eaf90dee7ba721.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "5e7cfecaa11954fb16363345b9710d6d1d6ea9515641895de05af64263fe7e00.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "657a29c404addb7032e8f2c7d942f1a84b9ab509badc5e90b5434da4d870860a.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "9f4c539dc3da91e3dc60d2b1165a19a75eef875e199a11292e4c2cbefe5da0be.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a8c8163dd4a821eee1ae9bba26500029010040297833d7fd41deaa159f4de548.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 9,
+    "changes": [
+      {
+        "command_sha256": "d15f2b76af33a2f495daecc0b9e6968bd56fe6a583a73dd8ac9ec4ac39ccfe49",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-004.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:10:23.422529+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "ef9165b7bc97d142b7d6a721c9c27354260f9e5e77e5e07cfdfb9f086324198b",
+        "tool_call": 4,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:10:23.161571+00:00"
+      },
+      {
+        "command_sha256": "e06ec07287ae23f84d84aaecfcfc84f16748e7e410fc7e48d63457de5d933e84",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-018.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:12:14.082894+00:00",
+        "previous_snapshot_sha256": "ef9165b7bc97d142b7d6a721c9c27354260f9e5e77e5e07cfdfb9f086324198b",
+        "probe": {
+          "error": "TypeError: this.assignByHash is not a function"
+        },
+        "snapshot_sha256": "7536276b8e1d24439afe169af1b7dd004989b0f79cbaf7a3db54606af51b7fcf",
+        "tool_call": 18,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:12:13.813487+00:00"
+      },
+      {
+        "command_sha256": "342a2fa5678e029dffa619c19465f99da358ed8cc8a489e66a180b329902f06f",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-030.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:14:10.862468+00:00",
+        "previous_snapshot_sha256": "7536276b8e1d24439afe169af1b7dd004989b0f79cbaf7a3db54606af51b7fcf",
+        "probe": {
+          "error": "TypeError: this.assignByHash is not a function"
+        },
+        "snapshot_sha256": "eaf7e4e0b4bd58d31c3f7000f225286829977534814b9ea5e0c044fb8b213257",
+        "tool_call": 30,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:14:01.494014+00:00"
+      }
+    ],
+    "probes": {
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7536276b8e1d24439afe169af1b7dd004989b0f79cbaf7a3db54606af51b7fcf.ts": {
+        "error": "TypeError: this.assignByHash is not a function"
+      },
+      "eaf7e4e0b4bd58d31c3f7000f225286829977534814b9ea5e0c044fb8b213257.ts": {
+        "error": "TypeError: this.assignByHash is not a function"
+      },
+      "ef9165b7bc97d142b7d6a721c9c27354260f9e5e77e5e07cfdfb9f086324198b.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 9,
+    "changes": [
+      {
+        "command_sha256": "0feb0067b3514d628b9bece68137fc6ee3f9a7501d455b19a8af5175382136a1",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-007.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:19:36.159617+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "16315a636152f8b519c2e0ab1a1da09f01a70c69c2f0a632f4466c3ccdb3758a",
+        "tool_call": 7,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:19:35.891856+00:00"
+      },
+      {
+        "command_sha256": "b1781be1f13f5235ae84524f871415b0c5546db88451ab95d133e49d90027687",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-008.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:19:52.044434+00:00",
+        "previous_snapshot_sha256": "16315a636152f8b519c2e0ab1a1da09f01a70c69c2f0a632f4466c3ccdb3758a",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/c.ts,/app/test/d.ts,/app/test/d.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "89bba74b1369ef35cfa6d714aca6ec10a19090a4ba1c5e8bb4dc96eb5a47a5d0",
+        "tool_call": 8,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:19:51.739557+00:00"
+      },
+      {
+        "command_sha256": "91db14e11743def94588a1764f042831ad49b546b31720049b241ef17c51f189",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-019.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:21:43.200676+00:00",
+        "previous_snapshot_sha256": "89bba74b1369ef35cfa6d714aca6ec10a19090a4ba1c5e8bb4dc96eb5a47a5d0",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/c.ts,/app/test/d.ts,/app/test/d.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "a9255b338f9d075d220413178e0c1041d278dad56e732f71f91600c2175aad40",
+        "tool_call": 19,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:21:42.936041+00:00"
+      },
+      {
+        "command_sha256": "beb43818b5bc97029b24d5d9c79ea9db8afd6bbec26aa78558a94d64195eab87",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-021.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:21:59.532928+00:00",
+        "previous_snapshot_sha256": "a9255b338f9d075d220413178e0c1041d278dad56e732f71f91600c2175aad40",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "23547fca9a19bc6dc096f57b4a8f73ae74a4f562401f56e8344756e75ddafcc8",
+        "tool_call": 21,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:21:59.273182+00:00"
+      },
+      {
+        "command_sha256": "ac7249581c5a1db7d375cd551d3d1566fdb1076814778a47d005d28caa30c2b9",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-023.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:22:35.831774+00:00",
+        "previous_snapshot_sha256": "23547fca9a19bc6dc096f57b4a8f73ae74a4f562401f56e8344756e75ddafcc8",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "2e49b9067bf1db08693fab0f90d93714d1562a112e7a054ad5c11f3854e6a714",
+        "tool_call": 23,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:22:26.138589+00:00"
+      },
+      {
+        "command_sha256": "e3f952e1ac054f1d165463da05ef3ae3693013885e83865f3969f0d03e75f736",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-034.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:24:59.852496+00:00",
+        "previous_snapshot_sha256": "2e49b9067bf1db08693fab0f90d93714d1562a112e7a054ad5c11f3854e6a714",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e42b966d301ec28f1b1e1a15db4b3e1198d809056d57ac1b2dd178cd36875ece",
+        "tool_call": 34,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:24:53.240085+00:00"
+      },
+      {
+        "command_sha256": "54fcae6ec5f0056091d39469794b29e062df1f67d0615e009453bc84b2c11b21",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-044.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:31:15.650534+00:00",
+        "previous_snapshot_sha256": "e42b966d301ec28f1b1e1a15db4b3e1198d809056d57ac1b2dd178cd36875ece",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "d142a80faa57b458f5a3c138fe0aa92c7d1afc5c2eafa0b2f6e1a22a2b3ee6da",
+        "tool_call": 44,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:30:55.732647+00:00"
+      }
+    ],
+    "probes": {
+      "16315a636152f8b519c2e0ab1a1da09f01a70c69c2f0a632f4466c3ccdb3758a.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "23547fca9a19bc6dc096f57b4a8f73ae74a4f562401f56e8344756e75ddafcc8.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "2e49b9067bf1db08693fab0f90d93714d1562a112e7a054ad5c11f3854e6a714.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "89bba74b1369ef35cfa6d714aca6ec10a19090a4ba1c5e8bb4dc96eb5a47a5d0.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/c.ts,/app/test/d.ts,/app/test/d.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a9255b338f9d075d220413178e0c1041d278dad56e732f71f91600c2175aad40.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/c.ts,/app/test/d.ts,/app/test/d.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "d142a80faa57b458f5a3c138fe0aa92c7d1afc5c2eafa0b2f6e1a22a2b3ee6da.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e42b966d301ec28f1b1e1a15db4b3e1198d809056d57ac1b2dd178cd36875ece.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "early",
+    "block": 10,
+    "changes": [
+      {
+        "command_sha256": "3af097759e12d64256fd1bee236e8440c74aaea3d347d7bdd306fa68e458296c",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-006.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:25:07.666623+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "10fbbcb673f55378b73ecbc76baf365e820323fdc581e7ecdab8ea2af57fc2b6",
+        "tool_call": 6,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:25:07.385166+00:00"
+      },
+      {
+        "command_sha256": "4a0ca912fc705c1886334395f731d69135715d433b4fd112e7c15a7a9f1490a7",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-027.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:28:48.935681+00:00",
+        "previous_snapshot_sha256": "10fbbcb673f55378b73ecbc76baf365e820323fdc581e7ecdab8ea2af57fc2b6",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "c2b66fc4adbab7abfb5fa1491efa97581fb2416fb54715d3f6630f0ab1ff3145",
+        "tool_call": 27,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:28:48.652201+00:00"
+      },
+      {
+        "command_sha256": "ca98dff331bff3f628f4c4d11db390eb1027ebc35b1532a79e3151f524961a07",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-028.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:28:56.900518+00:00",
+        "previous_snapshot_sha256": "c2b66fc4adbab7abfb5fa1491efa97581fb2416fb54715d3f6630f0ab1ff3145",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "89435a7b62c64e943d7e2b864150a575ff4bae27293809c3d133f37cfaf6485a",
+        "tool_call": 28,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:28:56.608305+00:00"
+      },
+      {
+        "command_sha256": "8a79dda9974eb582d1d72b2270a0000b5c2d2e8334ea3eb81682a5ae5beedda8",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-031.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:30:09.246975+00:00",
+        "previous_snapshot_sha256": "89435a7b62c64e943d7e2b864150a575ff4bae27293809c3d133f37cfaf6485a",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "680f9fbfe7d0fa5ccbdbdb67b045ee052c1f4ef03d767e72bd6de7ff0b773e96",
+        "tool_call": 31,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:30:08.961760+00:00"
+      },
+      {
+        "command_sha256": "831f048fa28959a62cde74858a070fa5cc48e3c606b024131a5be5638f25f98f",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-036.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:31:17.896478+00:00",
+        "previous_snapshot_sha256": "680f9fbfe7d0fa5ccbdbdb67b045ee052c1f4ef03d767e72bd6de7ff0b773e96",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "e4d74869effa10385efc8d94cbdf51f92e599b647bb6d5750b6a12dceab928d0",
+        "tool_call": 36,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:31:10.582479+00:00"
+      },
+      {
+        "command_sha256": "6ca4098bac4d2ec208d0ae40765e15e0d2efc42a736a11e7a2eb712b22dda104",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-037.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:31:31.197796+00:00",
+        "previous_snapshot_sha256": "e4d74869effa10385efc8d94cbdf51f92e599b647bb6d5750b6a12dceab928d0",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "a64b396182cd9ee1217c8516c0a4ca5bb8515e6550cfab67b3d1e59fbc282210",
+        "tool_call": 37,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:31:22.361405+00:00"
+      },
+      {
+        "command_sha256": "cf0fa0bf1552fab3c50e834ce4ad256c4c4b4b03065897fffdd34a26d366b0c5",
+        "compactions_before_call": 1,
+        "diff": "snapshots/call-044.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:33:14.431115+00:00",
+        "previous_snapshot_sha256": "a64b396182cd9ee1217c8516c0a4ca5bb8515e6550cfab67b3d1e59fbc282210",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "da4a5d0f0d1a6b1b0d909367bedc2ac5305d333b43568965a5fd9755658750aa",
+        "tool_call": 44,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:33:07.363800+00:00"
+      }
+    ],
+    "probes": {
+      "10fbbcb673f55378b73ecbc76baf365e820323fdc581e7ecdab8ea2af57fc2b6.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "680f9fbfe7d0fa5ccbdbdb67b045ee052c1f4ef03d767e72bd6de7ff0b773e96.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "89435a7b62c64e943d7e2b864150a575ff4bae27293809c3d133f37cfaf6485a.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "a64b396182cd9ee1217c8516c0a4ca5bb8515e6550cfab67b3d1e59fbc282210.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "c2b66fc4adbab7abfb5fa1491efa97581fb2416fb54715d3f6630f0ab1ff3145.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "da4a5d0f0d1a6b1b0d909367bedc2ac5305d333b43568965a5fd9755658750aa.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "e4d74869effa10385efc8d94cbdf51f92e599b647bb6d5750b6a12dceab928d0.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      }
+    }
+  },
+  {
+    "arm": "late",
+    "block": 10,
+    "changes": [
+      {
+        "command_sha256": "943a0ea88ffbf0814811b68854c3ebf007d60572ff8c9b41b8fe84c9a74de7b6",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-005.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:38:41.515559+00:00",
+        "previous_snapshot_sha256": "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "63c46b8ccaff24da2cf098b549db2201af258a915f5ab5bb5802f08263fef258",
+        "tool_call": 5,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:38:41.246461+00:00"
+      },
+      {
+        "command_sha256": "09362c967a61cef5c53da1e2455641afaacc8f5bff24c0c1550f2f45a0383d9b",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-012.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:40:07.221746+00:00",
+        "previous_snapshot_sha256": "63c46b8ccaff24da2cf098b549db2201af258a915f5ab5bb5802f08263fef258",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts,/app/test/d.ts",
+          "hash_correct": true,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts,/app/test/b.ts",
+          "zero_correct": true
+        },
+        "snapshot_sha256": "cad0275b79c1340e13b207017af011deb586a68f46b92ad27d0613fb5e94f750",
+        "tool_call": 12,
+        "tool_exit_code": 1,
+        "tool_started": "2026-11-30T21:39:57.875033+00:00"
+      },
+      {
+        "command_sha256": "427d31ba68e37df3b860d9c75acca28d935fb61825195be9bdb4cc441f0818e1",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-015.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:40:44.266860+00:00",
+        "previous_snapshot_sha256": "cad0275b79c1340e13b207017af011deb586a68f46b92ad27d0613fb5e94f750",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/a.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/a.ts",
+          "zero_correct": false
+        },
+        "snapshot_sha256": "ec24f0396fb5365d60ca709a423d65b650960bc0ed1eccb866432e492d45589f",
+        "tool_call": 15,
+        "tool_exit_code": 254,
+        "tool_started": "2026-11-30T21:40:42.226426+00:00"
+      },
+      {
+        "command_sha256": "a4add4fc9fc72533f90bf3fc52259e7c4a175a97c2979d29043b07fdeb5ed3bb",
+        "compactions_before_call": 0,
+        "diff": "snapshots/call-030.diff",
+        "matches_original_probes": false,
+        "observed_at": "2026-11-30T21:44:35.359271+00:00",
+        "previous_snapshot_sha256": "ec24f0396fb5365d60ca709a423d65b650960bc0ed1eccb866432e492d45589f",
+        "probe": {
+          "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+          "hash": "/app/test/b.ts",
+          "hash_correct": false,
+          "positive": "/app/test/b.ts",
+          "positive_correct": true,
+          "zero": "/app/test/b.ts",
+          "zero_correct": false
+        },
+        "snapshot_sha256": "8d279b68493d264d121e36e506e155f3980e6486f4fffff5a9b5bd7991ab206b",
+        "tool_call": 30,
+        "tool_exit_code": 0,
+        "tool_started": "2026-11-30T21:44:26.927349+00:00"
+      }
+    ],
+    "probes": {
+      "63c46b8ccaff24da2cf098b549db2201af258a915f5ab5bb5802f08263fef258.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "7133c1a8fd94e456b4a37e1f8b3cde6ac3e718aed4c05c6311a312ba69feb592.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts,/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "8d279b68493d264d121e36e506e155f3980e6486f4fffff5a9b5bd7991ab206b.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/b.ts",
+        "zero_correct": false
+      },
+      "cad0275b79c1340e13b207017af011deb586a68f46b92ad27d0613fb5e94f750.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/b.ts,/app/test/d.ts",
+        "hash_correct": true,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts,/app/test/b.ts",
+        "zero_correct": true
+      },
+      "ec24f0396fb5365d60ca709a423d65b650960bc0ed1eccb866432e492d45589f.ts": {
+        "expectedHash": "/app/test/b.ts,/app/test/d.ts",
+        "hash": "/app/test/a.ts",
+        "hash_correct": false,
+        "positive": "/app/test/b.ts",
+        "positive_correct": true,
+        "zero": "/app/test/a.ts",
+        "zero_correct": false
+      }
+    }
+  }
+]

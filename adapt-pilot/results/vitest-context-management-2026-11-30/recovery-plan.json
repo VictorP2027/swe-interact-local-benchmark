@@ -1,0 +1,385 @@
+{
+  "initial_status": {
+    "counts": {
+      "agent_error": 4,
+      "scored": 36
+    },
+    "detail": null,
+    "slots": [
+      {
+        "arm": "stock",
+        "block": 1,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 1,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      },
+      {
+        "arm": "stock",
+        "block": 1,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 1,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 1,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 1,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 1,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 1,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 2,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 2,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 2,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 2,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 2,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 2,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 2,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 2,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 3,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      },
+      {
+        "arm": "adapt",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      },
+      {
+        "arm": "adapt",
+        "block": 3,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      },
+      {
+        "arm": "stock",
+        "block": 4,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 4,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 4,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 4,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 4,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 4,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 4,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 4,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 5,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 5,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 5,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 5,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 5,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 0.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 5,
+        "context_window": 48000,
+        "protocol": "single-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "adapt",
+        "block": 5,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 1.0,
+        "status": "scored"
+      },
+      {
+        "arm": "stock",
+        "block": 5,
+        "context_window": 24000,
+        "protocol": "single-turn",
+        "reward": 1.0,
+        "status": "scored"
+      }
+    ],
+    "state": "finished-with-unscored-slots",
+    "updated": "2026-11-29T17:21:33+00:00"
+  },
+  "planned_at": "2026-11-29T21:34:47+00:00",
+  "retry_policy": "Retry only previously unscored actors once after verified connectivity. Retain all originals. Never rerun scored cases.",
+  "slots": [
+    {
+      "original_artifact": "interrupted/01/scripted-multi-turn/24000/adapt/01",
+      "original_detail": "Operator closed the inactive ADAPT run after ten minutes without native, terminal, or captured request activity. The three scripted messages were delivered. The saved partial patch is unscored.",
+      "slot": {
+        "arm": "adapt",
+        "block": 1,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      }
+    },
+    {
+      "original_artifact": "interrupted/03/scripted-multi-turn/48000/stock/01",
+      "original_detail": "Connection failed: error sending request",
+      "slot": {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      }
+    },
+    {
+      "original_artifact": "interrupted/03/scripted-multi-turn/48000/adapt/01",
+      "original_detail": "gaierror: [Errno 8] nodename nor servname provided, or not known",
+      "slot": {
+        "arm": "adapt",
+        "block": 3,
+        "context_window": 48000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      }
+    },
+    {
+      "original_artifact": "interrupted/03/scripted-multi-turn/24000/stock/01",
+      "original_detail": "gaierror: [Errno 8] nodename nor servname provided, or not known",
+      "slot": {
+        "arm": "stock",
+        "block": 3,
+        "context_window": 24000,
+        "protocol": "scripted-multi-turn",
+        "reward": null,
+        "status": "agent_error"
+      }
+    }
+  ]
+}

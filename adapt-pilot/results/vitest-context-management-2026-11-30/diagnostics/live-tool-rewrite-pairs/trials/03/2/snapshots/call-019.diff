@@ -1,0 +1,11 @@
+--- fb61ef7068964e1ec95a37dc51bdd63e49b4e5400ad1434753b2a3d5ad32dd0b
++++ 2d3aad9423728286a14441c7b0f6efca9db4d4679ce23f12874f87142421da13
+@@ -58,7 +58,7 @@
+         }
+       }
+       const strategyForRest = strategy === 'affinity' ? 'time' : strategy
+-      const slow = seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!) : []
++      const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!)
+       if (strategy === 'hash' && slow.length === 0) { allocateHash() }
+       const remaining = all.filter(i => !slow.includes(i))
+       if (strategy === 'hash' && slow.length === 0) {

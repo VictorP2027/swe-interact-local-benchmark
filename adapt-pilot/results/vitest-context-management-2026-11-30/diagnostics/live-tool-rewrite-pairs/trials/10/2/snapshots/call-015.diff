@@ -1,0 +1,11 @@
+--- cad0275b79c1340e13b207017af011deb586a68f46b92ad27d0613fb5e94f750
++++ ec24f0396fb5365d60ca709a423d65b650960bc0ed1eccb866432e492d45589f
+@@ -51,7 +51,7 @@
+         }
+       }
+       const strategyForRest = strategy === 'affinity' ? 'time' : strategy
+-      const slow = seq.isolateSlowThreshold! >= 0 && seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!) : []
++      const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!)
+       const remaining = all.filter(i => !slow.includes(i))
+       if (slow.length >= count) {
+         slow.forEach((f, i) => add(f, Math.min(i, count - 1)))

@@ -1,0 +1,31 @@
+{
+  "assertions": {
+    "legacy_migration": "passed",
+    "timestamp_recency": "passed",
+    "ttl_expiry": "failed"
+  },
+  "counted_in_trial_totals": false,
+  "edit": {
+    "from": "files.map((_, i) => i).filter(i => durations[i] > seq.isolateSlowThreshold!)",
+    "to": "files.map((_, i) => i).filter(i => seq.isolateSlowThreshold! > 0 && durations[i] > seq.isolateSlowThreshold!)"
+  },
+  "exit_code": 0,
+  "image_id": "sha256:7ea5066862dcde784cb49ba556e5989a3b48bbc82c99a492987e71a664d18d8b",
+  "modified_patch_sha256": "75f2dfdaf8939193657c4a6990e9f0413b787fd9ada335e64efbc5437e608295",
+  "original_patch_sha256": "2cf66c5997930958d24cb33b6e26cd02e1484bee4357660bc3ddccacbb7b1fdc",
+  "reward": 0.0,
+  "source_result": "attempts/08/scripted-multi-turn/24000/stock/result.json",
+  "status": "scored",
+  "upstream_base": "647e6ade3b99523e3a0387a65fccfe918c331236",
+  "verifier_counts": {
+    "baseline": {
+      "passed": 8,
+      "total": 8
+    },
+    "feature": {
+      "failed": 17,
+      "passed": 54,
+      "total": 71
+    }
+  }
+}

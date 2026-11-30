@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "early": {
+      "attempted": 10,
+      "matched_original_probes": 0,
+      "scorable": 10,
+      "wrong_at_zero": 0
+    },
+    "late": {
+      "attempted": 10,
+      "matched_original_probes": 0,
+      "scorable": 10,
+      "wrong_at_zero": 0
+    }
+  },
+  "early_minus_late": {
+    "ci95": [
+      -0.35480498785178394,
+      0.35480498785178394
+    ],
+    "estimate": 0.0,
+    "exact_sign_p": 1.0,
+    "losses": 0,
+    "matched_blocks": 10,
+    "ties": 10,
+    "wins": 0
+  }
+}

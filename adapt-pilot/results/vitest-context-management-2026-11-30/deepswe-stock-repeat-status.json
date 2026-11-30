@@ -1,0 +1,50 @@
+{
+  "assignment_plan_sha256": "151ac45486502e0959e051fd0c9edacdc62e3e1066899cc7a47f7f24fa49f4f4",
+  "configuration": {
+    "adapt_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "artifact_policy": "frozen-patch-and-source-tree-v1",
+    "catalog_share": 0.1,
+    "codex_version": "0.159.0",
+    "context_window": 48000,
+    "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+    "environment_mode": "linux-terminal",
+    "first_task": "deepswe_fastapi-deprecation-response-headers",
+    "image_overrides": {},
+    "image_source": "upstream-prebuilt",
+    "lane": "subscription",
+    "max_continuations": 8,
+    "model": "gpt-6-luna",
+    "model_seed": null,
+    "platform": "linux/amd64",
+    "protocol": "singleturn-with-conditional-continue",
+    "reasoning_effort": "medium",
+    "require_verifier_validation": true,
+    "rubric_bridge_sha256": "1ce49aa69da1fbd6ae69b057f1d5ba2853be96c01adb151af6bfaffab9e64b36",
+    "rubric_model": "gpt-6-luna",
+    "rubric_reasoning_effort": "medium",
+    "rubric_transport": "local-codex-cli",
+    "task_order_seed": 224,
+    "temperature": null,
+    "tool_output_limit": 10000,
+    "trial_wall_clock_s": 3600,
+    "verifier_pytest_addopts": {
+      "deepswe_fastapi-deprecation-response-headers": "-W ignore::starlette.exceptions.StarletteDeprecationWarning"
+    }
+  },
+  "exit_code": 0,
+  "passed": 1,
+  "scored": 23,
+  "state": "incomplete",
+  "tasks": 25,
+  "unscored": {
+    "deepswe_awilix-async-container-initialization": {
+      "detail": "Verifier exited 1 without a task reward.",
+      "status": "blocked"
+    },
+    "deepswe_pwntools-tube-multiplexing": {
+      "detail": "Upstream verifier time limit reached. Frozen patch saved; attempt is unscored.",
+      "status": "blocked"
+    }
+  },
+  "updated": "2026-11-25T00:11:41+00:00"
+}

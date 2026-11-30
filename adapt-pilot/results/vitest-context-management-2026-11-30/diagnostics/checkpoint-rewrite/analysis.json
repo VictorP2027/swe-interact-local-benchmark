@@ -1,0 +1,54 @@
+{
+  "contrasts": {
+    "compacted-plus-prior-edit minus visible-compacted": {
+      "ci95": [
+        -0.35480498785178394,
+        0.35480498785178394
+      ],
+      "estimate": 0.0,
+      "exact_sign_p": 1.0,
+      "losses": 0,
+      "matched_blocks": 10,
+      "ties": 10,
+      "wins": 0
+    },
+    "visible-compacted minus visible-full": {
+      "ci95": [
+        -0.5298817126166182,
+        0.38406984158553986
+      ],
+      "estimate": -0.1111111111111111,
+      "exact_sign_p": 1.0,
+      "losses": 1,
+      "matched_blocks": 9,
+      "ties": 8,
+      "wins": 0
+    }
+  },
+  "summaries": {
+    "compacted-plus-prior-edit": {
+      "attempted": 10,
+      "hash_correct": 8,
+      "observed_regression_signature": 0,
+      "positive_correct": 10,
+      "scorable": 10,
+      "zero_regressions": 0
+    },
+    "visible-compacted": {
+      "attempted": 10,
+      "hash_correct": 10,
+      "observed_regression_signature": 0,
+      "positive_correct": 10,
+      "scorable": 10,
+      "zero_regressions": 0
+    },
+    "visible-full": {
+      "attempted": 10,
+      "hash_correct": 6,
+      "observed_regression_signature": 0,
+      "positive_correct": 8,
+      "scorable": 9,
+      "zero_regressions": 1
+    }
+  }
+}

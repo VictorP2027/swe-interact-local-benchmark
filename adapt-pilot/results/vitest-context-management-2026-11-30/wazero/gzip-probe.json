@@ -1,0 +1,16 @@
+{
+  "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+  "image_id": "sha256:95d33baf0f33e75232442896a661a7d2d7b3dab1277ac7eea1c33e61f36eeeeb",
+  "results": {
+    "adapt-repeat-03": {
+      "official_reward": 1,
+      "patch_sha256": "3db1cd65747746f9a8bfdf265879d8eaeb41b929bc570536097cb5f97eacdc54",
+      "supplemental_exit": 1
+    },
+    "supplied-solution": {
+      "official_reward": 1,
+      "patch_sha256": "9e7303c52380aab0260f97bffac2e003299d7b5403cbd57c7448bb30f15a8f6b",
+      "supplemental_exit": 0
+    }
+  }
+}

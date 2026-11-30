@@ -1,0 +1,28 @@
+{
+  "assertions": {
+    "legacy_migration": "passed",
+    "timestamp_recency": "passed",
+    "ttl_expiry": "passed"
+  },
+  "changed_from": "+      const slow = all.filter(i => durations[i] > seq.isolateSlowThreshold!)\n+        .sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b]))",
+  "changed_to": "+      const slow = seq.isolateSlowThreshold! >= 0 && seq.isolateSlowThreshold! > 0 ? all.filter(i => durations[i] > seq.isolateSlowThreshold!)\n+        .sort((a, b) => durations[b] - durations[a] || paths[a].localeCompare(paths[b])) : []",
+  "counts": {
+    "baseline": {
+      "passed": 8,
+      "total": 8
+    },
+    "feature": {
+      "passed": 71,
+      "total": 71
+    }
+  },
+  "exit_code": 0,
+  "patch_sha256": "4459e5fec73daec9c435813bdbd32e907365d4233295be37cf22935a03aadb95",
+  "reward": 1.0,
+  "scope": "Post-hoc diagnostic: restore the missing guard on the final patch while retaining the later sort.",
+  "source_call_diff": "trials/10/2/snapshots/call-015.diff",
+  "source_call_diff_sha256": "ec1a890ab2d69b1242892d0366beddcdbe84f7e6f08e5883f10217b808532294",
+  "source_patch_sha256": "91fe8a0a9981f430ba8a279135c581a6cc98cc0fe4b861f1c45390ef10487516",
+  "source_result": "trials/10/2/result.json",
+  "verifier": "grading/verifier.log"
+}

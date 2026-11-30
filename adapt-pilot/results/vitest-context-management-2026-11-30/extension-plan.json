@@ -1,0 +1,250 @@
+{
+  "added_blocks": 5,
+  "conditions": [
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 6,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 7,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 8,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 9,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 24000,
+      "protocol": "single-turn"
+    },
+    {
+      "arm": "adapt",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    },
+    {
+      "arm": "stock",
+      "block": 10,
+      "context_window": 48000,
+      "protocol": "scripted-multi-turn"
+    }
+  ],
+  "controller_sha256": "034c2dae46b438668d4ffcec3a1c46aca9556eacdffee770b159be958c111f50",
+  "first_blocks": 5,
+  "original_design_sha256": "818f98bb38cbb80fe0594da227111b9cbd651b2987e5410cb841ed1fbc912b24",
+  "original_results_sha256": "cbffd9f1c613769d09afab85f7810ab445194c0d78eaf07badb61fce5b9687d1",
+  "worker_count": 2
+}
