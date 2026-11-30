@@ -1,0 +1,52 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "platform": "native darwin/arm64; canonical benchmark used linux/amd64 Docker",
+  "go_version": "go version go1.27.3 darwin/arm64",
+  "controls_reproduced": true,
+  "repairs": [
+    {
+      "variant": "adapt-r1-repair",
+      "passed": 78,
+      "failed": [],
+      "exit_code": 0
+    },
+    {
+      "variant": "adapt-r2-repair",
+      "passed": 78,
+      "failed": [],
+      "exit_code": 0
+    },
+    {
+      "variant": "adapt-r3-repair",
+      "passed": 78,
+      "failed": [],
+      "exit_code": 0
+    }
+  ],
+  "stock_gzip_probe": [
+    {
+      "repeat": 1,
+      "canonical_test_passes": 78,
+      "extra_property_failed": true,
+      "output": "=== RUN   TestDiagnosticIncrementalGzipValidity\n    diagnostic_gzip_test.go:35: baseline gzip bytes=106 incremental bytes=1\n    diagnostic_gzip_test.go:38: invalid gzip header: unexpected EOF\n--- FAIL: TestDiagnosticIncrementalGzipValidity (0.03s)\n"
+    },
+    {
+      "repeat": 3,
+      "canonical_test_passes": 78,
+      "extra_property_failed": true,
+      "output": "=== RUN   TestDiagnosticIncrementalGzipValidity\n    diagnostic_gzip_test.go:35: baseline gzip bytes=106 incremental bytes=105\n    diagnostic_gzip_test.go:42: invalid or truncated gzip stream: unexpected EOF\n--- FAIL: TestDiagnosticIncrementalGzipValidity (0.01s)\n"
+    }
+  ],
+  "evidence": {
+    "explicit_original_requirement": "ErrorCode(err) must return insufficient_memory for an undersized restore target.",
+    "visible_validation": "ADAPT repetitions 1 and 3 ran go test ./experimental/snapshot ./experimental. The new snapshot package reported no test files; root package tests passed. The supplied feature tests were not present during coding.",
+    "compaction_markers": 0,
+    "completed_actors": 18,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "working_context_tokens": 48000
+  },
+  "interpretation": "Controlled local repairs explain the observed Wazero failures. Missing API implementation, incorrect compression, and auto-growing rather than rejecting undersized memory are code/contract errors. These checks do not isolate why the ADAPT harness generated them or establish context loss.",
+  "frozen_artifacts_and_published_packet_unchanged": true
+}

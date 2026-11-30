@@ -1,0 +1,35 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "source_draw": 3,
+  "condition": "explicit",
+  "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+  "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+  "repair_sha256": "d2b1510e3c41a2f602e3d0e203e07098887eb8984780f5ed0e2bb88472f0c21e",
+  "platform": "native darwin/arm64; standalone property probes",
+  "variants": [
+    {
+      "variant": "original",
+      "exit_code": 1,
+      "passed": [
+        "TestDiagnosticPositionalFallback"
+      ],
+      "failed": [
+        "TestDiagnosticIdentityBeforePosition",
+        "TestDiagnosticPartialUnknownSkipped"
+      ]
+    },
+    {
+      "variant": "retain-captured-identities",
+      "exit_code": 0,
+      "passed": [
+        "TestDiagnosticIdentityBeforePosition",
+        "TestDiagnosticPositionalFallback",
+        "TestDiagnosticPartialUnknownSkipped"
+      ],
+      "failed": []
+    }
+  ],
+  "mechanism": "Snapshot stored memory bytes but not the captured module references. Restore searched the target list itself for identity, so every target matched itself at its current position. Saving the captured references and searching those instead repairs both reversed identity and unmatched-partial behavior. This intervention does not repair the separately missing ErrorCode API or establish a general harness cause."
+}

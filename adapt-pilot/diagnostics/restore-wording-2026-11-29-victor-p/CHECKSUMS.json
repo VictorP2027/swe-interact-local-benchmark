@@ -1,0 +1,12 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "summary.json": "5c62400e4f9198baa7750d4ad47241f610013325a8d61879755b222c027ff8b7",
+    "README.md": "14b2a385b4b870716f8192078d506073cef099e23e22141b6160b0a4ca69f971",
+    "CAUSE.md": "b539529ad896769849cf8d661d1a9519f3155d43a699307a6ee1aba3ca9fb3cd",
+    "diagnostics/captured-identity/summary.json": "2e94972abba210cea96f53ad6f1c0319c86afc59a3687d0d414c7bb57ba6dd0a",
+    "diagnostics/captured-identity/retain-captured-identities.patch": "d2b1510e3c41a2f602e3d0e203e07098887eb8984780f5ed0e2bb88472f0c21e",
+    "prior-contract-diagnostics.json": "4b9705d289efed47528be97ed52d62ba74b50ebd2e5fa4840e30bad0e3d0bb18",
+    "identity-probe.go.txt": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0"
+  }
+}

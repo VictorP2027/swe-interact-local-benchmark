@@ -1,0 +1,44 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -26,6 +26,7 @@
+ 	Compare(Snapshot) []DiffEntry
+ }
+ type snap struct {
++	modules    []api.Module
+ 	data       [][]byte
+ 	compressed []byte
+ 	version    uint64
+@@ -123,7 +124,7 @@
+ 	if e != nil {
+ 		return nil, e
+ 	}
+-	return &snap{data: d, compressed: compress(d), version: c.next(), tags: map[string]string{}}, nil
++	return &snap{modules: append([]api.Module(nil), ms...), data: d, compressed: compress(d), version: c.next(), tags: map[string]string{}}, nil
+ }
+ func (c *Coordinator) CaptureIncremental(base Snapshot, ms ...api.Module) (Snapshot, error) {
+ 	c.mu.Lock()
+@@ -151,7 +152,7 @@
+ 	if len(raw) >= len(base.CompressedData()) {
+ 		raw = []byte{}
+ 	}
+-	return &snap{data: d, compressed: raw, version: c.next(), tags: base.Tags(), modified: n}, nil
++	return &snap{modules: append([]api.Module(nil), ms...), data: d, compressed: raw, version: c.next(), tags: base.Tags(), modified: n}, nil
+ }
+ func (c *Coordinator) RestoreSnapshot(s Snapshot, ms ...api.Module) error {
+ 	if s == nil {
+@@ -161,10 +162,14 @@
+ 	if len(ms) > len(d) {
+ 		return errors.New("incompatible module")
+ 	}
++	var captured []api.Module
++	if own, ok := s.(*snap); ok {
++		captured = own.modules
++	}
+ 	used := map[int]bool{}
+ 	for i, m := range ms {
+ 		match := -1
+-		for j, x := range ms {
++		for j, x := range captured {
+ 			if x == m && j < len(d) && !used[j] {
+ 				match = j
+ 				break

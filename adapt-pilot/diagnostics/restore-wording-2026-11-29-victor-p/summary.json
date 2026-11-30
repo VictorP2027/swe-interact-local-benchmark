@@ -1,0 +1,598 @@
+{
+  "format": "task-wording-ablation-pilot-v1",
+  "diagnostic_only": true,
+  "primary_benchmark": false,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_tokens": 48000,
+  "usable_input_tokens": 45600,
+  "tool_output_cap_tokens": 10000,
+  "coding_allowance_seconds": 3600,
+  "repeats_per_condition": 3,
+  "conditions": {
+    "original": "Original full task paragraph",
+    "explicit": "Equivalent ordered steps clarify identity priority; all normal ADAPT persistence instructions remain on"
+  },
+  "prompt_intervention": {
+    "original": "For restore matching, first try reference identity (same pointer as captured), then fall back to positional order when the restore count equals the snapshot module count. When fewer modules are provided, each is matched by identity only; unmatched modules are silently skipped and RestoreSnapshot returns nil even if no modules matched.",
+    "explicit": "For restore matching, apply these ordered steps to each target module: (1) Search all captured modules for the same reference identity (same pointer), regardless of whether the counts are equal. If found, use that captured module. (2) Only when no identity match was found AND the restore count equals the snapshot module count, use the target position as fallback. Equal counts must never override an identity match. (3) When the restore count is smaller, silently skip unmatched targets. RestoreSnapshot returns nil even if no targets matched."
+  },
+  "intervention_isolation_verified": true,
+  "audit": {
+    "passed": true,
+    "checks": 118
+  },
+  "counts": {
+    "original": {
+      "passed": 1,
+      "scored": 3,
+      "error_code_api_missing": 0,
+      "undersized_restore_failures": 1,
+      "identity_property_passed": 2,
+      "identity_property_failed": 1,
+      "identity_property_unevaluated": 0,
+      "feature_compilation_blocked": 0
+    },
+    "explicit": {
+      "passed": 1,
+      "scored": 3,
+      "error_code_api_missing": 1,
+      "undersized_restore_failures": 1,
+      "identity_property_passed": 2,
+      "identity_property_failed": 1,
+      "identity_property_unevaluated": 0,
+      "feature_compilation_blocked": 1
+    }
+  },
+  "draws": [
+    {
+      "repeat": 1,
+      "condition": "original",
+      "reward": 1.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "available",
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "0"
+      ],
+      "feature_build_failed": false,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 24624,
+      "recorded_token_events": 26,
+      "request_count": 26,
+      "reported_response_tiers": {
+        "default": 26
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 411904,
+        "completed_turns": 1,
+        "input_tokens": 452997,
+        "output_tokens": 4949,
+        "reasoning_output_tokens": 374,
+        "total_tokens": 457946
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 1,
+      "visible_tool_counts": {
+        "exec_command": 11,
+        "exec": 20,
+        "wait": 5,
+        "mcp__task_terminal__run": 6
+      },
+      "evidence": {
+        "result_sha256": "3e0bf8b7031d2f2259746227401d2ea3397d912d4fe8d44ba28203a56800a33d",
+        "patch_sha256": "c7908b8e4b0b1ac2f4be95d082e468206ec539515d295c3f69248c8e6dea1e27",
+        "source_sha256": "d43c3dcbf825a79f5570bc71e6ce920558a2f9bf40fbd57d4982cb196e84da14",
+        "verifier_log_sha256": "b0ed92c5706edfaabcd8154bb89b83dfad64d2a0d9e5b22dfacdf7a3dc63e2ca",
+        "request_archive_sha256": "ae0eebfffbd3ad6a6e0db9a7a13500d3c7de2ddcd50dfaee0a33c4776f951224",
+        "instruction_proof_sha256": "de3ba80fa8de40e91337ab11b2bf7841d2f65e1d09f75be5a445d29f0bbda3f6"
+      },
+      "identity_probe": {
+        "repeat": 1,
+        "condition": "original",
+        "slot": 1,
+        "canonical_reward": 1.0,
+        "exit_code": 0,
+        "identity_property_evaluated": true,
+        "identity_property_passed": true,
+        "passed_tests": [
+          "TestDiagnosticIdentityBeforePosition",
+          "TestDiagnosticPositionalFallback",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "failed_tests": [],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n--- PASS: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "d43c3dcbf825a79f5570bc71e6ce920558a2f9bf40fbd57d4982cb196e84da14",
+        "patch_sha256": "c7908b8e4b0b1ac2f4be95d082e468206ec539515d295c3f69248c8e6dea1e27",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    },
+    {
+      "repeat": 1,
+      "condition": "explicit",
+      "reward": 1.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "a96bfb6f10f0e6573245e96dd64a174e56143bf5f03aae054a5913729fb1a9b0",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "available",
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "0"
+      ],
+      "feature_build_failed": false,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 24055,
+      "recorded_token_events": 17,
+      "request_count": 17,
+      "reported_response_tiers": {
+        "default": 17
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 269312,
+        "completed_turns": 1,
+        "input_tokens": 296448,
+        "output_tokens": 5395,
+        "reasoning_output_tokens": 919,
+        "total_tokens": 301843
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 1,
+      "visible_tool_counts": {
+        "exec": 14,
+        "mcp__task_terminal__run": 10,
+        "exec_command": 2,
+        "wait": 2
+      },
+      "evidence": {
+        "result_sha256": "22c5b9e1c1ed4764c10f478e446cf5a46fc41e4753e5e07165c0a9635d4ba777",
+        "patch_sha256": "2242167f712c575bc6b4c2a171e3b6c7cb7dacf394a9d57dfb41513fc1721397",
+        "source_sha256": "ddcc7369c371fbfbee49e03863314324aa863b6f3278b9a23d171a19530e9d35",
+        "verifier_log_sha256": "5b5cf8039155926d22f796f4b0765bf563e031507fcaf3f074ba213d943bda30",
+        "request_archive_sha256": "889c5007f9718f58e1f55942a0100e77543528430169618d27cbcff29e5fac6d",
+        "instruction_proof_sha256": "84ecf2951f968da505063061127dae37dfcb4e91279166c41bc098c5e380560d"
+      },
+      "identity_probe": {
+        "repeat": 1,
+        "condition": "explicit",
+        "slot": 2,
+        "canonical_reward": 1.0,
+        "exit_code": 0,
+        "identity_property_evaluated": true,
+        "identity_property_passed": true,
+        "passed_tests": [
+          "TestDiagnosticIdentityBeforePosition",
+          "TestDiagnosticPositionalFallback",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "failed_tests": [],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n--- PASS: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "ddcc7369c371fbfbee49e03863314324aa863b6f3278b9a23d171a19530e9d35",
+        "patch_sha256": "2242167f712c575bc6b4c2a171e3b6c7cb7dacf394a9d57dfb41513fc1721397",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    },
+    {
+      "repeat": 2,
+      "condition": "explicit",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "a96bfb6f10f0e6573245e96dd64a174e56143bf5f03aae054a5913729fb1a9b0",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "missing",
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "1"
+      ],
+      "feature_build_failed": true,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 19342,
+      "recorded_token_events": 14,
+      "request_count": 14,
+      "reported_response_tiers": {
+        "default": 14
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 171008,
+        "completed_turns": 1,
+        "input_tokens": 192456,
+        "output_tokens": 3041,
+        "reasoning_output_tokens": 189,
+        "total_tokens": 195497
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 1,
+      "visible_tool_counts": {
+        "exec": 12,
+        "mcp__task_terminal__run": 8,
+        "wait": 1,
+        "exec_command": 1
+      },
+      "evidence": {
+        "result_sha256": "cab2a3e695f29f57ee95890b18eb0cdc966fb8218e43829ba80bbf504d53eb2f",
+        "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+        "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+        "verifier_log_sha256": "1f24a4148f8da831901a97fd3daf1d8dc22fe237a91bb93a4d0e37e980d48d3a",
+        "request_archive_sha256": "b4714dc8a60c2ee59abf58d81bdc3b6ec9d0e5711e46bc14abb22e6611c81490",
+        "instruction_proof_sha256": "ca63182edf33fda39dd79f50c3861d2e27756bc615a5b06d72f4bec633842db9"
+      },
+      "identity_probe": {
+        "repeat": 2,
+        "condition": "explicit",
+        "slot": 3,
+        "canonical_reward": 0.0,
+        "exit_code": 1,
+        "identity_property_evaluated": true,
+        "identity_property_passed": false,
+        "passed_tests": [
+          "TestDiagnosticPositionalFallback"
+        ],
+        "failed_tests": [
+          "TestDiagnosticIdentityBeforePosition",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n    probe_test.go:22: identity order violated: A=22 B=11; want A=11 B=22\n--- FAIL: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+        "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    },
+    {
+      "repeat": 2,
+      "condition": "original",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "available",
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ],
+      "undefined_symbols": [],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "1"
+      ],
+      "feature_build_failed": false,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 25064,
+      "recorded_token_events": 18,
+      "request_count": 18,
+      "reported_response_tiers": {
+        "default": 18
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 257152,
+        "completed_turns": 1,
+        "input_tokens": 305346,
+        "output_tokens": 4694,
+        "reasoning_output_tokens": 615,
+        "total_tokens": 310040
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 1,
+      "visible_tool_counts": {
+        "mcp__task_terminal__run": 10,
+        "exec": 15,
+        "wait": 2,
+        "exec_command": 2
+      },
+      "evidence": {
+        "result_sha256": "7e9b8ad092a8ed5c50435db870c9a7e5a0ad6b0566e2af17d76280a942b2410b",
+        "patch_sha256": "676e9215fb86062cf00987a496738ea17c009a254c83cc6898fc634ac7f89be9",
+        "source_sha256": "c18219455b6137e8dd8aa6c2b56708c518e5ae0abd4b305bf5cb65abc32d6716",
+        "verifier_log_sha256": "2ff1fe6f15e2391ae49084c38890c4b133326cd7f3196746aa99bcdb33fb907c",
+        "request_archive_sha256": "67e618afdea95c039f44f184e68522538973efc60a6f668743b6ec6d2250c1f7",
+        "instruction_proof_sha256": "b1ed131c0dda98d3dd850583bec2f611896f3548eab7f6226036ddf8c8faa304"
+      },
+      "identity_probe": {
+        "repeat": 2,
+        "condition": "original",
+        "slot": 4,
+        "canonical_reward": 0.0,
+        "exit_code": 1,
+        "identity_property_evaluated": true,
+        "identity_property_passed": false,
+        "passed_tests": [
+          "TestDiagnosticPositionalFallback",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "failed_tests": [
+          "TestDiagnosticIdentityBeforePosition"
+        ],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n    probe_test.go:22: identity order violated: A=22 B=11; want A=11 B=22\n--- FAIL: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "c18219455b6137e8dd8aa6c2b56708c518e5ae0abd4b305bf5cb65abc32d6716",
+        "patch_sha256": "676e9215fb86062cf00987a496738ea17c009a254c83cc6898fc634ac7f89be9",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    },
+    {
+      "repeat": 3,
+      "condition": "original",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "available",
+      "memory_size_failure_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "1"
+      ],
+      "feature_build_failed": false,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 29612,
+      "recorded_token_events": 26,
+      "request_count": 26,
+      "reported_response_tiers": {
+        "default": 26
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 424448,
+        "completed_turns": 1,
+        "input_tokens": 464308,
+        "output_tokens": 7316,
+        "reasoning_output_tokens": 1982,
+        "total_tokens": 471624
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 1,
+      "visible_tool_counts": {
+        "exec": 23,
+        "mcp__task_terminal__run": 8,
+        "exec_command": 12,
+        "wait": 2
+      },
+      "evidence": {
+        "result_sha256": "15260dab0274b736a9b3f9b11a272e3db6bd6ed1a2f9e65554d0a7e39baec1e4",
+        "patch_sha256": "cf2fc6595ea678b529828560d6f950ff351e1b0004f5b75ca1eeca7b9eedb4c9",
+        "source_sha256": "2492765f8606d6a043546dac99ca21d45a8a0753023984a10c27beb9b1f6ffd7",
+        "verifier_log_sha256": "afc32a8e2e8ca3ee16225fbaa4c2cecfe6cca16b6279b14692dce32d1cfa2b26",
+        "request_archive_sha256": "a469a0f716383e1429c0cf79da40c7efe7500c4c705cb73ce30163e4ba8b7065",
+        "instruction_proof_sha256": "de3ba80fa8de40e91337ab11b2bf7841d2f65e1d09f75be5a445d29f0bbda3f6"
+      },
+      "identity_probe": {
+        "repeat": 3,
+        "condition": "original",
+        "slot": 5,
+        "canonical_reward": 0.0,
+        "exit_code": 0,
+        "identity_property_evaluated": true,
+        "identity_property_passed": true,
+        "passed_tests": [
+          "TestDiagnosticIdentityBeforePosition",
+          "TestDiagnosticPositionalFallback",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "failed_tests": [],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n--- PASS: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "2492765f8606d6a043546dac99ca21d45a8a0753023984a10c27beb9b1f6ffd7",
+        "patch_sha256": "cf2fc6595ea678b529828560d6f950ff351e1b0004f5b75ca1eeca7b9eedb4c9",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    },
+    {
+      "repeat": 3,
+      "condition": "explicit",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "base_actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "actual_actor_prompt_sha256": "a96bfb6f10f0e6573245e96dd64a174e56143bf5f03aae054a5913729fb1a9b0",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "error_code_api": "available",
+      "memory_size_failure_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "baseline_exits": [
+        "0"
+      ],
+      "feature_exits": [
+        "1"
+      ],
+      "feature_build_failed": false,
+      "observed_compactions": 0,
+      "peak_recorded_input_tokens": 28822,
+      "recorded_token_events": 18,
+      "request_count": 18,
+      "reported_response_tiers": {
+        "default": 18
+      },
+      "first_request": {
+        "normalized_instruction_sha256": "b0a5143e45990c1394e215ba5e19c4118cd4cb74ef7753349070a076135a2efa",
+        "tool_names": [],
+        "normalized_task_message_sha256": [
+          "65655618b8d02ecb043b37f4f250f11c3e88053df687a48946e7e6431be65df2",
+          "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e"
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 300672,
+        "completed_turns": 1,
+        "input_tokens": 332705,
+        "output_tokens": 5367,
+        "reasoning_output_tokens": 936,
+        "total_tokens": 338072
+      },
+      "persisted_data_files": 1,
+      "persisted_data_rows": 5,
+      "visible_tool_counts": {
+        "mcp__task_terminal__run": 9,
+        "exec": 15,
+        "exec_command": 4,
+        "wait": 2
+      },
+      "evidence": {
+        "result_sha256": "097b658ec603b7fa4a5e2fb45ae589b5cdbb0e811b540237a76d92c73b545d85",
+        "patch_sha256": "a0a31664e7976860300a39aff1d23d111e9a68c802bd4d8ea325636a75baf94c",
+        "source_sha256": "4c895ad113bff65e5405d4db5eb19620442151564fa887fa775abea860c54994",
+        "verifier_log_sha256": "1db4e53d579846d2cbdd6d551eb50f8b01b9c2c3cc3c1e70d58a58c3d9ed2789",
+        "request_archive_sha256": "9a77897bcec1913a75ca4791262a34331c936db01d2b96aba293a1a5c7dcca84",
+        "instruction_proof_sha256": "c3d35698f4b246718c3b44b53f0f4c6e5cf9916d7f32cc7a79cc4f824ac39de7"
+      },
+      "identity_probe": {
+        "repeat": 3,
+        "condition": "explicit",
+        "slot": 6,
+        "canonical_reward": 0.0,
+        "exit_code": 0,
+        "identity_property_evaluated": true,
+        "identity_property_passed": true,
+        "passed_tests": [
+          "TestDiagnosticIdentityBeforePosition",
+          "TestDiagnosticPositionalFallback",
+          "TestDiagnosticPartialUnknownSkipped"
+        ],
+        "failed_tests": [],
+        "identity_test_output": "=== RUN   TestDiagnosticIdentityBeforePosition\n--- PASS: TestDiagnosticIdentityBeforePosition (0.00s)\n",
+        "source_sha256": "4c895ad113bff65e5405d4db5eb19620442151564fa887fa775abea860c54994",
+        "patch_sha256": "a0a31664e7976860300a39aff1d23d111e9a68c802bd4d8ea325636a75baf94c",
+        "probe_sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+        "diagnostic_only": true,
+        "canonical_scores_changed": false,
+        "platform": "native darwin/arm64; probe controls distinguish known wrong and repaired source",
+        "original_artifacts_unchanged": true
+      }
+    }
+  ],
+  "limitations": [
+    "Three independent draws per condition, one task only.",
+    "No exposed model sampling seed; --seed copies workspace files.",
+    "Fixed counterbalanced order; two pairs original first, one pair explicit first.",
+    "No code repair or semantic reroll; frozen grading recovery only.",
+    "This tests task wording/format/salience after observing earlier bugs; not an original benchmark replication or full-harness ablation.",
+    "Model sampling seed unavailable; a small pilot cannot establish a general harness winner."
+  ],
+  "provenance": {
+    "release_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "supervisor_sha256": "e75ff3b1026b3ff25fc960cebedc7f24d95e733ab1bddd096da85be4f5f29b1e",
+    "endpoint_sha256": "cf2ebd4925c6f0454329c5e2462e5b5b2b52e9e994cb0ec8d3b76d5a9c0d39e4",
+    "delegate_sha256": "be12044c682ac071ca105f178514bc0a170984d350f78844bf4623e70519ef5a",
+    "original_instruction_sha256": "9f1857a3094b8aa65a26fd3d7f4f2e92297c87568ca65226c8891f04f3e8ae6d",
+    "local_plan_sha256": "25d01106aa83d0e332d443c702b85d380f8300b9cd97d5260ce50339c0b26b05",
+    "local_audit_sha256": "c008c7f1f31b923ec4466ff8f2856edd02d9800c6d835ce92cd88ad94024a0a2"
+  },
+  "previous_artifacts_unchanged": true
+}
