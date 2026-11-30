@@ -1,0 +1,10 @@
+--- a/mux.go
++++ b/mux.go
+@@ -241,6 +241,7 @@
+ 			}
+ 		}
+ 		st.mu.Unlock()
++		if typ == 2 { s.maybeRemove(st) }
+ 	}
+ }
+ func (st *MuxStream) ID() uint32 { return st.id }

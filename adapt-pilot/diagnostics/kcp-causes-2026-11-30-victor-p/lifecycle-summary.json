@@ -1,0 +1,80 @@
+{
+  "diagnostic_only": true,
+  "new_model_calls": 0,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "platform": "pinned linux/amd64 task image",
+  "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+  "rows": [
+    {
+      "label": "deadline-stock-original",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [],
+      "timed_out": true,
+      "log_sha256": "304ca2dddb61fa0d73e7b7bb650d7793134a2783d5702d7553ac84313629f6cf"
+    },
+    {
+      "label": "deadline-stock-fixed",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxReadDeadlineTimeout"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "log_sha256": "e8ad82020cfd345be8c2df3c755e03c5f102e224a093b2e1cd84e536662fabca"
+    },
+    {
+      "label": "deadline-adapt-control",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxReadDeadlineTimeout"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "log_sha256": "6bd914abcec813d98613dc685b9fe55410c8f026e937d17da66591d6100ff05f"
+    },
+    {
+      "label": "cleanup-stock-original",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "timed_out": false,
+      "log_sha256": "45e615fe39661813a7eec126eee7e1fbd4597ad3881ce632bd6857ec15380742"
+    },
+    {
+      "label": "cleanup-stock-fixed",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "log_sha256": "31823ba0316f4f6564053b9662a50ed21e8061ec37e1dee08f6d3b0f99b9a88e"
+    },
+    {
+      "label": "cleanup-adapt-control",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "log_sha256": "ce272438193cdb47f574c90533a9c9df0c831078c7381b711d01fd3bd30015de"
+    }
+  ],
+  "deadline_mechanism": "Read waits on sync.Cond. SetReadDeadline broadcasts once when setting a future deadline, but no timer wakes Read when that deadline expires. A timer that broadcasts at expiry fixes the selected timeout test.",
+  "cleanup_mechanism": "maybeRemove exists but is not called when a remote close arrives. If local close happened first, both-closed/drained streams remain in the map. Calling cleanup after the remote-close transition fixes all three selected removal tests.",
+  "limitations": [
+    "Post-feedback targeted repairs; other candidate defects remain.",
+    "These diagnostics explain code-level behavior, not why ADAPT or stock generated it."
+  ]
+}

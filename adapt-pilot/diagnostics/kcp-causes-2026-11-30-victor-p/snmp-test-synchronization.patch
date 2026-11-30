@@ -1,0 +1,10 @@
+--- a/mux_test.go
++++ b/mux_test.go
+@@ -729,6 +729,7 @@
+ 	pollUntil(t, func() bool { return kcp.DefaultSnmp.Copy().MuxStreamsClosed > 0 }, 3*time.Second,
+ 		"expected MuxStreamsClosed to increment")
+ 
++	pollUntil(t, func() bool { x := kcp.DefaultSnmp.Copy(); return x.MuxBytesSent == 27 && x.MuxBytesReceived == 27 }, 3*time.Second, "diagnostic: data counters did not settle")
+ 	snap := kcp.DefaultSnmp.Copy()
+ 
+ 	if snap.MuxStreamsOpened == 0 {

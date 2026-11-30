@@ -1,0 +1,26 @@
+--- a/mux.go
++++ b/mux.go
+@@ -251,12 +251,15 @@
+ 			st.recvUsed += uint32(len(b))
+ 			atomic.AddUint64(&DefaultSnmp.MuxBytesReceived, uint64(len(b)))
+ 			st.cond.Broadcast()
++			st.signalDeadline()
+ 		case muxWindow:
+ 			st.sendCredit += binary.BigEndian.Uint32(b)
+ 			st.cond.Broadcast()
++			st.signalDeadline()
+ 		case muxClose:
+ 			st.remoteClosed = true
+ 			st.cond.Broadcast()
++			st.signalDeadline()
+ 		}
+ 		st.mu.Unlock()
+ 	}
+@@ -371,6 +374,7 @@
+ 	if !st.localClosed {
+ 		st.localClosed = true
+ 		st.cond.Broadcast()
++			st.signalDeadline()
+ 		select {
+ 		case st.s.ctl <- muxFrame{typ: muxClose, id: st.id}:
+ 		case <-st.s.done:

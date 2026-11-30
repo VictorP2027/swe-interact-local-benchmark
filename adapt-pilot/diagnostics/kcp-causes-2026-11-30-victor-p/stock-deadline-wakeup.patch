@@ -1,0 +1,10 @@
+--- a/mux.go
++++ b/mux.go
+@@ -307,6 +307,7 @@
+ func (s *MuxStream) SetReadDeadline(t time.Time) error {
+ 	s.mu.Lock()
+ 	s.deadline = t
++	if !t.IsZero() { time.AfterFunc(time.Until(t), func() { s.mu.Lock(); s.cond.Broadcast(); s.mu.Unlock() }) }
+ 	s.cond.Broadcast()
+ 	s.mu.Unlock()
+ 	return nil

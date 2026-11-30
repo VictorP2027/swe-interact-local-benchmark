@@ -14,8 +14,11 @@ The assessment includes documented native-runtime fallbacks, recovered artifacts
 
 Results labeled ADAPT refer to the supplied **166c433f file-based build**. Equivalence to every feature of the paper is unverified; native store/load configuration and observed context-feature use are documented in the [feature audit](adapt-pilot/diagnostics/feature-use-2026-11-30-victor-p/README.md).
 
+KCP qualification: one recorded paired difference involves a **timing-sensitive SNMP test**. Frozen replay outcomes and isolated concurrency repairs are documented in the [KCP audit](adapt-pilot/diagnostics/kcp-causes-2026-11-30-victor-p/README.md); original grades remain unchanged.
+
 ## Contents
 
+- [Nov 30 KCP code causes and counter timing](adapt-pilot/diagnostics/kcp-causes-2026-11-30-victor-p/README.md): the four ADAPT-only paired results, controlled wakeup/cleanup fixes, and counter-test replays (stock 13/20, ADAPT 19/20); original grades unchanged.
 - [Nov 30 observed context-feature audit](adapt-pilot/diagnostics/feature-use-2026-11-30-victor-p/README.md): 28 archived Wazero actors; stock store/load helpers enabled versus disabled in supplied ADAPT, structured notes saved in 16/17 normal-persistence actors, zero recorded compactions. No new coding runs.
 - [Nov 30 fixed-start repair case study](adapt-pilot/diagnostics/fixed-start-repair-2026-11-30-victor-p/README.md): four fresh stock/ADAPT repair conditions from identical faulty source, normal versus explicit testing request; probes and frozen code included. Separate from original benchmark accuracy. [Case analysis](adapt-pilot/diagnostics/fixed-start-repair-2026-11-30-victor-p/CASE.md).
 - [Nov 30 input retention and public-contract audit](adapt-pilot/diagnostics/input-retention-2026-11-30-victor-p/README.md): full task retained in **329/329** captured ADAPT requests; targeted checks caught **7/8** archived failures and invalid gzip in **2/4** canonical passes. No new coding draws or score changes.

@@ -1,0 +1,22 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "inventory.json": "106e645e5a2b3ce562b41255e752d86ded71a8d1c8ee9daeb1091daa65149ad9",
+    "replay-summary.json": "f73b82bb042f0870b2f376354209971604b7d306bbb904c63c10e1a7d0d452f7",
+    "lifecycle-summary.json": "0bd3a2f2255d0ce7205c972d8ab4d434a1de1220c6fa949d8765bb7305cac767",
+    "integrity.json": "56e57e3150559771d29db55e2f04515dae947ee1e71bf9b2357ae5b65b24c47d",
+    "stock-reader-wakeup.patch": "4bb2bce7a239a9f06eef53a941591a734942463b40cd769711431b58a7ce3740",
+    "stock-deadline-wakeup.patch": "ca7d9c8a80bfd8077c2f826b372b5c95f18595e487f1a40feeb03cf278653fae",
+    "stock-remote-close-cleanup.patch": "cb4d9387bde2ed0cf689dfc65b19549495fd77f97e5cb48e5e4b05b988de021a",
+    "snmp-test-synchronization.patch": "16676fbca015f758c341b39db2012eb00156b6e3be1deeb1c7e4cd96a6748eb7",
+    "README.md": "ead0cc73b51b2a3b7fa8357cb40b66ad6f6e63ae1d4febf63ecd1fb64fa9a529",
+    "frozen/20261124-r1-stock.patch": "1fcba1f1feb50de7c1cc7399c255716ce6e1070ea5ea52b843d14f807820ed76",
+    "frozen/20261124-r1-adapt.patch": "8320f6119212c9980f0f54e66d6563318e2f3a9a8655de95a8c9b18a833a7854",
+    "frozen/20261127-r1-stock.patch": "1deb71675f455db427aa37b030a216368ffee71d4449fd76ee47b0bce6bddd02",
+    "frozen/20261127-r1-adapt.patch": "74dfcc03f5ab6caae70f1321f362fe905c2f0d8db768f93ee043158d355a36cd",
+    "frozen/20261127-r3-stock.patch": "f1a3c7b1baa37a85c8f94d6cc8073efcb2515fbf5bd82d8363e36c1cd2887f12",
+    "frozen/20261127-r3-adapt.patch": "3a66a7b91109a7988034905c5646dd61be2d56a3214791be82cb45762bf75ded",
+    "frozen/20261128-r1-stock.patch": "f842dced297ee38cac9b8d3e962731e00a015de3f359128a20b05c6d6214300f",
+    "frozen/20261128-r1-adapt.patch": "83ff2900725bf9ce6f33f0be901fea40dd15a688be0d0339157df303c8bf055f"
+  }
+}

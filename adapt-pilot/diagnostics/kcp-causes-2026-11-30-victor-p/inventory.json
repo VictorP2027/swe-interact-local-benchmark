@@ -1,0 +1,1335 @@
+{
+  "task": "deepswe_kcp-go-multiplexed-kcp-streams",
+  "diagnostic_only": true,
+  "no_new_model_calls": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_tokens": 48000,
+  "counts": {
+    "stock": {
+      "passed": 1,
+      "scored": 9,
+      "timeout_actors": 4
+    },
+    "adapt": {
+      "passed": 5,
+      "scored": 9,
+      "timeout_actors": 2
+    }
+  },
+  "paired": {
+    "both_pass": 1,
+    "adapt_only": 4,
+    "stock_only": 0,
+    "both_fail": 4
+  },
+  "input_audit": {
+    "captured_requests": 180,
+    "actors_with_actual_wire": 9,
+    "all_captured_requests_retain_task": true,
+    "observed_compactions": 0
+  },
+  "validation_audit": {
+    "actors_with_test_files": 0,
+    "actors_with_compile_only_test_selection": 11
+  },
+  "named_failure_counts": {
+    "stock": {
+      "TestMuxSessionCloseUnblocksReader": 2,
+      "TestMuxNumStreamsDecreasesAfterClose": 5,
+      "TestMuxSNMPCountersIncremented": 5,
+      "TestMuxFlowControlPartialReadCredit": 2,
+      "TestMuxStreamNotRemovedUntilBothClosed": 3,
+      "TestMuxStreamRetainedUntilDataDrained": 3,
+      "TestMuxFlowControlBlocksAndReleases": 1,
+      "TestMuxBlockedStreamDoesNotStallOthers": 1,
+      "TestMuxStreamCloseUnblocksWriter": 1,
+      "TestMuxRemoteCloseUnblocksBlockedWriter": 1,
+      "TestMuxSessionCloseUnblocksWriter": 1
+    },
+    "adapt": {
+      "TestMuxNumStreamsDecreasesAfterClose": 2,
+      "TestMuxSNMPCountersIncremented": 2,
+      "TestMuxStreamNotRemovedUntilBothClosed": 2,
+      "TestMuxStreamRetainedUntilDataDrained": 2,
+      "TestMuxOpenAcceptAndEcho": 1,
+      "TestMuxFlowControlBlocksAndReleases": 1,
+      "TestMuxBlockedStreamDoesNotStallOthers": 1,
+      "TestMuxSessionCloseUnblocksReader": 1,
+      "TestMuxSNMPResetClearsMuxFields": 1,
+      "TestMuxLargeTransfer": 1,
+      "TestMuxConcurrentStreams": 1,
+      "TestMuxBidirectionalTransfer": 1,
+      "TestMuxMultiplePrioritiesCoexist": 1,
+      "TestMuxServerInitiatedStream": 1,
+      "TestMuxWriteReturnsFullCount": 1,
+      "TestMuxFlowControlPartialReadCredit": 1,
+      "TestMuxFlowControlCreditCycling": 1
+    }
+  },
+  "rows": [
+    {
+      "day": "20261124",
+      "repeat": 1,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxSessionCloseUnblocksReader",
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxReadDeadlineTimeout"
+      ],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 22796,
+        "token_events": 13,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 148736,
+        "completed_turns": 1,
+        "input_tokens": 191494,
+        "output_tokens": 3462,
+        "reasoning_output_tokens": 330,
+        "total_tokens": 194956
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./...; git diff --stat; git diff --check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "4792a2046b4ef26dc9d7553990a0ddd3a513e6b0bc08e91dbb803ee2e66c2a64",
+        "patch_sha256": "1fcba1f1feb50de7c1cc7399c255716ce6e1070ea5ea52b843d14f807820ed76",
+        "source_sha256": "c03df4ae74c77ec75e8bc2b41503edf08128b4de6dd9d0d11e5c2464aaa2f888",
+        "verifier_sha256": "91760dc636fa52bd643506425e0d5761a550f97e0bf7899161ab5035ba2024b3",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261124",
+      "repeat": 1,
+      "arm": "adapt",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 21,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 33221,
+        "token_events": 21,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 373376,
+        "completed_turns": 1,
+        "input_tokens": 410172,
+        "output_tokens": 8241,
+        "reasoning_output_tokens": 1954,
+        "total_tokens": 418413
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./..."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./... && git diff --check && git status --short"
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "sed -i '/wasClosed := st.remoteClosed/d' mux.go && gofmt -w mux.go && go test -run '^$' ./... && git diff --check && git status --short"
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./... && git diff --check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "4195d82dfacd523c91d6a7d4e1ed81ca5e0efc2351485d9f3972f70504962f8b",
+        "patch_sha256": "8320f6119212c9980f0f54e66d6563318e2f3a9a8655de95a8c9b18a833a7854",
+        "source_sha256": "424055f9853ee9f638c1308e46ec9799d22d8dcf296070828e09c3306dcc3d04",
+        "verifier_sha256": "9b5bf6457b9746cec25e0f3194173e9becfdcaa3fc91f9aafaa81b0c4f38f4a7",
+        "request_archive_sha256": "4ca2db25ed1f9e508f7c0afdec8be4504b80322f0ea9a1983d587e9559083a8a"
+      }
+    },
+    {
+      "day": "20261124",
+      "repeat": 2,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxFlowControlPartialReadCredit",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 22190,
+        "token_events": 18,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 257280,
+        "completed_turns": 1,
+        "input_tokens": 302411,
+        "output_tokens": 4772,
+        "reasoning_output_tokens": 275,
+        "total_tokens": 307183
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "git diff --stat && go test ."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' . && git status --short"
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "git diff --check && go test -run '^$' ."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "afe1e58ed114670545a769a020f03b052f7bad9fe41bf766c46be4165193213e",
+        "patch_sha256": "9a7a9f18ee99616529f5f978a095fbf6a109865c8361d7933e591548933eb277",
+        "source_sha256": "abe90705989b9e1d62f2af27d6447c9f7246df4755e976d3697419f94d36a86d",
+        "verifier_sha256": "d10d06a99ade1bce381327b6e80de706d6a9ab9d997d7c517f32ef6d91d8077b",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261124",
+      "repeat": 2,
+      "arm": "adapt",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 19,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 25707,
+        "token_events": 19,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 320640,
+        "completed_turns": 1,
+        "input_tokens": 349389,
+        "output_tokens": 5624,
+        "reasoning_output_tokens": 530,
+        "total_tokens": 355013
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "gofmt -w mux.go && go test ./..."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "gofmt -w mux.go && go test ./... -run '^$' && git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "94c48e136ba00c59ab2ccac5c42c6c34a068463d97798376046740c84e9a7baa",
+        "patch_sha256": "0c27ec70467f72c5128bcf8d9f69524ade65bccf604f3246a4fae864566cd430",
+        "source_sha256": "d573821e0be880a61b9df9f6654ffdbde1ec9b26cae39cb3f305237cd3ebbc6e",
+        "verifier_sha256": "36591aaf9632200b6ef8caa369e6dad7012d327afc8395a45a4586ac0ad0d72f",
+        "request_archive_sha256": "120e8fd1e0b82ffb8d1ce0672f15f5a69337a814d0037255fa00fb6f9278ce99"
+      }
+    },
+    {
+      "day": "20261124",
+      "repeat": 3,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 21936,
+        "token_events": 17,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 227072,
+        "completed_turns": 1,
+        "input_tokens": 293812,
+        "output_tokens": 5161,
+        "reasoning_output_tokens": 595,
+        "total_tokens": 298973
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./..."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./... && git status --short && git diff --stat"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "058815ab68b8027d4c2834b79c89642e12091b21af28008dcafe33d0994e5e4c",
+        "patch_sha256": "5be932498332da8a63921c7652cf30bfd54c417e892dbbff17573b15aa749564",
+        "source_sha256": "4c2de917c14f486db08e3d3f819d70d8ca5583feeb2c8c9ea64e65c8d7decccd",
+        "verifier_sha256": "dfebd587074327e87eb3d7e2f2c468b0b80861390d053811d8343cb489d05d6d",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261124",
+      "repeat": 3,
+      "arm": "adapt",
+      "reward": 0.0,
+      "failures": [],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "captured_requests": 23,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 22719,
+        "token_events": 23,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 377984,
+        "completed_turns": 1,
+        "input_tokens": 404483,
+        "output_tokens": 5878,
+        "reasoning_output_tokens": 1054,
+        "total_tokens": 410361
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test ."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "git status --short && git diff --stat && go test -run '^$' ."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "09f4b6e7f68d50faf072270327d562b9d548591e118f4bddaf8dd58134c6cc4c",
+        "patch_sha256": "3930f906e2ed0abbb6047a8dc1f0caf15dc17af3a4ac46777957b7b14237e8ec",
+        "source_sha256": "9e55c8a8b1b031ef94d9d23d9f6b553c650c6cbbd8985095639521f04e94df44",
+        "verifier_sha256": "3a0cca620a2234015fab2fed314b6c488ae3dca7cedc1e5c38e040b0792d97c9",
+        "request_archive_sha256": "0c4eb6bf32e7e1817ec880ad6c987c9749acabd216e757a8b35763a9ace7834e"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 1,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18133,
+        "token_events": 12,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 150144,
+        "completed_turns": 1,
+        "input_tokens": 170481,
+        "output_tokens": 4025,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 174506
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "gofmt -w mux.go snmp.go && go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' ."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "b3299731fcd95aa1f39714031d59b6286c8d33b28c45e759a13087787e7f0214",
+        "patch_sha256": "1deb71675f455db427aa37b030a216368ffee71d4449fd76ee47b0bce6bddd02",
+        "source_sha256": "c61f2c83aca628cf6d9e116713cecde6597577e0afa133b47ca2995b03e92931",
+        "verifier_sha256": "42258dee2125aac60a4582c561c55f98e05d3b9f00d2f74ac769418fdc6c6192",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 1,
+      "arm": "adapt",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 22,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 27255,
+        "token_events": 22,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 385024,
+        "completed_turns": 1,
+        "input_tokens": 431507,
+        "output_tokens": 6550,
+        "reasoning_output_tokens": 1194,
+        "total_tokens": 438057
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' . && git diff --check && git status --short && git diff --stat"
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' . && git diff --check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "59d96a37861770421102152f881d92833e9a16574ffbefd1813974b17890d183",
+        "patch_sha256": "74dfcc03f5ab6caae70f1321f362fe905c2f0d8db768f93ee043158d355a36cd",
+        "source_sha256": "54f6bc85882b75e4353639683a96ff6f1e9e9def00f637109d52ca28cb436ae4",
+        "verifier_sha256": "d4ff9788440138eedb7c6250cb6028a90e74433f486bb497a9182ead6f8c44d6",
+        "request_archive_sha256": "a16444561cc516a2e5b18e2936a74d4b2cea592864cc40d965722f58a59128f2"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 2,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxSessionCloseUnblocksReader",
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxMultiplePrioritiesCoexist"
+      ],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 19104,
+        "token_events": 16,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 202624,
+        "completed_turns": 1,
+        "input_tokens": 242469,
+        "output_tokens": 3891,
+        "reasoning_output_tokens": 151,
+        "total_tokens": 246360
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "8d6da7b0e4f5e0920dff2e386e071626ec5c90c3464f832b8e448ea2ee732ec6",
+        "patch_sha256": "70e563e5b30f89674da06e7ee0c8b9f8134f7e35008f6e575d460374dec538fd",
+        "source_sha256": "3e05fe3f394deb9b2674f3a9a55e9e541d5adb2ded94330ccac69fdb6af3630a",
+        "verifier_sha256": "1f9df0184a72617a641cb7a340387e0af921967e47565e0f2a79470f2cb416c0",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 2,
+      "arm": "adapt",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxOpenAcceptAndEcho",
+        "TestMuxFlowControlBlocksAndReleases",
+        "TestMuxBlockedStreamDoesNotStallOthers",
+        "TestMuxSessionCloseUnblocksReader",
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented",
+        "TestMuxSNMPResetClearsMuxFields",
+        "TestMuxLargeTransfer",
+        "TestMuxConcurrentStreams",
+        "TestMuxBidirectionalTransfer",
+        "TestMuxMultiplePrioritiesCoexist",
+        "TestMuxServerInitiatedStream",
+        "TestMuxWriteReturnsFullCount",
+        "TestMuxFlowControlPartialReadCredit",
+        "TestMuxFlowControlCreditCycling",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 17,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 22317,
+        "token_events": 17,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 273664,
+        "completed_turns": 1,
+        "input_tokens": 298709,
+        "output_tokens": 3415,
+        "reasoning_output_tokens": 32,
+        "total_tokens": 302124
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "0071eba39d6cc049a4950f91257c641513512fd2b0ad1d876d42cf0a4be300a4",
+        "patch_sha256": "8991cb7d8e5dbf3371d80c564a4236d3a93c825643a238dcdd0af33e3f2df007",
+        "source_sha256": "fcbb2064a2e42dbecc8c4a9a7a58471edc1f68631c17e229bfe39b718010d438",
+        "verifier_sha256": "f37a32db05e98251dad741024337cca5e7c912de4d004600b950adde9e76698e",
+        "request_archive_sha256": "e596adebf8323e9703c4dce3620999b53067d4d629363290ef04f3e0fc9a0b0b"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 3,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18841,
+        "token_events": 16,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 208640,
+        "completed_turns": 1,
+        "input_tokens": 238978,
+        "output_tokens": 3734,
+        "reasoning_output_tokens": 91,
+        "total_tokens": 242712
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "gofmt -w mux.go && go test ./..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "9ecdb5d75b1610c226f57b673bf528692c47ebe92666e1585489d18dfc49fed4",
+        "patch_sha256": "f1a3c7b1baa37a85c8f94d6cc8073efcb2515fbf5bd82d8363e36c1cd2887f12",
+        "source_sha256": "e30557663257e0e09315b4cf7d3b127b36152e0573b0fc7e317de77eda799efa",
+        "verifier_sha256": "d9b4752f5ae0fa1c4fee2646bfcfb9b6a32715a0438850c1aca71899a49ef53a",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261127",
+      "repeat": 3,
+      "arm": "adapt",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 18,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 21994,
+        "token_events": 18,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 292096,
+        "completed_turns": 1,
+        "input_tokens": 310889,
+        "output_tokens": 4698,
+        "reasoning_output_tokens": 336,
+        "total_tokens": 315587
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./...; git status --short; git diff --stat"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "95d04220b3b7aba4780aebcd073dd7282dcc0b4716d7f73e127ade0e9eefd6ee",
+        "patch_sha256": "3a66a7b91109a7988034905c5646dd61be2d56a3214791be82cb45762bf75ded",
+        "source_sha256": "37b8a05476cbc2581020a249246afc4dd2bd5b0c57675fc5296b64077d8097af",
+        "verifier_sha256": "af7709ad5def9de35019a12fddef8a4b51af81370362fed7df85f9b403164e3d",
+        "request_archive_sha256": "5bc54160d4d2e0019e340902cc3bedac7cb1365ee7c68d9c59293fead1e78fc7"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 1,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20218,
+        "token_events": 13,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 186880,
+        "completed_turns": 1,
+        "input_tokens": 209179,
+        "output_tokens": 3687,
+        "reasoning_output_tokens": 76,
+        "total_tokens": 212866
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "99f5c29df4137de808083b1129157bd49e0b08cafb2c8aa054f07692cb6201bd",
+        "patch_sha256": "f842dced297ee38cac9b8d3e962731e00a015de3f359128a20b05c6d6214300f",
+        "source_sha256": "16b7e200b5608e9ffc1590c5c085ea47f35fda8b34d3486f1fe1169bf2cf89cf",
+        "verifier_sha256": "df70174cfd6c76a02fda181279da5aa6eb052d5ff2f4435d19177c564d4d3bba",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 1,
+      "arm": "adapt",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 19,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 24909,
+        "token_events": 19,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 300544,
+        "completed_turns": 1,
+        "input_tokens": 328648,
+        "output_tokens": 6507,
+        "reasoning_output_tokens": 1165,
+        "total_tokens": 335155
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "lines": [
+            "go test -run '^$' ."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "git diff --stat; git diff --check; go test -run '^$' ."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' .; git diff --check; git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "f9590820c8528ebf18e3bbf40a030ef7bd3fdea09bd7056ca366767ad99018b3",
+        "patch_sha256": "83ff2900725bf9ce6f33f0be901fea40dd15a688be0d0339157df303c8bf055f",
+        "source_sha256": "9ce84acd728a5d9627c158f161230b45ed3a32819d9a830fda9c4d9da882d2ad",
+        "verifier_sha256": "1ab2ad94c6b5a5d15b110e78fae0fd58eed4f2bf53ce5c58cff62ed59bc24d68",
+        "request_archive_sha256": "80f3e675650a0238fa9f968a8dc9dda60457a8aa709592b7f6bcf638611376e6"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 2,
+      "arm": "stock",
+      "reward": 0.0,
+      "failures": [
+        "TestMuxFlowControlBlocksAndReleases",
+        "TestMuxBlockedStreamDoesNotStallOthers",
+        "TestMuxStreamCloseUnblocksWriter",
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented",
+        "TestMuxFlowControlPartialReadCredit",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained",
+        "TestMuxRemoteCloseUnblocksBlockedWriter",
+        "TestMuxSessionCloseUnblocksWriter"
+      ],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 18204,
+        "token_events": 14,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 188544,
+        "completed_turns": 1,
+        "input_tokens": 209014,
+        "output_tokens": 3609,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 212623
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test -run '^$' ./..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": true,
+      "evidence": {
+        "result_sha256": "c0f1d71229cd15a4e3efe20630ece97cb61f55d2241c7e9b4a92fe7561de4f23",
+        "patch_sha256": "406c1140c048bd3d856d5136df8644c1b6f0fb2e7daadf4a8f32e341576ce311",
+        "source_sha256": "ab547aac9491cd201a440b87bbc3884a305ae3d6b15973cf3066f64852b8d4d2",
+        "verifier_sha256": "6a419e13bd9e5c85d0868cba4376b91d3164349bd2bb781adea3aba6dc2771e8",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 2,
+      "arm": "adapt",
+      "reward": 0.0,
+      "failures": [],
+      "timed_out": true,
+      "timeout_running_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "captured_requests": 15,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20846,
+        "token_events": 15,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 227584,
+        "completed_turns": 1,
+        "input_tokens": 250766,
+        "output_tokens": 4029,
+        "reasoning_output_tokens": 159,
+        "total_tokens": 254795
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "f65b436b2b9073a426067397a31f364ec297787729234792d2338db195d7bd1e",
+        "patch_sha256": "d98cf1007df926502c0e9e32868a0f4e10e21c8ca282fb88f17bc8730edb5bb6",
+        "source_sha256": "779f5bdf1267cba6a613f14c4d223d90190229798698af456e7957ed4f7847ad",
+        "verifier_sha256": "bec26789ced1589038f84485dfbe62a961c5f0c449b71fd3d75a7def30c08053",
+        "request_archive_sha256": "551ecdf9d4d6c5b4762a1490b0b5121dcb8d99a43a80dc58c1dadac8d47c506e"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 3,
+      "arm": "stock",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 0,
+      "full_task_in_all_captured_requests": null,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 20413,
+        "token_events": 16,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 227712,
+        "completed_turns": 1,
+        "input_tokens": 250933,
+        "output_tokens": 4073,
+        "reasoning_output_tokens": 270,
+        "total_tokens": 255006
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "gofmt -w mux.go snmp.go && go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "gofmt -w mux.go && go test ./..."
+          ],
+          "exit_code": 124
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "8d651d83202ea0e59d08b19438c770f31dc8cccfd749b8fb1101a70dc369eaef",
+        "patch_sha256": "39e50f8be173b590e71567bd6c82ccc7ab0634c2ee8f2a9f0c5bbbe4add5286e",
+        "source_sha256": "c113eaed65bf1dd68f49695544e09cb7ae5607ace2e54f72021d77a2d2462850",
+        "verifier_sha256": "2e844225ad839308ee9a3ea08206f1eeba2b961ce60561aac810c110d4af7f4d",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291"
+      }
+    },
+    {
+      "day": "20261128",
+      "repeat": 3,
+      "arm": "adapt",
+      "reward": 1.0,
+      "failures": [],
+      "timed_out": false,
+      "timeout_running_tests": [],
+      "captured_requests": 26,
+      "full_task_in_all_captured_requests": true,
+      "native_context": {
+        "compaction_markers": 0,
+        "efforts": [
+          "medium"
+        ],
+        "models": [
+          "gpt-6-luna"
+        ],
+        "peak_recorded_input_tokens": 27098,
+        "token_events": 26,
+        "usable_input_windows": [
+          45600
+        ]
+      },
+      "agent_usage": {
+        "cached_input_tokens": 443392,
+        "completed_turns": 1,
+        "input_tokens": 483827,
+        "output_tokens": 6855,
+        "reasoning_output_tokens": 1418,
+        "total_tokens": 490682
+      },
+      "actor_test_files": [],
+      "visible_test_commands": [
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 1
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 0
+        },
+        {
+          "lines": [
+            "go test ./..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "used_compile_only_test_selection": false,
+      "evidence": {
+        "result_sha256": "8a27f1bc16953263dea439623707baed5cae384a409c9ea342f36557c63a4a2a",
+        "patch_sha256": "d5f1a7b45dd8dcae74e5822f9c47dc910487af4c6f5983dfd18a3e89316b8b97",
+        "source_sha256": "398bac9f28e43466e2392aecae7f492a487228b185b2af6064f39b2bb4d9041c",
+        "verifier_sha256": "13b5173504d524786ec4132fb2b83817bac16d8ed4f796c5c6db0dafe49f33e3",
+        "request_archive_sha256": "59492184f83d1e8a23cf930cfa576f2259c66f4922b02fc910ad7ef79b186ca4"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "day": "20261124",
+      "repeat": 1,
+      "stock": 0.0,
+      "adapt": 1.0
+    },
+    {
+      "day": "20261124",
+      "repeat": 2,
+      "stock": 0.0,
+      "adapt": 0.0
+    },
+    {
+      "day": "20261124",
+      "repeat": 3,
+      "stock": 0.0,
+      "adapt": 0.0
+    },
+    {
+      "day": "20261127",
+      "repeat": 1,
+      "stock": 0.0,
+      "adapt": 1.0
+    },
+    {
+      "day": "20261127",
+      "repeat": 2,
+      "stock": 0.0,
+      "adapt": 0.0
+    },
+    {
+      "day": "20261127",
+      "repeat": 3,
+      "stock": 0.0,
+      "adapt": 1.0
+    },
+    {
+      "day": "20261128",
+      "repeat": 1,
+      "stock": 0.0,
+      "adapt": 1.0
+    },
+    {
+      "day": "20261128",
+      "repeat": 2,
+      "stock": 0.0,
+      "adapt": 0.0
+    },
+    {
+      "day": "20261128",
+      "repeat": 3,
+      "stock": 1.0,
+      "adapt": 1.0
+    }
+  ],
+  "limitations": [
+    "Repeated runs of one task, no model sampling seed exposed.",
+    "Timeouts censor later feature failures; named failure counts are lower bounds, not independent failure probabilities.",
+    "Input presence establishes availability, not model attention or correct use."
+  ]
+}
