@@ -12,8 +12,11 @@ These implementations were authored directly in a Codex chat from SWE-Interact's
 
 The assessment includes documented native-runtime fallbacks, recovered artifacts and source-failure assessments whose full canonical evaluations did not finish. It does not represent 75 identical canonical invocations. Twenty failed tasks later received passing feedback-assisted grades; those corrections never replace the initial outcomes.
 
+Results labeled ADAPT refer to the supplied **166c433f file-based build**. Equivalence to every feature of the paper is unverified; native store/load configuration and observed context-feature use are documented in the [feature audit](adapt-pilot/diagnostics/feature-use-2026-11-30-victor-p/README.md).
+
 ## Contents
 
+- [Nov 30 observed context-feature audit](adapt-pilot/diagnostics/feature-use-2026-11-30-victor-p/README.md): 28 archived Wazero actors; stock store/load helpers enabled versus disabled in supplied ADAPT, structured notes saved in 16/17 normal-persistence actors, zero recorded compactions. No new coding runs.
 - [Nov 30 fixed-start repair case study](adapt-pilot/diagnostics/fixed-start-repair-2026-11-30-victor-p/README.md): four fresh stock/ADAPT repair conditions from identical faulty source, normal versus explicit testing request; probes and frozen code included. Separate from original benchmark accuracy. [Case analysis](adapt-pilot/diagnostics/fixed-start-repair-2026-11-30-victor-p/CASE.md).
 - [Nov 30 input retention and public-contract audit](adapt-pilot/diagnostics/input-retention-2026-11-30-victor-p/README.md): full task retained in **329/329** captured ADAPT requests; targeted checks caught **7/8** archived failures and invalid gzip in **2/4** canonical passes. No new coding draws or score changes.
 - [Nov 29 restore-wording and code-cause pilot](adapt-pilot/diagnostics/restore-wording-2026-11-29-victor-p/README.md): six fresh Wazero draws with normal ADAPT; original **1/3**, explicit **1/3** canonical passes, plus independent identity probes and an isolated code repair. Separate from benchmark accuracy. [Cause](adapt-pilot/diagnostics/restore-wording-2026-11-29-victor-p/CAUSE.md).

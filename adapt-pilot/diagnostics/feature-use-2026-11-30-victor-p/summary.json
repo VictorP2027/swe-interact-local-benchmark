@@ -1,0 +1,2032 @@
+{
+  "format": "observed-context-feature-use-audit-v1",
+  "created_utc": "2026-11-30T18:19:06.167497+00:00",
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "no_new_model_calls": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "method": "Counts from visible action.json tool calls, native run metadata and files. No assistant reasoning fields, archived responses, credentials or request headers inspected.",
+  "read_detection_limit": "Only explicitly matched native exec_command filesystem patterns are counted. This is not exhaustive proof that state was never read, and does not measure internal manager reads or model attention.",
+  "build": {
+    "commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "readme_sha256": "9d4ada32bf3d67ec1219996ed70ac10cbafed4d942d4b1cbfd1c43979cc3da69",
+    "instruction_sha256": "9f1857a3094b8aa65a26fd3d7f4f2e92297c87568ca65226c8891f04f3e8ae6d",
+    "documented_interface": "Typed JSONL files with resource descriptors under data_structures/, and full call traces. Supplied README/instruction do not document the formal CDI operations described in the user-provided paper.",
+    "data_pytest_platform": "README specifies Linux/bubblewrap only; this controller is native macOS, so these checks are not run there.",
+    "codex_changes_sha256": "71bae7c0f2ff9aa130653fe8f2851d29fd25eb22258f051ee5b165e2d640aac5",
+    "store_load_metadata_note": "Distribution CHANGES documents CODEX_CODE_MODE_STORE_LOAD=0 removing store/load helpers from code-mode programs and tool description; metadata is false for ADAPT and true for stock. This does not mean all ADAPT context management is disabled."
+  },
+  "totals": {
+    "actors": 28,
+    "adapt_actors": 20,
+    "stock_actors": 8,
+    "adapt_normal_persistence_instruction_actors": 17,
+    "adapt_actors_with_persisted_rows": 16,
+    "normal_persistence_actors_with_persisted_rows": 16,
+    "normal_persistence_actors_with_explicit_read_pattern": 0,
+    "normal_persistence_actors_with_catalog_attached": 0,
+    "normal_persistence_actors_with_data_pytest": 0,
+    "adapt_actors_with_observed_compaction": 0,
+    "actors_with_cdi_named_tool_calls": 0,
+    "actors_with_programmatic_cdi_mentions": 0,
+    "actors_with_store_load_call_patterns": 0,
+    "stock_store_load_enabled": 8,
+    "adapt_store_load_enabled": 0
+  },
+  "records": [
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 1,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18203,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "observed_tool_counts": {
+        "exec": 12,
+        "mcp__task_terminal__run": 10,
+        "wait": 1
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 22,
+      "evidence": {
+        "result_sha256": "5a8fb6d7d7f90fa5a76384bd3d70facaf8aa454b43cc2a75d1062e8cc282719c",
+        "run_metadata_sha256": "c0df0eb67a948d11b65d91ab315bf84a3decf1b0e341c941706a441dbb21fc25",
+        "patch_sha256": "64ecbbf3f8a2d7d6634f9041ca8d69d7132c3ef5acf03dcf583dd02632f9b95d"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 1,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18157,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "observed_tool_counts": {
+        "exec": 11,
+        "mcp__task_terminal__run": 9,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 20,
+      "evidence": {
+        "result_sha256": "e2baae5bd2445e1c1ecf53626ba397971698708642083dc6a375a27e91847649",
+        "run_metadata_sha256": "afd729397f55f26f94b8f6b98b7e5a616f294f685fcef0250a92df306c2c1b45",
+        "patch_sha256": "dbbccc7c958873b883f6b120c8a623fd3e984d9037d25692eeb04359545c3caf"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 2,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 22591,
+        "compaction_markers": 0,
+        "token_events": 19
+      },
+      "observed_tool_counts": {
+        "exec": 16,
+        "mcp__task_terminal__run": 14,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 30,
+      "evidence": {
+        "result_sha256": "779251826db179d928642c5979c231caa837fe263a49ed6fcf0bc4d9ff27aee0",
+        "run_metadata_sha256": "bcd158f0b4dec59db8633eb19d9c34fd667e5591aa9e5f9221eb2cf6f481d061",
+        "patch_sha256": "9ebaeffbe04f3fb1777e6f36da503a34fb47fe9c11b3b2508801def816f25c7c"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 2,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20848,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "observed_tool_counts": {
+        "exec": 13,
+        "exec_command": 3,
+        "mcp__task_terminal__run": 7,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 4,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 3,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 2,
+      "native_data_commands": [
+        {
+          "command_sha256": "df528337d63b619d3bf9c73b0dbf0afcf1711d72d87a4a11739fb53bee298515",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "a2920ea8624da4978088184d4a756dd81ff4ecbcaca440192f5d0da3fad580ce",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "ebb33ff50607b4ba592a10f7a519bdf62696365503212cca6e43e5a5a2de531c",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 17,
+      "evidence": {
+        "result_sha256": "59bf042871f6c1948512a561e3c124b3c0a8888584063ce151e4e666b43b9656",
+        "run_metadata_sha256": "7f505b07b1d8d817657c41a2c910938ea5c6e9fddfd2da219e9c66e654bb6296",
+        "patch_sha256": "2e021dea4e4bc777cf8492452706143d2778e7acbfe794cec017b9f10cad3b38"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 3,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17162,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "observed_tool_counts": {
+        "exec": 13,
+        "mcp__task_terminal__run": 11,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 24,
+      "evidence": {
+        "result_sha256": "63e32c47259954afe22accdc00a777d27f78356ddcd441f91312c8b91fb44f3a",
+        "run_metadata_sha256": "aacd6fd4f93f9ddfe65799a50ff35606a52eec1af767eb01b3a4125ea8b6df54",
+        "patch_sha256": "6bfd12e6058b431586c370b92929b8698c66901164730396f361fab16d866b27"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261127",
+      "repeat": 3,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 27050,
+        "compaction_markers": 0,
+        "token_events": 20
+      },
+      "observed_tool_counts": {
+        "exec": 17,
+        "mcp__task_terminal__run": 11,
+        "exec_command": 3,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 11,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 3,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 3,
+      "native_data_commands": [
+        {
+          "command_sha256": "07708db43a78bbf27108804924f47b6370b7f26d6d5ce5aec81ecbd3e6cdeb1b",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "289c16d62d5ea604f4d0038a5638693ec1886f73024c80339b2d052af8a2c571",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "06127b5dd6dc3d08c89599ebda84611e9097a9481de66dc22d49c2959b8a9ba3",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 24,
+      "evidence": {
+        "result_sha256": "5415bf3deaf3ea9a63ad740a7b4a3fc97720bcb09bf87aa6937996e9f965478c",
+        "run_metadata_sha256": "909d10b66266f1cc61d432cabf023014ce7df2fc494eea076b207589b3e77232",
+        "patch_sha256": "2f6fee08bb3edc7deb6d1a3b0619496dcc8d2c7c1f795a534810187b1b042937"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 1,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20970,
+        "compaction_markers": 0,
+        "token_events": 19
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 14,
+        "exec": 16,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 30,
+      "evidence": {
+        "result_sha256": "07080320d89c71c103d57e462b4b9f4aee4470d530967d7384ea39d504b71412",
+        "run_metadata_sha256": "6e4ce4457afb81b786a43135f45205a48f658cde8a29de0d165bfb7857261f4b",
+        "patch_sha256": "d50ecc4789a360526af08adb6c1fdf8914e56bba98250a79f3fc383b08fb7b38"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 1,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24691,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "observed_tool_counts": {
+        "exec": 13,
+        "exec_command": 2,
+        "mcp__task_terminal__run": 9,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 2,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 2,
+      "native_data_commands": [
+        {
+          "command_sha256": "a3ee5e0e9cadc525b4e5b9834b8342cdc6f0210e3e526921759cb52c22bdcda1",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "99cec2d70c030e65d565f0c7f1a3b4a831d05fd7d3d7d4d34c9cd72093269300",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 20,
+      "evidence": {
+        "result_sha256": "abc34c462606e5d23f3fc80929d2929b826528d080281e31ffe2b1396b5be6bf",
+        "run_metadata_sha256": "30c27a0e6aa64e4725c5d694d51b9d4ced389228e02b8042c3f6fa215505c614",
+        "patch_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 2,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18911,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "observed_tool_counts": {
+        "exec": 14,
+        "mcp__task_terminal__run": 11,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 25,
+      "evidence": {
+        "result_sha256": "02018874e9ac2973073714e7fa9541f7952b4e35fd8460494c4350fd4548b9e6",
+        "run_metadata_sha256": "f4c89e8e0b0b747b9dbfc1b7d91b8ed9af239758c6d67f936281ed3178e3f411",
+        "patch_sha256": "6a015fd7f0424823cdfd904b25db878c9f0812d128bb89633c5b419485469898"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 2,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18919,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "observed_tool_counts": {
+        "wait": 2,
+        "exec_command": 1,
+        "exec": 14,
+        "mcp__task_terminal__run": 10
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 3,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 1,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "d50c472cc9284f560ba46b57b2691deeb516b391a4b8fe61f952191e18274dd1",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 23,
+      "evidence": {
+        "result_sha256": "142b1ef4609906fe7b018113fac74cb0718aa570a9e78c7b4dace6f1a141703a",
+        "run_metadata_sha256": "83dc6d54e7bb677afb19e815e0cc893e9bf9794776a032b371840eed17a82965",
+        "patch_sha256": "fdae40c4972b7b397a418ed8adb974f1f33320f5021a0e36c7fee106547b6fa1"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 3,
+      "condition": "stock",
+      "arm": "stock",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 30176,
+        "compaction_markers": 0,
+        "token_events": 18
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 13,
+        "exec": 15,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 28,
+      "evidence": {
+        "result_sha256": "c8e4d79aaa9b55251a80e710b35132a596166cc558dbb7cd736e6609dc990127",
+        "run_metadata_sha256": "5287893ed943b8ac9454a506d928e6901f82108261a2d942c8d0be6ea89ab54b",
+        "patch_sha256": "1a01a95d5e56eb2d36cb097448d8b00163eefdbb5f8ad46965d10290516b83ca"
+      }
+    },
+    {
+      "cohort": "threecase-fast-20261128",
+      "repeat": 3,
+      "condition": "adapt",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 34895,
+        "compaction_markers": 0,
+        "token_events": 33
+      },
+      "observed_tool_counts": {
+        "exec": 30,
+        "exec_command": 15,
+        "mcp__task_terminal__run": 13,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 13,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 14,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 14,
+      "native_data_commands": [
+        {
+          "command_sha256": "28324091f913f36dcb9678e651970dd40923ec95c16571a5fa3494e0ca6dc9bd",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "c53891324d42866a4bb97778ef70858a77309e161f5b7cd95555cb4cfd208372",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "49eb95853e4f58653a6a0a66de80acd91bf54c7aed91fd330e6139da83011b65",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "3831df795454dc2afd13adce272b6ad9fa244b0650e93bbb443dece23c27d509",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "63fdeafbdd9dc36e7840544ac7a41fdb2f34aa8cda5c7fcb1a81ecc284a481d9",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "126aa05923d34d6853df5aba35e6bfedb35652e03ad01fcab82c13c4a19411fd",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "57b3abf798d02a28a98676b91bdb0e6e08f8a681fd3a29d3a3e5cb51845196b5",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "72cbfffa773cc385a219df4e1200992479648685f089a6748f8eec8d2f006499",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "b2cec1ec4a598253187b4cd97cddfb901a3596e1ce1e3c1686fc77a453c559cc",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "fb10848adfa500d13c7ff9a7f98d518258800314fdd2da3f889ea72c20a3f4de",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "6a170c719ea02778ebc54a792a73edc3545af781359d2aab098228cb535af716",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "c68cd84cc8847da329120e3e4c49353d28b5c0c0f7401fa46dadf1020118c948",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "201d4b44b883746f688261b72821dbb4beffd3fa57b9d4e71e9dfcd837511a73",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "61131dab01526fa0b562c08f1ecff9c76ed77d840e3a015fabb0bd0b23be5c66",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 29,
+      "evidence": {
+        "result_sha256": "f73a7a1e8b72604489371883a6756127a4bd4fc095e0949a89b9c8053d89d5e6",
+        "run_metadata_sha256": "dbfbb9692bcd9fe222a586661633ca139f887082c316ae39c1ec55965456a953",
+        "patch_sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 1,
+      "condition": "on",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24832,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "observed_tool_counts": {
+        "wait": 2,
+        "exec": 11,
+        "mcp__task_terminal__run": 7,
+        "exec_command": 1
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 4,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 1,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "bce456e8e31208b0399702b5964e5d6b0159862f332b04327fab6ce5e4dc02d6",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 17,
+      "evidence": {
+        "result_sha256": "831dde1f4406046140462efefa5796201bc59625de8dc5a77ab3c579fc7360d3",
+        "run_metadata_sha256": "6ea3ed72824dedacd04ec4e0119139ba8bf9065d39714933281443ea992a9c47",
+        "patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 2,
+      "condition": "on",
+      "arm": "adapt",
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 34812,
+        "compaction_markers": 0,
+        "token_events": 29
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 13,
+        "exec": 20,
+        "wait": 8,
+        "exec_command": 3
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 4,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 3,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 2,
+      "native_data_commands": [
+        {
+          "command_sha256": "ef3763178850db05952079d9135550ff53fb2774ff2448eef221168281037629",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "2446de1db51e74258d27031bdcbfebe93aa91edc23bdb3f9c4f26b94f03888c7",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "232d227e7eb2ea2b42456f55ffa1132e95023801f9632313d0116cc256360454",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 29,
+      "evidence": {
+        "result_sha256": "0d46b274e949268200780680f65318398d0b470a87bf8306f8d63380b3fc643a",
+        "run_metadata_sha256": "4695ec60f24e75ee035c4f270da2a505e2985fb6cd9f9bab3cc10548ad388253",
+        "patch_sha256": "792ad1c732f7cd71d9c2301e073b436a4fd8ae39f4f99672bbd74f258d549a5d"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 3,
+      "condition": "on",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17554,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "observed_tool_counts": {
+        "exec": 10,
+        "wait": 2,
+        "mcp__task_terminal__run": 7,
+        "exec_command": 1
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 1,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "894dfdb1b7135803c0ec559233f8388201a47e48689045915fd78254d52d59d0",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 16,
+      "evidence": {
+        "result_sha256": "8902aaa04909ad6b5240aa937e5b15b718698659fd2e87d582c5377ace628582",
+        "run_metadata_sha256": "f81027953814c809f0c527ac95835d380ecc2c8ed7ff813de0f2fb4d1e0e300a",
+        "patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 1,
+      "condition": "off",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18599,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 9,
+        "exec": 12,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 21,
+      "evidence": {
+        "result_sha256": "38d6f3d241f30d65e8e25c30dd46651b4ef9a3a69cf7a51d479c0fdcea9e2370",
+        "run_metadata_sha256": "266012053a918b14c5c1056412293bf26db7878181eb232730690d4739161830",
+        "patch_sha256": "ae0730084ae12be21eabcfcac65f6439b332a02e1687422ea27ae67f3563b329"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 2,
+      "condition": "off",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24497,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "observed_tool_counts": {
+        "exec": 8,
+        "mcp__task_terminal__run": 5,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 13,
+      "evidence": {
+        "result_sha256": "c2556328a7dbb7d5bf552a06f15309de3f2a03b98a49e71305d1f422023f8a3f",
+        "run_metadata_sha256": "7c70f5a1bc52d8cebe5e4b20148d1b85574ff0b0ab937b11110a1ceb32e11dfc",
+        "patch_sha256": "c4e50f3ea232c5ce19c8044a09afa84c7e89ae6fc4d895480843b14e021e7206"
+      }
+    },
+    {
+      "cohort": "instruction-ablation-20261129",
+      "repeat": 3,
+      "condition": "off",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18288,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 6,
+        "exec": 9,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 15,
+      "evidence": {
+        "result_sha256": "d1a2b0830db6722e110a82885cb1e5a59e3233f47e2a066dedc96a437ac8b75d",
+        "run_metadata_sha256": "717973d5674dd2340ab8663f80f65099e8fa36acec27712e7a87e82bcc4c238c",
+        "patch_sha256": "a6886d196e569544cb119f0d6fb040b8c3e14c701000e3997e652449fa4ac5bd"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 1,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 1,
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24624,
+        "compaction_markers": 0,
+        "token_events": 26
+      },
+      "observed_tool_counts": {
+        "exec_command": 11,
+        "exec": 20,
+        "wait": 5,
+        "mcp__task_terminal__run": 6
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 11,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "d0e9870232a06e80bd42480f49cd5095ee88c759a858f3717ab18873e83e6eb6",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "e2957ddf3ab4ecf443f90031eb4e39020e9d7da0b89229d28c812def26447a78",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "53c979b067359262ea026d7c0b3778f2870bc5dc3a4637a60adccfcbb095d35e",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "d45b0f4a12598366269cfb7a4597a272399471fa881a2c962265e87d2fb64a9d",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "6a0ccee2e0b42ef74fccbc06fe82fc008c2aaf129964ee9ad522bdf2747d875e",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "e256bd565c772d156b8275c516dbf66c19a3d1e633be69f93a1a12fac97ffe9c",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "f412137bff00103e986d042b46d0ee12d33c8231d96d94893391735ddaf9e83e",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "5e912202a093535c93d3a9560681c210f8804e4a81be2c5071091bb0f2bf588e",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "e2e7cc5aad3b746e2150683d685a8122ac70203779cd81b2f44031ef15be9883",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "3fe98c04b910f01874c3adea917f1ab0bc448c00b1fafdcea02a9517f5b80e33",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "20ac45bd680a5168a6a8e9b18f86a5b993230ac2898c965f69c3b1a763205af1",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 14,
+      "evidence": {
+        "result_sha256": "3e0bf8b7031d2f2259746227401d2ea3397d912d4fe8d44ba28203a56800a33d",
+        "run_metadata_sha256": "e519b91ae41c515ed3deee65be8705eb1b00237e057ad59cf7fd5217e4cb2400",
+        "patch_sha256": "c7908b8e4b0b1ac2f4be95d082e468206ec539515d295c3f69248c8e6dea1e27"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 1,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 2,
+      "reward": 1.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24055,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "observed_tool_counts": {
+        "exec": 14,
+        "mcp__task_terminal__run": 10,
+        "exec_command": 2,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 2,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 2,
+      "native_data_commands": [
+        {
+          "command_sha256": "9ebe0da3dcafd61e020b6b52169baea81784c48e4610e96917de65b8759bc541",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "ee824a8a6b0ae514098b17d5e231e1d20ef52cb8e2774a946eba91f705c085cf",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 22,
+      "evidence": {
+        "result_sha256": "22c5b9e1c1ed4764c10f478e446cf5a46fc41e4753e5e07165c0a9635d4ba777",
+        "run_metadata_sha256": "c80803f2f5ceb00cca50247f4a6e3a696c3541eca2a2c50f338dd1d086c1376e",
+        "patch_sha256": "2242167f712c575bc6b4c2a171e3b6c7cb7dacf394a9d57dfb41513fc1721397"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 2,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 3,
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19342,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "observed_tool_counts": {
+        "exec": 12,
+        "mcp__task_terminal__run": 8,
+        "wait": 1,
+        "exec_command": 1
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 1,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "5cc637c05a985c6e7e35580b5bbcd798d999df69af3cccbe289644aec77deaaf",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 19,
+      "evidence": {
+        "result_sha256": "cab2a3e695f29f57ee95890b18eb0cdc966fb8218e43829ba80bbf504d53eb2f",
+        "run_metadata_sha256": "ecd0b95bd33f45dd3153ba554425d7b1ecfd95fc017bbeca2e240213508be145",
+        "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 2,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 4,
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 25064,
+        "compaction_markers": 0,
+        "token_events": 18
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 10,
+        "exec": 15,
+        "wait": 2,
+        "exec_command": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 2,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "33a632c591346a7be2dd85da3b9110fbfde3979d7d207e1e738095b492b67262",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "23c87ff6232a386c3207df673d82555739b38f434cc37365e66316aafb751d99",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 23,
+      "evidence": {
+        "result_sha256": "7e9b8ad092a8ed5c50435db870c9a7e5a0ad6b0566e2af17d76280a942b2410b",
+        "run_metadata_sha256": "132249d297adf9640ee7601529fd78af0a83010983c2d4eabe658bba37dea99a",
+        "patch_sha256": "676e9215fb86062cf00987a496738ea17c009a254c83cc6898fc634ac7f89be9"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 3,
+      "condition": "original",
+      "arm": "adapt",
+      "slot": 5,
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 29612,
+        "compaction_markers": 0,
+        "token_events": 26
+      },
+      "observed_tool_counts": {
+        "exec": 23,
+        "mcp__task_terminal__run": 8,
+        "exec_command": 12,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 10,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 10,
+      "native_data_commands": [
+        {
+          "command_sha256": "95f3e839cb8a8c5b78da91c3778eced782af35b1dad2fd2a2306a6de16893b23",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "92d5379d6f5b9b05ae5f0bae5f222b7f1e9547934e72cd4b1e0134010bd94e0a",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "2f0ee003e44863d8f6f7ebc7fbed764fbcce44359f872752db02315e85eaaa2a",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "2678bdee5590cfb2d2c43f59ccbe7bc39566e3f79e6a98c1a4fcbdbaf05a3b2a",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "da41c24d2e477f8228e9433d7cdce4c73f16c3ac44658b5818a76cfeb745d7ed",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "21ed40b5becdfdac98a9665cfabfc2bb87ffb7b6ae9a371bdf0648b3f25ed02f",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "cba12b99099d0268a4534cfb1ebbf1550b88f6fa5f697bb16e9270fe9ad5c53e",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "889919050c7caf651fd8269b48911e37cb378c0d6dae212361d33fe69eb2c694",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "e66d8cec8b924f72556cf662b5aa61d371c4841aca5de6290906a7639229d274",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "a514f714235ceeb231848c977ff83c2f410a98124c29f01ca810669de5d8bef1",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 19,
+      "evidence": {
+        "result_sha256": "15260dab0274b736a9b3f9b11a272e3db6bd6ed1a2f9e65554d0a7e39baec1e4",
+        "run_metadata_sha256": "61186847cf31b7057d4e8d2f56d00d61b369455d42a3ab45284b52c7ce2a20fd",
+        "patch_sha256": "cf2fc6595ea678b529828560d6f950ff351e1b0004f5b75ca1eeca7b9eedb4c9"
+      }
+    },
+    {
+      "cohort": "wording-ablation-20261129",
+      "repeat": 3,
+      "condition": "explicit",
+      "arm": "adapt",
+      "slot": 6,
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 28822,
+        "compaction_markers": 0,
+        "token_events": 18
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 9,
+        "exec": 15,
+        "exec_command": 4,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 5,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 4,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 1,
+      "native_data_commands": [
+        {
+          "command_sha256": "54566f9194554475da49913ca92c3aa43f0c71dbebb1a458808d999bfd4f1322",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "328826ac42ced049eb3513e56f11429861c2b873a2e27e5364e61804f1c7319d",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "79135c17c66e2926372e9a7d6d61482a0f58af7a91196e3e16eef28b791c46ca",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": false
+        },
+        {
+          "command_sha256": "ee57e7263f9f460d281871ff5d8886d4c1747232bfb6c2f22ee65b93800b74f1",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 20,
+      "evidence": {
+        "result_sha256": "097b658ec603b7fa4a5e2fb45ae589b5cdbb0e811b540237a76d92c73b545d85",
+        "run_metadata_sha256": "ad92bfbae936088ba942def437567a967bac018dbf6804b7dd6d65436c92f7b5",
+        "patch_sha256": "a0a31664e7976860300a39aff1d23d111e9a68c802bd4d8ea325636a75baf94c"
+      }
+    },
+    {
+      "cohort": "fixed-start-repair-20261130",
+      "repeat": 1,
+      "condition": "normal",
+      "arm": "stock",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18440,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 9,
+        "exec": 11,
+        "wait": 1
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 20,
+      "evidence": {
+        "result_sha256": "8560eeaceed146e13c5e15df72197984c9cb8b821cd48be5ac07c8a4cde3063a",
+        "run_metadata_sha256": "7f579528f5ff8c62cd89de8d5b0fc31d800b94ec4cf765a9eaf6813284a69c31",
+        "patch_sha256": "fba5222daae4de88cfd8e62b710900e83c199908f41363cce49f15f40bebc162"
+      }
+    },
+    {
+      "cohort": "fixed-start-repair-20261130",
+      "repeat": 1,
+      "condition": "require-tests",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20778,
+        "compaction_markers": 0,
+        "token_events": 19
+      },
+      "observed_tool_counts": {
+        "exec": 16,
+        "mcp__task_terminal__run": 9,
+        "exec_command": 5,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 13,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 5,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 5,
+      "native_data_commands": [
+        {
+          "command_sha256": "614e96e2dea53234e66917e039d596cad71bd5dd6b7925c91523a19177ae7fdc",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "f1708a28e0298d319d7a70bfb01353313eb76105813aa62ddabc0f3441451334",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "809f01b48f18215fc89b55d67905f196055a5fa8912e50b30a536f8ff55bbda5",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "211b267795001e68d8843de942c62f437a4b98597b005ce38e85cbebd901bc68",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "cd42411bf20690fc110c51f687ab44d9eaf4e73a19645d4f18a7e8312d2d7005",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 20,
+      "evidence": {
+        "result_sha256": "dec3ef542db065a738abfe3123067d21254d243e1536a38912b64d42aeeae5af",
+        "run_metadata_sha256": "bb1cea549524cac753979a606dd9089fdf5976621060198dc6d4bc5b7b4d5c56",
+        "patch_sha256": "e721eccb0f22f938dbec66e4c371c21b7836a17b354ea9c582fd2a19d4e57c35"
+      }
+    },
+    {
+      "cohort": "fixed-start-repair-20261130",
+      "repeat": 1,
+      "condition": "normal",
+      "arm": "adapt",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20642,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "observed_tool_counts": {
+        "exec": 12,
+        "mcp__task_terminal__run": 8,
+        "wait": 1,
+        "exec_command": 2
+      },
+      "persisted_jsonl_files": 1,
+      "persisted_rows": 1,
+      "descriptor_files": 1,
+      "data_pytest_files": 0,
+      "native_data_command_count": 2,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 2,
+      "native_data_commands": [
+        {
+          "command_sha256": "6dbe226f4229962e3018437b87955ce1d2a219500799130e80e2f63a2b2585a6",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        },
+        {
+          "command_sha256": "766e7a160cf874af21ba04ce0f523aa01b6f7e33fa5b24830fa4b5c4d998c11f",
+          "explicit_read_pattern": false,
+          "explicit_write_pattern": true
+        }
+      ],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": false,
+      "trace_observation_files": 18,
+      "evidence": {
+        "result_sha256": "e5df435f56880f04695d03cf3fa22afc147e44025b60a560eecdf3365ce61ec6",
+        "run_metadata_sha256": "292e8473d27e8d301557ad581ffa4871b2d2c51c5dbe701452699adc32841235",
+        "patch_sha256": "18b5b12a68c0c502f181834724b9fe352e6ec4c3e9982b3c46ee8a60c8a1a246"
+      }
+    },
+    {
+      "cohort": "fixed-start-repair-20261130",
+      "repeat": 1,
+      "condition": "require-tests",
+      "arm": "stock",
+      "reward": 0.0,
+      "context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17218,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "observed_tool_counts": {
+        "mcp__task_terminal__run": 8,
+        "exec": 10,
+        "wait": 2
+      },
+      "persisted_jsonl_files": 0,
+      "persisted_rows": 0,
+      "descriptor_files": 0,
+      "data_pytest_files": 0,
+      "native_data_command_count": 0,
+      "commands_with_explicit_read_pattern": 0,
+      "commands_with_explicit_write_pattern": 0,
+      "native_data_commands": [],
+      "cdi_named_tool_calls": {
+        "declare_objective": 0,
+        "request_persistence": 0,
+        "ref": 0,
+        "save": 0,
+        "ls": 0
+      },
+      "programmatic_cdi_call_mentions": [],
+      "hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "code_mode_store_load_call_patterns": {
+        "store": 0,
+        "load": 0
+      },
+      "harness_store_load_metadata": true,
+      "trace_observation_files": 18,
+      "evidence": {
+        "result_sha256": "ae94f7d473c21b90e8edf3455d7b3f9bef520aec3124f4291975e772b26b9421",
+        "run_metadata_sha256": "4e5545feb9e045306f92f10623f994aab5c7c272cf730904e736934b8c4229ef",
+        "patch_sha256": "e221f715929ab527cc023edb9d8d459cffb8d19cd6674e0615966026a82c853d"
+      }
+    }
+  ],
+  "limitations": [
+    "Repeated Wazero draws only; not 28 unique tasks.",
+    "Zero compactions means no observed post-compaction recovery exercise.",
+    "No formal CDI calls observed is not proof that compiled code contains no such features.",
+    "Manual persistence is active in the supplied build; this audit does not show an ADAPT-specific cause of code defects.",
+    "The source paper comparison uses the text supplied by the user; it is not a verified reproduction of all paper experiments."
+  ]
+}
