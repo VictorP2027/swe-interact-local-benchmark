@@ -1,0 +1,14 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -373,3 +373,11 @@
+ 	}
+ 	return &snapshot{data: d, compressed: compress(d), version: ver, tags: tags}, nil
+ }
++
++// Diagnostic API-only addition; restore/capture implementations are unchanged.
++func ErrorCode(err error) string {
++	if err != nil && err.Error() == "insufficient_memory" {
++		return "insufficient_memory"
++	}
++	return ""
++}

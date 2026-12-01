@@ -1,0 +1,23 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -147,10 +147,19 @@
+ 			}
+ 		}
+ 	}
++	var delta []byte
++	for module, data := range d {
++		for offset, value := range data {
++			if offset >= len(old[module]) || value != old[module][offset] {
++				delta = append(delta, byte(module>>24), byte(module>>16), byte(module>>8), byte(module),
++					byte(offset>>24), byte(offset>>16), byte(offset>>8), byte(offset), value)
++			}
++		}
++	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+ 	c.version++
+-	return &snap{data: d, compressed: compress(d), version: c.version, tags: base.Tags(), modules: append([]api.Module(nil), ms...), modified: count, incremental: true}, nil
++	return &snap{data: d, compressed: compress([][]byte{delta}), version: c.version, tags: base.Tags(), modules: append([]api.Module(nil), ms...), modified: count, incremental: true}, nil
+ }
+ func (s *snap) restore(ms []api.Module) error {
+ 	if len(ms) > len(s.data) {

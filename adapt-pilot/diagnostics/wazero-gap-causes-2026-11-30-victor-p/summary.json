@@ -1,0 +1,160 @@
+{
+  "status": "complete",
+  "diagnostic_only": true,
+  "new_coding_model_calls": 0,
+  "original_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "started_utc": "2026-12-01T05:28:21.348886+00:00",
+  "finished_utc": "2026-12-01T05:28:50.419780+00:00",
+  "platform": "native darwin/arm64; only interpret effects if original controls reproduce canonical failure patterns",
+  "go_version": "go version go1.27.3 darwin/arm64",
+  "stock_failure_patterns": {
+    "pass": 1,
+    "identity": 1,
+    "memory": 2,
+    "incremental": 2,
+    "identity+incremental": 2,
+    "api": 2
+  },
+  "adapt_failure_patterns": {
+    "pass": 5,
+    "identity": 1,
+    "memory": 2,
+    "incremental+memory": 1,
+    "incremental": 1
+  },
+  "repairs": [
+    {
+      "case": "stock2",
+      "description": "Prefer captured reference identity before positional fallback; capture, compression and memory-write implementation areas are unchanged.",
+      "patch_sha256": "7ae1b179fc9c2a25a808438e996c892dc8b90f6a5bf73c856b6ca6aa7651721c",
+      "original": {
+        "variant": "stock2-original",
+        "exit_code": 1,
+        "passed": 76,
+        "failed": [
+          "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+          "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+        ],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "3d1ad6d0bbca30079333ddefb72a860f8c956709a0b3551ccbbc7bbeba537f4e",
+        "reproduces_canonical_failure_pattern": true
+      },
+      "after": {
+        "variant": "stock2-repair",
+        "exit_code": 0,
+        "passed": 78,
+        "failed": [],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "613c73ecb2bdf9ddec15eae4cdb9f4525c2f327adb3dacf01c727612f6bf5276"
+      }
+    },
+    {
+      "case": "stock4",
+      "description": "Compress indexed changed-byte records instead of recompressing full memory. Data() still returns the same reconstructed bytes. No truncation or artificial size clamp; dense-input optimality is not claimed.",
+      "patch_sha256": "3002e8991e3911cb1ae00ede7e59b801ee1744a51cbd4c78fd53ee6407ed6bdc",
+      "original": {
+        "variant": "stock4-original",
+        "exit_code": 1,
+        "passed": 75,
+        "failed": [
+          "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+          "TestCoordinator_CaptureIncremental_MultiModule",
+          "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+        ],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "0d0afb81889d0bd3019a3cddd2d8f72224dab2712ca05db7614c92cc9ee4d288",
+        "reproduces_canonical_failure_pattern": true
+      },
+      "after": {
+        "variant": "stock4-repair",
+        "exit_code": 0,
+        "passed": 78,
+        "failed": [],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "64f005a9e10e9ba7893818768dd09aa5a0f74a264093ccedf9255c412ac3b102"
+      }
+    },
+    {
+      "case": "stock6",
+      "description": "Add only the missing exported ErrorCode helper; leave all capture, compression, matching and restore behavior unchanged.",
+      "patch_sha256": "07171080d68a1b057a396562b39acd768e91a346d305d0ab7c2a4ac69fb48a47",
+      "original": {
+        "variant": "stock6-original",
+        "exit_code": 1,
+        "passed": 0,
+        "failed": [],
+        "build_failed": true,
+        "missing_error_code": true,
+        "log_sha256": "6a7cd4e0a62b97cb85825a78e6d5846f02f5f39cdc1cf2646c49d3d6e507fc0d",
+        "reproduces_canonical_failure_pattern": true
+      },
+      "after": {
+        "variant": "stock6-repair",
+        "exit_code": 1,
+        "passed": 73,
+        "failed": [
+          "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+          "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+          "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+          "TestCoordinator_CaptureIncremental_MultiModule",
+          "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+        ],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "414b40e388aad23f68768391113a2855ae3ffa1c47f94a7d2f9ccb1aedb9fc3c"
+      }
+    },
+    {
+      "case": "stock7",
+      "description": "Add only the missing exported ErrorCode helper; leave all capture, compression, matching and restore behavior unchanged.",
+      "patch_sha256": "8cad81a49f7b0e00c69be7f02f6f866645e561e8e510a6ba1485303d3cc8ee1b",
+      "original": {
+        "variant": "stock7-original",
+        "exit_code": 1,
+        "passed": 0,
+        "failed": [],
+        "build_failed": true,
+        "missing_error_code": true,
+        "log_sha256": "6cd389c58b1efbf6b9f4409827477ea89354112f08e280ee89efafacef60d67b",
+        "reproduces_canonical_failure_pattern": true
+      },
+      "after": {
+        "variant": "stock7-repair",
+        "exit_code": 1,
+        "passed": 75,
+        "failed": [
+          "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+          "TestCoordinator_CaptureIncremental_MultiModule",
+          "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+        ],
+        "build_failed": false,
+        "missing_error_code": false,
+        "log_sha256": "8b07460c01020302d175b969354ecc298ccde2f9820117adac73bce29aa715cf"
+      }
+    }
+  ],
+  "passing_control": {
+    "variant": "adapt1-original",
+    "exit_code": 0,
+    "passed": 78,
+    "failed": [],
+    "build_failed": false,
+    "missing_error_code": false,
+    "log_sha256": "0edcfbd0bedbcc38e4d06946ced953896c4e6eb3b2d698894f56d1f0c3f7f75b",
+    "reproduces_canonical_failure_pattern": true
+  },
+  "protected_artifact_count": 15,
+  "test_patch_sha256": "ca9656498ee6c78134e03dffb514110054597072eb52169fe73e7740b9def142",
+  "limitations": [
+    "Post-feedback manual interventions, not new model accuracy.",
+    "Native controls must match recorded canonical failure patterns; these new repairs are not regraded as original canonical outcomes.",
+    "Compression repair settles selected sparse-change tests, not arbitrary dense-input guarantees.",
+    "These establish program-level mechanisms, not why a harness/model generated each program.",
+    "Original external-cohort generation trajectories were not re-evaluated. This public diagnostic contains only the host-owned generated candidates; private source comparison records are excluded."
+  ]
+}

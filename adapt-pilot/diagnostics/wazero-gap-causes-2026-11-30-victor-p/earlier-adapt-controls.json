@@ -1,0 +1,79 @@
+{
+  "diagnostic_only": true,
+  "original_artifacts_unchanged": true,
+  "canonical_scores_changed": false,
+  "platform": "native darwin/arm64; canonical benchmark used linux/amd64 Docker",
+  "variants": [
+    {
+      "variant": "adapt-r1-original",
+      "repeat": 1,
+      "exit_code": 1,
+      "passed": 0,
+      "failed": [],
+      "build_failed": true,
+      "missing_error_code": true,
+      "snapshot_source_sha256": "9ac361e17ffd3beb2aabbe3924c63727943523615916535a17b58ea463366014",
+      "reproduces_canonical_failure_pattern": true
+    },
+    {
+      "variant": "adapt-r1-repair",
+      "repeat": 1,
+      "exit_code": 0,
+      "passed": 78,
+      "failed": [],
+      "build_failed": false,
+      "missing_error_code": false,
+      "snapshot_source_sha256": "e08deeda29b229219d51c0043e34ad90075d72adf4136ed51f40eca5e9b46fe7"
+    },
+    {
+      "variant": "adapt-r2-original",
+      "repeat": 2,
+      "exit_code": 1,
+      "passed": 75,
+      "failed": [
+        "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+        "TestCoordinator_CaptureIncremental_MultiModule",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "build_failed": false,
+      "missing_error_code": false,
+      "snapshot_source_sha256": "a7805bdb3f0c7aa511b3cd12dcaae273d89b4bc8efd374f38753ecc7fbed4645",
+      "reproduces_canonical_failure_pattern": true
+    },
+    {
+      "variant": "adapt-r2-repair",
+      "repeat": 2,
+      "exit_code": 0,
+      "passed": 78,
+      "failed": [],
+      "build_failed": false,
+      "missing_error_code": false,
+      "snapshot_source_sha256": "2fa082b594a1c4b9cf8fc8b313041c8d1e9b8b9080cb78a812b3a6feb2bbb6c7"
+    },
+    {
+      "variant": "adapt-r3-original",
+      "repeat": 3,
+      "exit_code": 1,
+      "passed": 76,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "build_failed": false,
+      "missing_error_code": false,
+      "snapshot_source_sha256": "bc6325b1176045057c5c666ec00050993616882989c189b2745c6d1c64c04c5e",
+      "reproduces_canonical_failure_pattern": true
+    },
+    {
+      "variant": "adapt-r3-repair",
+      "repeat": 3,
+      "exit_code": 0,
+      "passed": 78,
+      "failed": [],
+      "build_failed": false,
+      "missing_error_code": false,
+      "snapshot_source_sha256": "82bcc43e60e3ff4fcce1421f51f9a039622190cbcbf593c2818fce010f7b1a0a"
+    }
+  ],
+  "source_record_sha256": "05ac72bd985deb0e3daec619738c4da009ed7e8211e2836447d3d1ce2245530d"
+}

@@ -18,6 +18,7 @@ KCP qualification: one recorded paired difference involves a **timing-sensitive 
 
 ## Contents
 
+- [Nov 30 Wazero code-level gap audit](adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/README.md): isolated identity and incremental-compression fixes, API omissions masking runtime failures, and earlier local ADAPT controls. Original coding scores unchanged; private external comparison records excluded.
 - [Before Compaction: ADAPT instruction ablation, stock reference and failure audit](adapt-pilot/research-notes/before-compaction-2026-11-30-victor-p/README.md): research note with 20 instruction-ablation generations, ten separately collected stock runs, contract-level repair evidence and offline reproducible tables.
 - [Nov 30 ten-run stock Wazero follow-up](adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/README.md): stock **1/10**, alongside earlier standard ADAPT **5/10** and instruction-removed **0/10**. Separately collected whole-harness reference, not an interleaved third arm. [Manifest](adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/manifest.json).
 - [Nov 30 ten-repeat ADAPT instruction ablation](adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/README.md): twenty fresh Wazero draws; persistence instructions enabled **5/10**, removed **0/10**. Same ADAPT backend; earlier six-draw pilot excluded. [Manifest](adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/manifest.json).

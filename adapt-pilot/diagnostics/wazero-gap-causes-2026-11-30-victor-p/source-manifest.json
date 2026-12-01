@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "file": "frozen/earlier-adapt-repeat-1.patch",
+      "sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+      "cohort": "Host local Nov28",
+      "repeat": 1,
+      "original_reward": 0.0
+    },
+    {
+      "file": "frozen/earlier-adapt-repeat-3.patch",
+      "sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae",
+      "cohort": "Host local Nov28",
+      "repeat": 3,
+      "original_reward": 0.0
+    },
+    {
+      "file": "stock-repeat-2-original (external)",
+      "sha256": "8cd1057bacff0ef711dcc1a3e5002f016386a18565b2853f933beb905805cd73",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/frozen/repeat-02-stock.patch",
+      "cohort": "Host stock follow-up",
+      "repeat": 2,
+      "original_reward": 0.0
+    },
+    {
+      "file": "stock-repeat-4-original (external)",
+      "sha256": "015423fec986ab300fd963cdfe033c8113cc667082a566f28e4c5d51d368a905",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/frozen/repeat-04-stock.patch",
+      "cohort": "Host stock follow-up",
+      "repeat": 4,
+      "original_reward": 0.0
+    },
+    {
+      "file": "stock-repeat-6-original (external)",
+      "sha256": "1563b0b028019a950e20837881f67e4e0d069988bae1ae660de2e2ec4afd989c",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/frozen/repeat-06-stock.patch",
+      "cohort": "Host stock follow-up",
+      "repeat": 6,
+      "original_reward": 0.0
+    },
+    {
+      "file": "stock-repeat-7-original (external)",
+      "sha256": "2caf13d7162cb03d407d9c64bd425f5689ca55012c3676ccc6bd35e51f4e8aaa",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/frozen/repeat-07-stock.patch",
+      "cohort": "Host stock follow-up",
+      "repeat": 7,
+      "original_reward": 0.0
+    }
+  ],
+  "private_comparison_records_included": false,
+  "new_coding_model_calls": 0
+}

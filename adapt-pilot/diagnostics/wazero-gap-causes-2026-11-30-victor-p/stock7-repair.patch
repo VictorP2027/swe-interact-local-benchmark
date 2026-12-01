@@ -1,0 +1,14 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -282,3 +282,11 @@
+ }
+ 
+ var _ = fmt.Sprint
++
++// Diagnostic API-only addition; restore/capture implementations are unchanged.
++func ErrorCode(err error) string {
++	if err != nil && err.Error() == "insufficient_memory" {
++		return "insufficient_memory"
++	}
++	return ""
++}

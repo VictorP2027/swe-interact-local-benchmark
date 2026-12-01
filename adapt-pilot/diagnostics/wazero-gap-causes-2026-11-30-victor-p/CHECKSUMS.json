@@ -1,0 +1,17 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "summary.json": "bb5cd633a427a036d0b97a15036232e003811e92f2ec391f9146d96a2e77b3e1",
+    "source-manifest.json": "11747fc854bf2bff08f0a507778ffa43adac0094ef79127baff76386afb74c23",
+    "earlier-adapt-controls.json": "dd4e285995b460be2ae03b816c2985430b56ded0eec30aca911ca6a51f3617bd",
+    "stock2-repair.patch": "7ae1b179fc9c2a25a808438e996c892dc8b90f6a5bf73c856b6ca6aa7651721c",
+    "stock4-repair.patch": "3002e8991e3911cb1ae00ede7e59b801ee1744a51cbd4c78fd53ee6407ed6bdc",
+    "stock6-repair.patch": "07171080d68a1b057a396562b39acd768e91a346d305d0ab7c2a4ac69fb48a47",
+    "stock7-repair.patch": "8cad81a49f7b0e00c69be7f02f6f866645e561e8e510a6ba1485303d3cc8ee1b",
+    "earlier-adapt-r1-repair.patch": "220fd5a93f208ca243dd768456b44aa1569abfb7e7f065066e1db530e9e7a57b",
+    "earlier-adapt-r3-repair.patch": "9b81f6e33889845920d7a84c4fc0c54c650cdb7bef9aa401249fd21cbcf008f7",
+    "frozen/earlier-adapt-repeat-1.patch": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+    "frozen/earlier-adapt-repeat-3.patch": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae",
+    "README.md": "982e0207dd88687056c37e8e26ee68b80454cf639b38bb8349f480a7ea786e2e"
+  }
+}

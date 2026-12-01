@@ -1,0 +1,47 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -174,28 +174,29 @@
+ 		return errors.New("incompatible module")
+ 	}
+ 	data := x.Data()
+-	if len(ms) == len(x.modules) {
+-		for i, m := range ms {
+-			if e := restore(m, data[i]); e != nil {
+-				return e
+-			}
+-		}
+-		return nil
+-	}
+ 	used := map[int]bool{}
+-	for _, m := range ms {
+-		for i, ref := range x.modules {
+-			if !used[i] && m == ref {
+-				used[i] = true
+-				if e := restore(m, data[i]); e != nil {
+-					return e
+-				}
++	for target, m := range ms {
++		index := -1
++		for j, ref := range x.modules {
++			if !used[j] && m == ref {
++				index = j
+ 				break
+ 			}
+ 		}
++		if index < 0 && len(ms) == len(x.modules) {
++			index = target
++		}
++		if index < 0 {
++			continue
++		}
++		used[index] = true
++		if e := restore(m, data[index]); e != nil {
++			return e
++		}
+ 	}
+ 	return nil
+ }
++
+ func restore(m api.Module, d []byte) error {
+ 	if m == nil || m.IsClosed() {
+ 		return errors.New("module closed")
