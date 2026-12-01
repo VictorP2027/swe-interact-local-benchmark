@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "planned": 20,
+  "scored": 20,
+  "counts": {
+    "on": {
+      "pass_rate_percent": 50.0,
+      "passed": 5,
+      "scored": 10,
+      "error_code_api_missing": 0,
+      "undersized_restore_failures": 3,
+      "feature_compilation_blocked": 0
+    },
+    "off": {
+      "pass_rate_percent": 0.0,
+      "passed": 0,
+      "scored": 10,
+      "error_code_api_missing": 5,
+      "undersized_restore_failures": 1,
+      "feature_compilation_blocked": 5
+    }
+  },
+  "primary_benchmark": false,
+  "intervention_isolation_verified": true
+}

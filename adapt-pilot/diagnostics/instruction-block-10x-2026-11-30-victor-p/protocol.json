@@ -1,0 +1,123 @@
+{
+  "created_protocol": "Registered before all twenty new actors. Earlier six-draw pilot remains separate.",
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "draws": 20,
+  "repeats_per_condition": 10,
+  "order": [
+    [
+      1,
+      "on"
+    ],
+    [
+      1,
+      "off"
+    ],
+    [
+      2,
+      "off"
+    ],
+    [
+      2,
+      "on"
+    ],
+    [
+      3,
+      "on"
+    ],
+    [
+      3,
+      "off"
+    ],
+    [
+      4,
+      "off"
+    ],
+    [
+      4,
+      "on"
+    ],
+    [
+      5,
+      "on"
+    ],
+    [
+      5,
+      "off"
+    ],
+    [
+      6,
+      "off"
+    ],
+    [
+      6,
+      "on"
+    ],
+    [
+      7,
+      "on"
+    ],
+    [
+      7,
+      "off"
+    ],
+    [
+      8,
+      "off"
+    ],
+    [
+      8,
+      "on"
+    ],
+    [
+      9,
+      "on"
+    ],
+    [
+      9,
+      "off"
+    ],
+    [
+      10,
+      "off"
+    ],
+    [
+      10,
+      "on"
+    ]
+  ],
+  "max_concurrent_actors": 4,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_tokens": 48000,
+  "tool_output_tokens": 10000,
+  "coding_allowance_seconds": 3600,
+  "service_tier_requested": "Fast/priority; actual reported response tier is recorded separately",
+  "treatment": "Only the persistence developer-instruction block is removed via the original supported per-invocation override. Same ADAPT backend, tools, storage and binary. OFF is not stock Codex.",
+  "outcomes": [
+    "Canonical task pass (primary)",
+    "Required ErrorCode API availability",
+    "Named feature failures and conditional undersized-memory failures",
+    "Observed compaction and persisted data rows",
+    "Actual outgoing instruction presence/absence and remaining first-request instructions/tools/task equality"
+  ],
+  "controls": "Fresh untouched and upstream known-good verifier controls before coding. Fresh base task in every actor; no previous patch, diagnosis, tests or outcome feedback supplied.",
+  "hypothesis": "Persistence instructions may affect task-contract implementation. Isolates this instruction block only, not the full context manager.",
+  "limitations": [
+    "One task; ten independent generations per condition.",
+    "Model sampling seeds are unavailable; repeats are not seed matched.",
+    "Counterbalanced on/off launch order, four concurrent actors; no sequential timing comparison.",
+    "Earlier six-draw pilot is excluded from these denominators.",
+    "No semantic rerolls. Preserve quota/infrastructure interruptions and recover only frozen grading.",
+    "Memory behavior is evaluable in canonical tests only when the feature package compiles; API/build failures are reported separately."
+  ],
+  "supervisor_sha256": "47af4344f5a15ba1230cb71770336bcca2a86f1716dc8dd16bb696a64f1ad8e7",
+  "endpoint_sha256": "c7e4a81b53015eee30cd8aacc473b5c7d23e95be65499353b3b983d6a72ee6cf",
+  "delegate_sha256": "641b1963c48cf7e5e2bd10f8f419369911f4f93df2833d9726d69912864747dc",
+  "metadata_parser_sha256": "24ee3e7b7fba65d09696df15177ca257b3b092c3088b60100731821407622c59",
+  "original_artifacts_protected": 32,
+  "original_artifacts_unchanged": true,
+  "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+  "release_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+  "earlier_pilot_included_in_denominators": false,
+  "analysis_plan_sha256": "48ca791c9692b7d80996592d70add9ac238dd4068cbb459d0cef4b1aeeca5969"
+}

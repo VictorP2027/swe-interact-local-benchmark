@@ -1,0 +1,32 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "summary.json": "599b567558ba33e12e1ac49be470b314353883806ee4d5019c51cca477db41ea",
+    "status.json": "1ebdf67896b2da7731838b408fe1f736d2ccdaadf5bd498e09c9b531945d4ee4",
+    "manifest.json": "599b567558ba33e12e1ac49be470b314353883806ee4d5019c51cca477db41ea",
+    "protocol.json": "eded189e3233fd7dd8094af418abe91020d4fc61ffd3ccd58a0b8aed6377d01a",
+    "analysis-plan.json": "48ca791c9692b7d80996592d70add9ac238dd4068cbb459d0cef4b1aeeca5969",
+    "verifier-controls.json": "75396c8d8b7c89493e95635894a27cd7b14121f95aa941e992870793d6a3100c",
+    "README.md": "d9c41a6b693dfe6fd002b4d1a7bef664423d2ada6e43fe0bcc4cb7dee43d9d78",
+    "frozen/repeat-01-on.patch": "bd82480926f08c28ef01468689ea65bd94be031d520034274b94bd3129681939",
+    "frozen/repeat-01-off.patch": "7d9eae03f434705a28dfabbe6de15a1bf41b8b2efbd946b6992179fbc6792da6",
+    "frozen/repeat-02-on.patch": "dab738f6365370414ecb87575980be92774cb2507b60b1e4251862213863b581",
+    "frozen/repeat-02-off.patch": "543b53639b175b002745a1b6d484ed0bf68852a5aad12dbe058d53a37b949ced",
+    "frozen/repeat-03-on.patch": "79f6ddc8d1ade59800f77704e409baa450a1ec18a402edb9e31b9fff03d7c57d",
+    "frozen/repeat-03-off.patch": "a05f0d3840cfa3ec99b6f768acca82ff1f218ffe3b0e6d348c19f46366c7b755",
+    "frozen/repeat-04-on.patch": "9b6df8aace734e80cb2d994465c313236f3602ed868b44bfb2ac67d1f51b3b17",
+    "frozen/repeat-04-off.patch": "f60a664bd46ee2a11f38367f7d3f4eaa23300c962b2d7f12e0d52df578df1859",
+    "frozen/repeat-05-on.patch": "cfb7324da96ee0158fae978da0bab5b37ff08994e9880a0cbd3d3942c00b6667",
+    "frozen/repeat-05-off.patch": "e88fa6163a84e4ab807c061b59fffe83768720b1a4cfceacf9b8a1e1b5614baf",
+    "frozen/repeat-06-on.patch": "ed9507c89a8a5b347db480ca880a080a1e07855522332658bd92701021089ad2",
+    "frozen/repeat-06-off.patch": "c4d3636c2d6018ed22299a9e8e7babae3893ce62cab04325fb2442fca9308c60",
+    "frozen/repeat-07-on.patch": "a3381cb5f691002185f10e7a6ceba191a204f73431e69649dec1608d884e49a6",
+    "frozen/repeat-07-off.patch": "7d0538726a0c6e7db27facdc75432f8e783c3aa3965467b9275d739d41f5bf1d",
+    "frozen/repeat-08-on.patch": "510b87b33a76f30c3bbb4146b36628f0e2265aebf58c7abf31216e4c3b347f9a",
+    "frozen/repeat-08-off.patch": "8c02f458de6e84b1cadf7a831416db156a9d9af3257a562150620fc554daab56",
+    "frozen/repeat-09-on.patch": "8125ec907a346c3f699f8dfe6b650efe33a2e6d2ec3d799797b13004690f589c",
+    "frozen/repeat-09-off.patch": "1adc229b0e28c97ec25e2156aa4443daaed04d08d5731f707fea68465706d5a2",
+    "frozen/repeat-10-on.patch": "1e21d25d89d39ca259dc721987a6b826672b4255e14824fc886b01e66cf9939e",
+    "frozen/repeat-10-off.patch": "64e9591b0ea09b63ccd416827e26810194cf6a5eacc5c6790d902b1b7610e38c"
+  }
+}

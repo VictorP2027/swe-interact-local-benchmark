@@ -18,6 +18,7 @@ KCP qualification: one recorded paired difference involves a **timing-sensitive 
 
 ## Contents
 
+- [Nov 30 ten-repeat ADAPT instruction ablation](adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/README.md): twenty fresh Wazero draws; persistence instructions enabled **5/10**, removed **0/10**. Same ADAPT backend; earlier six-draw pilot excluded. [Manifest](adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/manifest.json).
 - [Nov 30 Wazero 24K/48K harness ablation](adapt-pilot/diagnostics/wazero-context-10x-2026-11-30-victor-p/README.md): 40 fresh fixed-start stock/ADAPT repair draws, 10 per harness/context cell; exact memory-error contract checks and a separately verified code fix. These are repair diagnostics, not original benchmark accuracy. [Resolution](adapt-pilot/diagnostics/wazero-context-10x-2026-11-30-victor-p/resolution/README.md).
 - [Nov 30 KCP code causes and counter timing](adapt-pilot/diagnostics/kcp-causes-2026-11-30-victor-p/README.md): the four ADAPT-only paired results, controlled wakeup/cleanup fixes, and counter-test replays (stock 13/20, ADAPT 19/20); original grades unchanged.
 - [Nov 30 observed context-feature audit](adapt-pilot/diagnostics/feature-use-2026-11-30-victor-p/README.md): 28 archived Wazero actors; stock store/load helpers enabled versus disabled in supplied ADAPT, structured notes saved in 16/17 normal-persistence actors, zero recorded compactions. No new coding runs.

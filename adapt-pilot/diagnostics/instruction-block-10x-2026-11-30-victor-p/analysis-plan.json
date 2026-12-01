@@ -1,0 +1,13 @@
+{
+  "registered_utc": "2026-12-01T04:13:23.185947+00:00",
+  "registered_before_first_scored_outcome": true,
+  "primary": "Canonical pass count in twenty new draws, ten per condition; earlier pilot excluded.",
+  "secondary": [
+    "ErrorCode API missing / feature compilation blocked reported separately",
+    "Named undersized-memory failures only among feature builds that compile; absence of a named failure behind a compilation error is unevaluable",
+    "Persisted data rows, compaction markers and reported service tiers",
+    "Instruction-only isolation rederived from actual requests, including complete first-request tool definition fingerprint"
+  ],
+  "interpretation": "Do not assume ADAPT or OFF wins. One task with unexposed sampling seeds does not establish general benchmark accuracy or a model-internal cause.",
+  "finalizer_sha256": "f8329d7cdc229efc3930b4ceb66dbe227f5ad0bd4378b6b74d19842f14783560"
+}
