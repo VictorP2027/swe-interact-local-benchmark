@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {
+      "arm": "stock",
+      "verified": true,
+      "engine_version": "1.1",
+      "tests": 10
+    },
+    {
+      "arm": "adapt",
+      "verified": true,
+      "engine_version": "1.1",
+      "tests": 10
+    }
+  ],
+  "scope": "Recheck frozen final pilot candidates under parser v1.1; no model invocations."
+}

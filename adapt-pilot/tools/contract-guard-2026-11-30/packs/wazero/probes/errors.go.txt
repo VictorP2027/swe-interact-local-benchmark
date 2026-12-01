@@ -1,0 +1,15 @@
+package publiccontract
+import("strings";"context";"testing";"github.com/tetratelabs/wazero";"github.com/tetratelabs/wazero/api";"github.com/tetratelabs/wazero/experimental/snapshot")
+var minimal = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func mod(t *testing.T,r wazero.Runtime,name string) api.Module {
+ t.Helper();m,e:=r.InstantiateWithConfig(context.Background(),minimal,wazero.NewModuleConfig().WithName(name));if e!=nil{t.Fatal(e)};return m
+}
+func TestPublicErrorContracts(t *testing.T){
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx);c:=snapshot.NewCoordinator()
+ if _,e:=c.CaptureSnapshot();e==nil||!strings.Contains(e.Error(),"no modules"){t.Fatal("empty capture error")}
+ if _,e:=c.CaptureSnapshot(nil);e==nil||!strings.Contains(e.Error(),"module closed"){t.Fatal("nil module error")}
+ a:=mod(t,r,"a");b:=mod(t,r,"b");s,e:=c.CaptureSnapshot(a);if e!=nil{t.Fatal(e)}
+ if _,e=c.CaptureIncremental(nil,a);e==nil||!strings.Contains(e.Error(),"baseline snapshot is nil"){t.Fatal("nil baseline error")}
+ if _,e=c.CaptureIncremental(s,a,b);e==nil||!strings.Contains(e.Error(),"module count mismatch"){t.Fatal("module count mismatch error")}
+ if e=c.RestoreSnapshot(s,a,b);e==nil||!strings.Contains(e.Error(),"incompatible module"){t.Fatal("too many restore targets error")}
+}

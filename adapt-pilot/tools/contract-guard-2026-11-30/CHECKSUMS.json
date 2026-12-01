@@ -1,0 +1,33 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "test_contract_guard.py": "17fbe6d925aa0c943efd5c3cb3db16097279fffabf7b1045443d38657266cb18",
+    "VALIDATION.md": "cb29175b47550fc76fc64bf0e087c5db6d75ce8386fe965e9bc7637eb87c9cda",
+    "WAZERO_RESULTS.md": "e768d4f58edd57f668d6e38da2836aa7d9ab5e2ec60917b88c70de83944af271",
+    "README.md": "9f1411569a9b2d4623996c10e8c988eee09d198af80a8da80f0b3df17bf6fb21",
+    "contract_guard.py": "fee9368839986894ee606668c446e9bff41e1b1ee09a4f67f714b519552f7171",
+    "packs/wazero/pack.json": "be1f2e2f71bade63d2f9008a68e249ebb64e002fe8809237fcd431a3e4299268",
+    "packs/wazero/probes/errors.go.txt": "b444e9c522a692b9c05cd556c5e51edeeca9f19baad83eb63a9d3f0cae502c2c",
+    "packs/wazero/probes/memory.go.txt": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "packs/wazero/probes/matching.go.txt": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "packs/wazero/probes/values.go.txt": "c53dc7ddd21a2830d41e917aeccc77ddc348c4edcde19da06069e42a108512fd",
+    "packs/wazero/probes/gzip.go.txt": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6",
+    "packs/wazero/probes/memory_code.go.txt": "41e4b4f376b43c5bab65289b01263824c0f0f1f1d868c3230fdfa0c99998f003",
+    "packs/wazero/probes/api.go.txt": "881eb6877d276a4cbfa96a0676cb047b3bbbbde9ef02f7bc0a3e5e85757ccb73",
+    "packs/wazero/probes/incremental.go.txt": "938f625dec6e9e62ebcd6d3982ffc7db6ad1f1be7915ca1a08420821286efa17",
+    "evidence/matrix.json": "2c58c951a298d5a4affa74e8c3cb7f86e7b487fca1071af12207fdbae639e66c",
+    "evidence/pilot-plan.json": "a314b9d4af40c3e5b054f14f233dc4832c3a22c8e81c5c50e6221367a5978620",
+    "evidence/pilot-summary.json": "15fc66a47491de2c2c4c3d4eb86eb909940ece579978e563e82735b569c90ea8",
+    "evidence/pilot-revalidation.json": "4a089b5a4157ba614e93926e6eedec09b556a34a78aaf14a52fb538d68a06203",
+    "evidence/integration-v1-exclusion.json": "170014207d0038f72294f5f3db873b730b0a955509610e15840b02e03baf0889",
+    "evidence/stock-final.patch": "74951a2cf017a23a904e5e700eb7320156f1ec637ac984ffcd3db229a935ec7e",
+    "evidence/adapt-final.patch": "56ff702658a9b737d4fe0e0c7fad9a02435ed7db35ffb604b5a1fb1f598bb272",
+    "evidence/stock-check-00.json": "2cc2d09c052e46a0b940fd3e2d06a0f1deb7f825d509220377df72c7114107b4",
+    "evidence/stock-check-01.json": "fdae49626bce88486d944540d219abcd3891a9c35df3757acc678350867fdf09",
+    "evidence/adapt-check-00.json": "34e4f9f29f9035cc48b17eebbae652337aa758c4fb3f33d1e4af82b09c91516f",
+    "evidence/adapt-check-01.json": "ccfaf693562f71beadc64e64b18b1c6b03bd9c5c77c3d7741c70bc0de51a7c25",
+    "evidence/stock-final-v1.1.json": "57699cca3ab8e9007f791cdf3284481343855b9dbf9f73dca4bc52a5d92676ec",
+    "evidence/adapt-final-v1.1.json": "ec8eca68d5acd7cf1c37955aa462a05bf1494ea0bb80d0dca2092e0546820a3b",
+    "evidence/pilot-engine-v1.py": "c12f7f52736d04b38c8d6dddbd6a393a16d2f9429886ad9dd3fcfb34f8efcb3f"
+  }
+}

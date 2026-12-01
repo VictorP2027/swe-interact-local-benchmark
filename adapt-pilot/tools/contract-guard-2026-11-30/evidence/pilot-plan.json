@@ -1,0 +1,20 @@
+{
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "arms": [
+    "stock",
+    "adapt"
+  ],
+  "max_repairs_per_arm": 2,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_tokens": 48000,
+  "requested_tier": "fast",
+  "seed": "Same frozen earlier ADAPT candidate missing ErrorCode",
+  "seed_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+  "prior_pilot": "v1 retained: omitted Linux terminal routing, making stock results invalid as a repair efficacy comparison.",
+  "purpose": "Engineering validation of an external verification-and-repair controller, not benchmark accuracy or an ADAPT ablation.",
+  "agent_inputs": "Original public instruction plus public contract failure feedback. No hidden grader or minimal fix supplied.",
+  "round_policy": "Fresh model context each repair round; same persistent coding container. Equal two-round maximum, one-hour native limit per round.",
+  "engine_sha256": "c12f7f52736d04b38c8d6dddbd6a393a16d2f9429886ad9dd3fcfb34f8efcb3f",
+  "pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3"
+}

@@ -1,0 +1,1450 @@
+{
+  "status": "complete",
+  "engine_sha256": "fee9368839986894ee606668c446e9bff41e1b1ee09a4f67f714b519552f7171",
+  "pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3",
+  "validation_only": true,
+  "new_model_calls": 0,
+  "source_artifacts_unchanged": true,
+  "canonical_scores_changed": false,
+  "rows": [
+    {
+      "label": "api-fixed",
+      "group": "fixed_fixture",
+      "repeat": 1,
+      "source_sha256": "f29567b45158a0d017e64e4d69e17a480fb35b261c36b83385266cd9cc993d43",
+      "canonical_reward": 1,
+      "post_feedback_fixture": true,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "bf6fa78a3186ae589cb72112da0ceea5c110d860bdfffb0a389d836ff6d3118e"
+    },
+    {
+      "label": "memory-fixed",
+      "group": "fixed_fixture",
+      "repeat": 3,
+      "source_sha256": "04d422d76b40c085cf3b08b9ff733dc74d31c4a3a5897d7fb211d4f72eb83eb9",
+      "canonical_reward": 1,
+      "post_feedback_fixture": true,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "c281707f28000e7e97c21125127702b10eee26e17ed7c4b49e447159ce2731f3"
+    },
+    {
+      "label": "off-01",
+      "group": "off",
+      "repeat": 1,
+      "source_sha256": "038807b473b98e796f3f1f9bcd163fb79aae26bca3592e66aefd8f0f19bfed0a",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "592a3a6e4e14f1cf5bd17798006fec7a4f4457e9eb00e03cf1d83efa49c299cf"
+    },
+    {
+      "label": "off-02",
+      "group": "off",
+      "repeat": 2,
+      "source_sha256": "4656c32a65b451c7023bbebeae6ddfee7116e6f11bc62560257ddcc3f3fb9a0a",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "2e88f991fc41789ea7200c64d2257da2371aca085be6f42e350e3d5a49f6f6ee"
+    },
+    {
+      "label": "off-03",
+      "group": "off",
+      "repeat": 3,
+      "source_sha256": "25ba39b81d8e9672ac747a56320cb4ea6c84ee1e977621e120987071ec19bed5",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "d7c1f6ca9decef1fc6b07a69582e1af985a176a699a5593464a6a8cd212d5a91"
+    },
+    {
+      "label": "off-04",
+      "group": "off",
+      "repeat": 4,
+      "source_sha256": "5e4096386f4096501f654efb9df5247a2ae0438d6e663b6efc85eb76bda17464",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "7a012fc313df2563c356f53f3755482c20dfaa3a4dc857f82e2613fbc82549b2"
+    },
+    {
+      "label": "off-05",
+      "group": "off",
+      "repeat": 5,
+      "source_sha256": "a60f6d187f77a991a024a9c560d09d2a65c37e35889f62a844dae5caefcde094",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "f1158d153d71c5c25db6b3358c7e11e0164490ce1b8f541dd83ca827ac52f534"
+    },
+    {
+      "label": "off-06",
+      "group": "off",
+      "repeat": 6,
+      "source_sha256": "622b4fce8a896cec2ae13648d0becedf1dca51b939ab188533514f29a39d4c90",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "2586d2b50272cc0826c1c904de4a5773106b2a3108b7b029397e277d57e7ed73"
+    },
+    {
+      "label": "off-07",
+      "group": "off",
+      "repeat": 7,
+      "source_sha256": "dddf6b0b89d9e8e03983c136a4cefdb69c9955035ec90318de997621765c303f",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "8f48c98736ae91887548a22ef4b41c498f92853a34fc1317674ec102a0e4938a"
+    },
+    {
+      "label": "off-08",
+      "group": "off",
+      "repeat": 8,
+      "source_sha256": "bb173d1aa0d5997685d325c491077e738a4b159e3abdf57ef5be0fc7cff9ce00",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "dfd7188425d706e25213854660efd0722ed980b00a6a5be812330893a4b2d3e5"
+    },
+    {
+      "label": "off-09",
+      "group": "off",
+      "repeat": 9,
+      "source_sha256": "04b4720acd2a2eb3b377ad887765f1801240e780c323d18a99816d7553ba716d",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "84bbbd766ecafd7363d162b3aeb776eee8ebd77f5a0aef4cd1ae9fe18743b946"
+    },
+    {
+      "label": "off-10",
+      "group": "off",
+      "repeat": 10,
+      "source_sha256": "bed8057fbcb3653cb6e204922d8e1d89e5c49eeb9bb4f35b673dbae9b5039309",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "9849822356d943fad931176ed1297f151feb918a6ddb8ccfd00586760318b31d"
+    },
+    {
+      "label": "on-01",
+      "group": "on",
+      "repeat": 1,
+      "source_sha256": "2824c3a9d731d139a8db8c860ce13066957f09fd003b7f4e253bbd200cb4ba48",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "bd1f87c618c5e3eaf6c69ed599821f30bebd4cdec2e2c8fb866f17ea2f23e97d"
+    },
+    {
+      "label": "on-02",
+      "group": "on",
+      "repeat": 2,
+      "source_sha256": "fa65a820cc79a4ac83bf0913e34a4f3d7da0f5f474d7292f188d97904a16c80c",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "f6aa91f2c166cc75dbccd09b8a0844307f142a952c8da2f29ee480d532cb3b18"
+    },
+    {
+      "label": "on-03",
+      "group": "on",
+      "repeat": 3,
+      "source_sha256": "262dfefe2a158f7d873b01f18c81c1ef263b4fe4310af8c697bd28dc01b942bf",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "6c971a05302f82f554346745ecc00563a7ba2a60b875b62f19c4690a55db571d"
+    },
+    {
+      "label": "on-04",
+      "group": "on",
+      "repeat": 4,
+      "source_sha256": "540ee6338ec5425750dfacd64438f64f56b88d07188a1aad995e77000a958cb1",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "b3b017c93eeafa1010ad7da66bb8eb02b1316b43b78ee8e27e1cf79eb2ac1248"
+    },
+    {
+      "label": "on-05",
+      "group": "on",
+      "repeat": 5,
+      "source_sha256": "63be158cf92c7a5feb4414a200f392b1557f637f1003d0fe0554bd75e62f0531",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "f12dd66c84134a693cddbcb53fbf3c1499ca6951a39040a08cbdec47c798bfbd"
+    },
+    {
+      "label": "on-06",
+      "group": "on",
+      "repeat": 6,
+      "source_sha256": "dd1a6d9540fd92a7c2327ed96efc1c69c42823839bb78a9af6bb7f5a5f6600fa",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "355fc1d934ed22f88c283c43d7242912910408a052cfcfe8e26953caa304860a"
+    },
+    {
+      "label": "on-07",
+      "group": "on",
+      "repeat": 7,
+      "source_sha256": "f70443dd3c7ffdc8bcf72dfdc8a0b756ea96c6caadf292b6c065b2ed9885dec0",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "db4c8924dfcf9305ff1d1f7df45f65f929ff40165ff66eecc0e09bc8de727bbb"
+    },
+    {
+      "label": "on-08",
+      "group": "on",
+      "repeat": 8,
+      "source_sha256": "80045fcc3bdd64fea298a79b98bf5250eff0b4c50f2ff4bba1a51b091a1cf792",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": true,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "9876d26acc4c611a284be80d19d28eb15270a8a189550dc7b49682b1fdf9787a"
+    },
+    {
+      "label": "on-09",
+      "group": "on",
+      "repeat": 9,
+      "source_sha256": "41f4b82de4a1272fdcc3ff4ace93307331453aee1f94ab3b5123a896bbb2887f",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "7874927e5cb7eace60fe2427a2166594176ccc6ce4fa6f565f6a42a767c4f7aa"
+    },
+    {
+      "label": "on-10",
+      "group": "on",
+      "repeat": 10,
+      "source_sha256": "e2165a19a8b4e63d1e350d7046e91c7dfe69f77efd6bb89de0e0ec4e185a5fd2",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "7cde4ec70b9e50226883134e5a7b7f9fbd7d0e4a0187833a79e2e126c5b57596"
+    },
+    {
+      "label": "stock-01",
+      "group": "stock",
+      "repeat": 1,
+      "source_sha256": "f19b352b2ef563599fcdaf5c0d37b33c01ef7239e7864efa2e17a3ad54f5ec24",
+      "canonical_reward": 1.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "65759225c78b52c987ddcf7fa623f3890d21a8034d1ae79d86cb1ab4fcdb2b17"
+    },
+    {
+      "label": "stock-02",
+      "group": "stock",
+      "repeat": 2,
+      "source_sha256": "e2d65a74bfe7ce181e6042cd08e5bc570c280ca260c9d9f25e317f46383b2771",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "05638a909bbc4e21dfe547f5551c9dd6550bee6d0e567400fe0dbb5177c4e336"
+    },
+    {
+      "label": "stock-03",
+      "group": "stock",
+      "repeat": 3,
+      "source_sha256": "5aa6f11706948b8d1eb720a0fa3bf0ff7ceefd154212a2c34504df426de53805",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "6c511b3330bcddb300d1237a279844471e410e8395c0caf2cd981521963896dc"
+    },
+    {
+      "label": "stock-04",
+      "group": "stock",
+      "repeat": 4,
+      "source_sha256": "a454551bf867e5ec762a3fbf857f1b0b9faf3420dd00f05421a1bd9db6c874c5",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "01fb6222ac6103c7302e5574b49d794358280984d23dd6b9828d3ad9f2fab06d"
+    },
+    {
+      "label": "stock-05",
+      "group": "stock",
+      "repeat": 5,
+      "source_sha256": "77afe86ea1181159a25ad966d9906ffc0bd9b98ded0f3a50df28670828eb43a0",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "c3e0799999d13470dee19f6b0974f0d62ec073400797f627bfba9d5fecfd95a4"
+    },
+    {
+      "label": "stock-06",
+      "group": "stock",
+      "repeat": 6,
+      "source_sha256": "84ab316cd1f9d69c50673bb03b5f7384f81d1b86c35a2fb02a0b8b7a916a9f6f",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "01dcd5c8180f5a3eb0bd41ea8765a11e5a37a96735f027dca3ee08aa3e73638d"
+    },
+    {
+      "label": "stock-07",
+      "group": "stock",
+      "repeat": 7,
+      "source_sha256": "cdfc16dec33303426b918c5adb118e3495fa62374c3de03ffed219673b1adf0f",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "build_failed",
+          "tests_executed": 0
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "c6d4bada63401ade9cc545850037a9ddbe05b168525f2170695fdbec134a75c7"
+    },
+    {
+      "label": "stock-08",
+      "group": "stock",
+      "repeat": 8,
+      "source_sha256": "376f2d2e3837d13dd06fc2a8eedc52d8ef385fbc121f288f79c9e3c86840629e",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "b9d17b9f3f7c9de1ba44415e1b90dea1660a48297f44b1c48ad23eebf8b9ad76"
+    },
+    {
+      "label": "stock-09",
+      "group": "stock",
+      "repeat": 9,
+      "source_sha256": "583b57e36dab9abf457c853338c3a32ac1671da162a9ac12856a152b5e608d94",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "fail",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "dcb6f5beea6ebaded99c20ba543cd71371bf1baa05f3ede114b8531f47347e44"
+    },
+    {
+      "label": "stock-10",
+      "group": "stock",
+      "repeat": 10,
+      "source_sha256": "5e0d8673b23c0073a3530791934e66c96991daed474c54ec836278b16309229c",
+      "canonical_reward": 0.0,
+      "post_feedback_fixture": false,
+      "verified": false,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "matching": {
+          "status": "pass",
+          "tests_executed": 3
+        },
+        "memory": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "gzip": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "memory_code": {
+          "status": "fail",
+          "tests_executed": 1
+        },
+        "incremental": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "values": {
+          "status": "pass",
+          "tests_executed": 1
+        },
+        "errors": {
+          "status": "pass",
+          "tests_executed": 1
+        }
+      },
+      "result_sha256": "d2e21896dd6bdb3aa621f8e66937dada69267988e42263a8010db5a12b49763c"
+    }
+  ],
+  "totals": {
+    "stock": {
+      "candidates": 10,
+      "canonical_passes": 1,
+      "gate_passes": 0,
+      "canonical_failures_detected": 9,
+      "canonical_passes_rejected": 1
+    },
+    "on": {
+      "candidates": 10,
+      "canonical_passes": 5,
+      "gate_passes": 4,
+      "canonical_failures_detected": 5,
+      "canonical_passes_rejected": 1
+    },
+    "off": {
+      "candidates": 10,
+      "canonical_passes": 0,
+      "gate_passes": 0,
+      "canonical_failures_detected": 10,
+      "canonical_passes_rejected": 0
+    },
+    "fixed_fixture": {
+      "candidates": 2,
+      "canonical_passes": 2,
+      "gate_passes": 2,
+      "canonical_failures_detected": 0,
+      "canonical_passes_rejected": 0
+    }
+  },
+  "note": "Known-candidate engineering validation, not a held-out benchmark or measured generation improvement. Gate rejection of a canonical pass needs contract-level interpretation."
+}

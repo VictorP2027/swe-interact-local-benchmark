@@ -1,0 +1,20 @@
+package publiccontract
+import("bytes";"compress/gzip";"io";"context";"testing";"github.com/tetratelabs/wazero";"github.com/tetratelabs/wazero/api";"github.com/tetratelabs/wazero/experimental/snapshot")
+var minimal = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func mod(t *testing.T,r wazero.Runtime,name string) api.Module {
+ t.Helper();m,e:=r.InstantiateWithConfig(context.Background(),minimal,wazero.NewModuleConfig().WithName(name));if e!=nil{t.Fatal(e)};return m
+}
+func TestPublicSparseIncremental(t *testing.T){
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx);m:=mod(t,r,"a")
+ data:=make([]byte,m.Memory().Size());for i:=0;i<512;i++{data[i]=byte(i)}
+ if !m.Memory().Write(0,data){t.Fatal("setup")};c:=snapshot.NewCoordinator();base,e:=c.CaptureSnapshot(m);if e!=nil{t.Fatal(e)}
+ data[10]=111;data[1000]=77;m.Memory().Write(0,data);inc,e:=c.CaptureIncremental(base,m);if e!=nil{t.Fatal(e)}
+ if d:=inc.Data();len(d)!=1||!bytes.Equal(d[0],data){t.Fatal("incremental Data must retain reconstructed memory")}
+ if inc.Version()!=base.Version()+1{t.Fatal("version gap")}
+ if len(inc.CompressedData())>=len(base.CompressedData()){t.Fatal("sparse incremental must be smaller than baseline")}
+ g,e:=gzip.NewReader(bytes.NewReader(inc.CompressedData()));if e!=nil{t.Fatal(e)};if _,e=io.ReadAll(g);e!=nil{t.Fatal(e)};g.Close()
+ diff:=base.Compare(inc);if len(diff)!=2||diff[0].Offset!=10||diff[0].OldValue!=10||diff[0].NewValue!=111||diff[1].Offset!=1000||diff[1].NewValue!=77{t.Fatalf("unexpected public diff: %+v",diff)}
+ summary:=snapshot.Summarize(inc);if summary.ModifiedBytes!=2{t.Fatalf("modified bytes=%d",summary.ModifiedBytes)}
+ data[4000]=99;m.Memory().Write(0,data);next,e:=c.CaptureIncremental(inc,m);if e!=nil{t.Fatal("incremental baseline must be accepted:",e)}
+ if !bytes.Equal(next.Data()[0],data){t.Fatal("nested incremental did not reconstruct full memory")}
+}

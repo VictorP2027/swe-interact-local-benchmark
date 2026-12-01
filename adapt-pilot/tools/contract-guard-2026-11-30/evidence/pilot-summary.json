@@ -1,0 +1,90 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "arm": "adapt",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "initial_fixture_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+      "final_patch_sha256": "56ff702658a9b737d4fe0e0c7fad9a02435ed7db35ffb604b5a1fb1f598bb272",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "model": "gpt-6-luna",
+          "settings": {
+            "reasoning_effort": "medium",
+            "context_window": 48000,
+            "wall_clock_s": 3600.0
+          },
+          "actual_tiers": [
+            "default"
+          ],
+          "stock_wire_capture_available": true,
+          "requested_tier": "fast",
+          "prompt_sha256": "43b2092fafde378e485ec363cfe173a9baef46f297b4da6fad6bb2b8997fcc31",
+          "harness": "codex",
+          "fresh_model_context": true,
+          "usage_aggregate": {
+            "input_tokens": 133440,
+            "output_tokens": 1903,
+            "cached_input_tokens": 99456
+          },
+          "actual_tier": "default"
+        }
+      ],
+      "public_pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3",
+      "canonical_feedback_supplied": false,
+      "engineering_pilot_only": true,
+      "transient_probes_excluded_from_frozen_candidate": true,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": 0
+    },
+    {
+      "arm": "stock",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "initial_fixture_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+      "final_patch_sha256": "74951a2cf017a23a904e5e700eb7320156f1ec637ac984ffcd3db229a935ec7e",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "model": "gpt-6-luna",
+          "settings": {
+            "reasoning_effort": "medium",
+            "context_window": 48000,
+            "wall_clock_s": 3600.0
+          },
+          "actual_tiers": [],
+          "stock_wire_capture_available": false,
+          "requested_tier": "fast",
+          "prompt_sha256": "31b39f3820404ec9c44736a8fb7d153f3277774f3c20033bb09da24342bc715b",
+          "harness": "codex-shipped",
+          "fresh_model_context": true,
+          "usage_aggregate": {
+            "input_tokens": 90476,
+            "output_tokens": 941,
+            "cached_input_tokens": 74240
+          },
+          "actual_tier": "unknown"
+        }
+      ],
+      "public_pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3",
+      "canonical_feedback_supplied": false,
+      "engineering_pilot_only": true,
+      "transient_probes_excluded_from_frozen_candidate": true,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": 0
+    }
+  ],
+  "engineering_pilot_only": true,
+  "old_scores_unchanged": true,
+  "new_benchmark_accuracy_claim": false
+}

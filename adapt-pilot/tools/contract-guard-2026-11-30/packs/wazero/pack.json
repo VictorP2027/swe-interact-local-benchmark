@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "wazero-public-contracts-v1",
+  "scope": "Finite independently compiled examples derived from the public task. No hidden verifier tests; no exhaustive correctness or universal compression guarantee.",
+  "fingerprint": [
+    "*.go",
+    "go.mod",
+    "go.sum"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-mod=readonly"
+  },
+  "checks": [
+    {
+      "id": "api",
+      "description": "Compile a consumer of the exported API explicitly required by the public task.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/api.go.txt",
+          "target": "contract_test.go",
+          "sha256": "881eb6877d276a4cbfa96a0676cb047b3bbbbde9ef02f7bc0a3e5e85757ccb73"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "matching",
+      "description": "Reference identity precedes positional fallback; unmatched partial targets are skipped.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/matching.go.txt",
+          "target": "contract_test.go",
+          "sha256": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "memory",
+      "description": "An undersized target must return an error; automatic growth and nil success violate the contract.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/memory.go.txt",
+          "target": "contract_test.go",
+          "sha256": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "gzip",
+      "description": "CompressedData must be a complete valid gzip stream, including deterministic dense edits.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/gzip.go.txt",
+          "target": "contract_test.go",
+          "sha256": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "memory_code",
+      "description": "The insufficient-memory error must expose ErrorCode equal to insufficient_memory.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/memory_code.go.txt",
+          "target": "contract_test.go",
+          "sha256": "41e4b4f376b43c5bab65289b01263824c0f0f1f1d868c3230fdfa0c99998f003"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "incremental",
+      "description": "Check sparse-size reduction, reconstructed data, version/diff/summary and an incremental baseline.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/incremental.go.txt",
+          "target": "contract_test.go",
+          "sha256": "938f625dec6e9e62ebcd6d3982ffc7db6ad1f1be7915ca1a08420821286efa17"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "values",
+      "description": "Check independent Data/Tags, full gzip content, serialization, summary, chain, registry and context helpers.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/values.go.txt",
+          "target": "contract_test.go",
+          "sha256": "c53dc7ddd21a2830d41e917aeccc77ddc348c4edcde19da06069e42a108512fd"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "errors",
+      "description": "Check error strings explicitly stated in the public task.",
+      "kind": "go-test-json",
+      "files": [
+        {
+          "source": "probes/errors.go.txt",
+          "target": "contract_test.go",
+          "sha256": "b444e9c522a692b9c05cd556c5e51edeeca9f19baad83eb63a9d3f0cae502c2c"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    }
+  ]
+}
