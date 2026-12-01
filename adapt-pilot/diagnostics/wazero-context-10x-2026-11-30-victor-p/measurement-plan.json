@@ -1,0 +1,20 @@
+{
+  "primary": "Public insufficient-memory error-code contract; missing required API and nil error are distinct recorded failure modes.",
+  "secondary": [
+    "Independent runtime error occurrence, even if ErrorCode helper is absent",
+    "Canonical full repair grade",
+    "API compile, identity matching and gzip properties",
+    "Recorded compaction, peak input and actor-written tests"
+  ],
+  "source_sha256": {
+    "api": "ae2ca33e85e4116101915ee843c4cc8ed0397c28e8dd91f92ec90f336300490b",
+    "matching": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "memory": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "gzip": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6",
+    "memorycode": "cee9c7784b3d5b4269a34ff3cec3e24b07d2189f7ed34c601be2916b71e9275b"
+  },
+  "source_intervention": "No probe is supplied to any actor. Copies only, after scoring; canonical artifacts and scores remain unchanged.",
+  "platform": "native darwin/arm64 Go1.27.3 with module network disabled; canonical Linux grading is separate",
+  "registered_utc": "2026-11-30T23:31:28.494633+00:00",
+  "registered_before_first_scored_outcome": true
+}

@@ -1,0 +1,42 @@
+package snapshot_test
+
+import (
+	"context"
+	"github.com/tetratelabs/wazero"
+	"github.com/tetratelabs/wazero/api"
+	"github.com/tetratelabs/wazero/experimental/snapshot"
+	"testing"
+)
+
+var resolutionMemoryWasm = []byte{0, 97, 115, 109, 1, 0, 0, 0, 5, 3, 1, 0, 1, 7, 10, 1, 6, 'm', 'e', 'm', 'o', 'r', 'y', 2, 0}
+
+func resolutionModule(t *testing.T, r wazero.Runtime, name string) api.Module {
+	t.Helper()
+	m, e := r.InstantiateWithConfig(context.Background(), resolutionMemoryWasm, wazero.NewModuleConfig().WithName(name))
+	if e != nil {
+		t.Fatal(e)
+	}
+	return m
+}
+func TestRegressionInsufficientMemoryReturnsRequiredCode(t *testing.T) {
+	ctx := context.Background()
+	r := wazero.NewRuntime(ctx)
+	defer r.Close(ctx)
+	source := resolutionModule(t, r, "source")
+	target := resolutionModule(t, r, "target")
+	if _, ok := source.Memory().Grow(1); !ok {
+		t.Fatal("probe setup: grow source")
+	}
+	c := snapshot.NewCoordinator()
+	s, e := c.CaptureSnapshot(source)
+	if e != nil {
+		t.Fatal(e)
+	}
+	e = c.RestoreSnapshot(s, target)
+	if e == nil {
+		t.Fatal("undersized restore must return an error")
+	}
+	if code := snapshot.ErrorCode(e); code != "insufficient_memory" {
+		t.Fatalf("ErrorCode=%q; want insufficient_memory", code)
+	}
+}

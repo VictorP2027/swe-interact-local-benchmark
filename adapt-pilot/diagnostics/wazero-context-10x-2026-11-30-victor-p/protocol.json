@@ -1,0 +1,389 @@
+{
+  "registered_before_all_actors": true,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "draws": 40,
+  "repeats_per_cell": 10,
+  "cells": [
+    "stock24K",
+    "stock48K",
+    "ADAPT24K",
+    "ADAPT48K"
+  ],
+  "order": [
+    {
+      "slot": 1,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 2,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 3,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 4,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 5,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 6,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 7,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 8,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 9,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 10,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 11,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 12,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 13,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 14,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 15,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 16,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 17,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 18,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 19,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 20,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 21,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 22,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 23,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 24,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 25,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 26,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 27,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 28,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 29,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 30,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 31,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 32,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 33,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 24000
+    },
+    {
+      "slot": 34,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 35,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 36,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 37,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 48000
+    },
+    {
+      "slot": 38,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 24000
+    },
+    {
+      "slot": 39,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 48000
+    },
+    {
+      "slot": 40,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 24000
+    }
+  ],
+  "max_concurrent_actors": 2,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_windows": [
+    24000,
+    48000
+  ],
+  "tool_output_tokens": 10000,
+  "coding_allowance_seconds": 3600,
+  "source": {
+    "git_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+    "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+    "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+    "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68"
+  },
+  "instructions": "Original public task plus identical review/complete-existing-implementation sentence. Normal testing policy in every cell. No test-request factor, no diagnostic tests or failure feedback supplied.",
+  "design": "Same selected frozen buggy starting tree. Only context budget varies within each harness. Odd/even repeats reverse balanced cross-arm waves. All40fresh coding actors, no prior outcome reused.",
+  "primary": "Insufficient-memory runtime/error-code contract on independent post-freeze probes, canonical repair grade secondary; actual compaction and input peaks measured.",
+  "controls": "Fresh untouched/known-good verifier controls for each isolated context configuration. Native runner sources copied byte-for-byte; only context_window in config changes. Shared binaries/catalog untouched.",
+  "service_tier": "Request Fast; report actual tier separately. Stock wire bodies unavailable.",
+  "limitations": [
+    "One selected Wazero repair case, not general benchmark accuracy.",
+    "No exposed sampling seed; repeats are independent generations, not seed matched.",
+    "Concurrency2 and fixed balanced order are recorded; not original sequential runtime comparison.",
+    "24K need not force compaction; do not claim a context stress test without recorded events.",
+    "No semantic rerolls. Quota/infrastructure interruptions are retained separately; missing grades excluded."
+  ],
+  "supervisor_sha256": "a28efc04c3b054475cccf982b6a2a482a49e6d8ecdd0045a6852109b78b21f96",
+  "endpoint_sha256": "2bc668b7dfc2093ba9f0ef8eee4c3775cb1f59d13f03ad38db28794b041561b7",
+  "execution_amendment": {
+    "reason": "User requested quicker completion during the run.",
+    "registered_utc": "2026-12-01T00:30:24.550861+00:00",
+    "scored_at_amendment": 26,
+    "original_max_concurrent_actors": 2,
+    "effective_max_concurrent_actors": 4,
+    "activated": true,
+    "unchanged": [
+      "all40plannedcells",
+      "tenfreshdrawspercell",
+      "startingcode",
+      "taskandnormalinstructions",
+      "modelandeffort",
+      "contextbudgets",
+      "gradingandprobes"
+    ],
+    "scheduling": "Two additional workers take highest unused planned slots, at least six slots ahead of the first unfinished slot. Original controller remains unchanged. No scored or running slot is re-executed.",
+    "limitations": "Concurrency and dispatch order change after the user speed request; timing/resource comparisons are exploratory and not a controlled concurrency comparison.",
+    "final_wave_fill": {
+      "registered_utc": "2026-12-01T00:39:07.476603+00:00",
+      "slots": [
+        35,
+        36
+      ],
+      "reason": "Fill two idle workers for the final four planned actors at the unchanged maximum concurrency of four.",
+      "coordination": "Native per-output locks prevent duplicate execution. If the original controller reaches an active slot, wait for completion and resume it without rerunning scored slots.",
+      "reconciliation": {
+        "reason": "Original coordinator preflight met the final stock worker lock and stopped; no duplicate actor was launched.",
+        "completed_utc": "2026-12-01T01:03:36.830982+00:00",
+        "all_40_scored": true,
+        "action": "Resumed the unchanged original coordinator after all extra workers completed. It skipped every scored actor and completed successfully.",
+        "new_coding_model_calls_during_reconciliation": 0
+      }
+    }
+  },
+  "actual_extra_dispatch_events": [
+    {
+      "slot": 39,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 48000,
+      "started_utc": "2026-12-01T00:30:25.376790+00:00",
+      "pid": 33160,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:33:43.753457+00:00"
+    },
+    {
+      "slot": 40,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 24000,
+      "started_utc": "2026-12-01T00:30:25.377962+00:00",
+      "pid": 33161,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:33:43.753910+00:00"
+    },
+    {
+      "slot": 37,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 48000,
+      "started_utc": "2026-12-01T00:33:44.571853+00:00",
+      "pid": 34581,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:38:13.018093+00:00"
+    },
+    {
+      "slot": 38,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 24000,
+      "started_utc": "2026-12-01T00:33:44.573089+00:00",
+      "pid": 34582,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:38:13.018472+00:00"
+    },
+    {
+      "slot": 35,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 24000,
+      "started_utc": "2026-12-01T00:39:08.366457+00:00",
+      "final_wave_fill": true,
+      "pid": 37091,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:42:10.694548+00:00"
+    },
+    {
+      "slot": 36,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 48000,
+      "started_utc": "2026-12-01T00:39:08.368012+00:00",
+      "final_wave_fill": true,
+      "pid": 37092,
+      "returncode": 0,
+      "ended_utc": "2026-12-01T00:42:10.695430+00:00"
+    }
+  ],
+  "effective_max_concurrent_actors": 4,
+  "original_artifacts_protected": 37,
+  "original_artifacts_unchanged": true,
+  "upstream_base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+  "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+  "build_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+  "interpretation": "Normal-instruction fixed-start repair;10fresh generations per harness/context cell. No independent test-request factor. Manual resolution never enters raw actor scores."
+}

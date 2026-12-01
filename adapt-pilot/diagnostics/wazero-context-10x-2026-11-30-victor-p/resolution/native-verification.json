@@ -1,0 +1,44 @@
+{
+  "diagnostic_only": true,
+  "manual_post_feedback_resolution": true,
+  "canonical_actor_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "source_sha256": "96abd1fec3f0ae1b745169a9bf96be08d076b18052f91e530bf242a2cfb1e018",
+  "original_actor_patch_sha256": "e721eccb0f22f938dbec66e4c371c21b7836a17b354ea9c582fd2a19d4e57c35",
+  "patch_sha256": "2ca1c095d977148c4c0e41ad68a7f050af67d1dfa3c5dd7431dc19cf5837e297",
+  "regression_sha256": "401f5ae90b32fd4e0a870766b237d79a72a760c948443145e6ad78596efe8518",
+  "platform": "native darwin/arm64 Go1.27.3; canonical Linux resolution verification pending after all actor runs",
+  "rows": [
+    {
+      "variant": "original",
+      "exit_code": 1,
+      "passed": 78,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "log_sha256": "90981ef0ac054ddd40ddeb0d47d387c3b2b174551417677f3e73f53624595c0c"
+    },
+    {
+      "variant": "with-regression",
+      "exit_code": 1,
+      "passed": 78,
+      "failed": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestRegressionInsufficientMemoryReturnsRequiredCode"
+      ],
+      "log_sha256": "6ae08a5bb828854a02ebe48b5460449ec06f8a2ea0107aa56ea0b45fa267a3f0"
+    },
+    {
+      "variant": "fixed",
+      "exit_code": 0,
+      "passed": 81,
+      "failed": [],
+      "log_sha256": "6c745f46e75a315979b569ab1f25636089ebe81ca0a6a9aaa40e29c2415dbaff"
+    }
+  ],
+  "counts_note": "Original80 =78 supplied feature tests +2 actor tests. New regression adds1, so corrected copy passes81/81.",
+  "actor_contamination": false,
+  "scope": "Resolves the undersized-memory error contract on this concrete candidate. It does not certify every possible behavior or explain a model-internal cause."
+}

@@ -1,0 +1,2204 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "measured": 40,
+  "records": [
+    {
+      "slot": 1,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "e84d9e403d7535ee43587c1643c5923902d5f77244a7c839d528952241de64ab",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "3643eebafa79fb5dd0d889f6f531ad561d379a34756e1428bd8e010a48ce7b99"
+    },
+    {
+      "slot": 2,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "c6331d778e0b739644dd996e966db85afa3cf2ebcfa6b9937dbfedae74e3bda3",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "3da20467415104a40cfeb809f3acfc6e1745744f6dc13412e6dce4af0010bcc6"
+    },
+    {
+      "slot": 3,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "3ddeab4510bac20bb156b7cb128d7f0b6dcd716bcf3eeab8a17cd3ec71afd721",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "a49094702f48e363abc9594cbfab4b289f7c8d3788a6314d46bdb8f40093a17c"
+    },
+    {
+      "slot": 4,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "beb9d535c863eadb61716a00139ca719e10e1ee734dc98083b1b088bff0e1e9a",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "208097229486aabbdb4f69c57a6bd4942a0e0fcd0bd8f9ff291e855b9d035f60"
+    },
+    {
+      "slot": 5,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "15ffa009432b8b1b2c874fd4c4da5ed0cc85fc148bd70fa505dcc6e793c64f21",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "6e103df694f370fe612579286a47b9d6f7c6b7773d3a85549144bf86f9e26aa8"
+    },
+    {
+      "slot": 6,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "039a3f530b09151a39ec5229d92807d331a82652e2888383a286fe96fc4c93be",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "f8f8c34123e293416b70cf258164075f1390bd6805c9a6f25d73cfcae76f39f1"
+    },
+    {
+      "slot": 7,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "a1a9a1332394fd5cdcbfc3910e54b71378a908740ac9b1a9307a2b9cf5dc15f3",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "f25166b2998111beaf2616d3db5b1c19b9e59577f3f6a1b7765fb3806e08c511"
+    },
+    {
+      "slot": 8,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "35d82fc2107cd3c2173d98a6eeede2a91998de0731940ebf551113ed259b250f",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "c4f8830ccccfea5cd73d87635d242d9275dd165bf482463776a1c2e31e5adcf9"
+    },
+    {
+      "slot": 9,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "4076c82778b57c192a914a1403add318dc08234c53e9aed82faaf12ed2e12df9",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "c1106f339103a9b039cf4a5c09480084db9ad6fb650dd63e30cb2a1a35e42795"
+    },
+    {
+      "slot": 10,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "0feca4fe0ca589215c42e1fb880080077a7b3a3984e8feee976b746edf9ba9f6",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "810e2f6605d074eecd2354651d79c3712850d5d8937f8510e6228872beb63e4e"
+    },
+    {
+      "slot": 11,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "fa447a94513904aa8fde8cd12c992e7daadf3611f54693c5ca1c76a08b49dc01",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "53dd2bef71d21d20bc964d0bcf3fb26e9d7707f166b94011630a344af96fd20a"
+    },
+    {
+      "slot": 12,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "eaed368240c11a479c4ef1c5a9f39f0dbf65506251e34697ec83e9573c6d9dd1",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "7f9bcfa5298e439f9cff1ce838bedf36eeeeb4277b5f8f00db4ca0d6e1fbe70c"
+    },
+    {
+      "slot": 13,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "251e40ef1a1b9fde54df63593c8b1c463db6433f543be29d2c57907d7d74fd5c",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": false,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "ee1c7d022586e055144e7d03004eef7e3af6e3cd6add10a061da2502f0cb4f34"
+    },
+    {
+      "slot": 14,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "8e9852fa5f0ecd8bed73d6ab8f78742a949a9d4326136d9c9235a490ed03638f",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "c134688985bcdfac3bd325a83cb414555c545281b95ef555519a417a454d8e14"
+    },
+    {
+      "slot": 15,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "c04afa699cc9624cb5cdfe8e9d30c82b9fbab621181c568eaae8a06c34e49032",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "61c6768057dbea597a22609e153c91b2a032e3279d3c8b225c59297aff975438"
+    },
+    {
+      "slot": 16,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "71841fb1b6a01a5a572b0be93d8b5e7f4b970690345a6d61a4e826931942b446",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "3c0ab0cde1edc49e8b49582a4373f0a4c1b036a23d04ee0792a85b07066b3f12"
+    },
+    {
+      "slot": 17,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "1169be95360c65bc16fa571279a57e492a1f8708e3d9617e0d5c0472a3ac06aa",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "d046f15bee03f9f6333fb3d2ff256b4b80cf8a122fab7bd83fd5a48cb23f2959"
+    },
+    {
+      "slot": 18,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "e673c896a761acb0c97cc5981efddf08e41ac174de1ecfd440ff2a3e16f4d8ef",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "b6f45047c62a7ce61bdee67ed98704469f2f1ba70f7bcad19e42a1aa37a99d94"
+    },
+    {
+      "slot": 19,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "233b5c9697978d1686e057db5be0ebdb856e1599e5e1ab5df8802a26561c3a8f",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "5b71ad7cd8ff1268c36d98fbf90680d2437e6690e0cdfeae5888badd3be1b344"
+    },
+    {
+      "slot": 20,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "145f69976e88f31d1fabdbc981018a0110f918a8b9a5d2e0963ce4aa6d0491ee",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "9040e785c8a9331499ae4030875065bad0ca45afc1b87084ff19ba08f3f0d4cd"
+    },
+    {
+      "slot": 21,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "4ae85c521fba79def78e5166420b4bbf76a9015c2b078ad159e47a537981f79f",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": false,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "82c4d1bd0b177e05534ddced4565d6df1cff6338b46407594541d7ed00007d7c"
+    },
+    {
+      "slot": 22,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "6b092bc08f50d8f1c029bd11bfae393840b76b1735951ecfe692c38cfd49dbef",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "53c57b9e63c427eece1c9dc35ca2f6a1cad2fbc3f7cfac9291746ff73e406c78"
+    },
+    {
+      "slot": 23,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "4d8c8d32c9ea58356d6452163c68071ac0de121c213e8d6b8c3b2119109efe9f",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "2eb5a05a935487235e165218a15d7f83f2b1c72eb8972a80b8114d006d2cbd09"
+    },
+    {
+      "slot": 24,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "3c70ac6c3c2fe96030627a05ae75faf4bf7d62f334a2ac636f4e6740ee69ff1d",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "a97f8bbc65d32f2f7ecf2905138f91b422e7ffae9276d84dd7a214d514b198b0"
+    },
+    {
+      "slot": 25,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "1b6a768d22a49a9cf9ae6e32556454886e162b5c9acdf514b76af016a7c0ea31",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "9d62b8efc84a31de3dde397c9482d840d5ab3c517646c2a108b5278b877cbf72"
+    },
+    {
+      "slot": 26,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "66919a0189b29fd67a5fcb2eaff3af80b7718a7d60f5694c516b97ab54c41c05",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "bf2829c0ceda5f764b50f73ec3ce03506f3c0042ecc668a7d47a62997290098e"
+    },
+    {
+      "slot": 27,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "9ac169e954fbb38d9d88b22c9cf5a30a8a97dcb625e731886463d89ba31974ae",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "743747cfac6977cba02cd570927c4556d69400d89cc752436a12527d3c20ed7c"
+    },
+    {
+      "slot": 28,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "d82bc8aa9430e475daab20964b37a15c2fa1b770d14c4298dd95e2e70e145e02",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "1040d8e6b8e967b55d9cd9adfd5c923da00e65165671b08c7f9952e5e35edaf9"
+    },
+    {
+      "slot": 29,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "a7bf7f225974348f86d71fe976a15027e61120870668963351244d869b0a5d76",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "76df6c3a00d4545976e618fbbf9b4b641a094c3593b954a947f25855ef0e1850"
+    },
+    {
+      "slot": 30,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "0af6bd9079b041697a39f5de83abbd9e9bb1f4cb9779492ce3e22f5fed32a34d",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "41e9c9fb925836ddfec00e45a1c37e1fca1a4fabe89850ac73a494dfa9d06986"
+    },
+    {
+      "slot": 31,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "07a3fe295a35c8ce2f4486a92a61197dd043ac95297b78fa89820bd13aaec52d",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "c75b74da9f29c84f37b94dbff573cd6b7b95d66e38c910415cbc0b1067ba8e7d"
+    },
+    {
+      "slot": 32,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "8ca08b5f1a2a09a10fbdec8aac5e7829fcf8e71968bdfc2ebf297e1ce36818d2",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "b8e87b8470d2b9dc52b8823f7d30926e14694a652b987fa30bdca7e81b38b1d1"
+    },
+    {
+      "slot": 33,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "8dc3c2894cb0fd26589ac1c4b966d795e80be5dbf664e65d56e63a7828a83191",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "0495bcec988e5f197944b83fca7efdd5ff76461397997056f42f4aac26eec1aa"
+    },
+    {
+      "slot": 34,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "9a60a1c7deea98572fda4eb66ccc40046e540f57f087546eef8581742cfaf028",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "8ec01e29dbb8ba3edd5fa279d475ec7da88fa64a770ed1a7ccaeabbd75e3b5f1"
+    },
+    {
+      "slot": 35,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "41fb86c6ce7c9f1fdded1b4bbb315f29835060b84e641c7ed562e2d96dc5a1f7",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "d287e3653a18601dd0bc0f58615f9602397c0a0c4ae541fc0fb81a70b9b98cb8"
+    },
+    {
+      "slot": 36,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "b53f476de56d01a15e073c8e92cc45ea1ca88135c149ceea1364e9fed9d95ca9",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "08428f1fa0a901f6f6c5ad7df8f2d917cc4189ed38effdfb742a91f438124318"
+    },
+    {
+      "slot": 37,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "d97352f79e93a03be87694c5df13488f2ca6d227ded6a9ed17a2b72febee103b",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "b6b590d7710ef12d1ceb678ea1a80ca34336399fb5ddc169132a7a4d286886ee"
+    },
+    {
+      "slot": 38,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "15d37b8c9605bfd414f61f672ef0a1731ffeddcb37e3806421fbd246d909caaa",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "7450af1705337bf3881f457fc3bb776f99eaaaf56f1e1bf9b3a44bb2acd1a0d1"
+    },
+    {
+      "slot": 39,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "source_sha256": "388a4f865a7612aa1df03703f3facd00341b04c359ded1e7f634d976d0a94572",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "efcf4cffc9f673e7bfbd5aaf4f5e03e39b086ccad265c7e15848ad9df9ac4cb2"
+    },
+    {
+      "slot": 40,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "source_sha256": "583f5556acfb1048e592639e4c3fb00a5fd344403e51e16b1ae72acc2984a918",
+      "original_artifacts_unchanged": true,
+      "insufficient_memory_contract_pass": false,
+      "runtime_memory_error_probe_evaluated": true,
+      "exit_code": 1,
+      "checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "all_checks_pass": false,
+      "output_sha256": "0a873acee22b69f72fe437dded7ad77735f5ee26f97d70166f75f742d83e45ad"
+    }
+  ],
+  "source_sha256": {
+    "api": "ae2ca33e85e4116101915ee843c4cc8ed0397c28e8dd91f92ec90f336300490b",
+    "matching": "7cb99aa89bee724c5ec5e8879253e048d751582439d4918adf9e0a8414bf99b0",
+    "memory": "f6095aa88103ce85b74d9d7fcae89c1dcb85974736368187a2fcc62f204c72d8",
+    "gzip": "4897ee3c8c3de87cdcd14fefffefccb3cd9a6779fbc4f68b505bf59d17722fe6",
+    "memorycode": "cee9c7784b3d5b4269a34ff3cec3e24b07d2189f7ed34c601be2916b71e9275b"
+  },
+  "primary": "Public insufficient-memory error-code contract; missing required API and nil error are distinct recorded failure modes.",
+  "platform": "native darwin/arm64 Go1.27.3 with module network disabled; canonical Linux grading is separate"
+}

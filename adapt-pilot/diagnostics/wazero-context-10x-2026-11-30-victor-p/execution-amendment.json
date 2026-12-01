@@ -1,0 +1,35 @@
+{
+  "reason": "User requested quicker completion during the run.",
+  "registered_utc": "2026-12-01T00:30:24.550861+00:00",
+  "scored_at_amendment": 26,
+  "original_max_concurrent_actors": 2,
+  "effective_max_concurrent_actors": 4,
+  "activated": true,
+  "unchanged": [
+    "all40plannedcells",
+    "tenfreshdrawspercell",
+    "startingcode",
+    "taskandnormalinstructions",
+    "modelandeffort",
+    "contextbudgets",
+    "gradingandprobes"
+  ],
+  "scheduling": "Two additional workers take highest unused planned slots, at least six slots ahead of the first unfinished slot. Original controller remains unchanged. No scored or running slot is re-executed.",
+  "limitations": "Concurrency and dispatch order change after the user speed request; timing/resource comparisons are exploratory and not a controlled concurrency comparison.",
+  "final_wave_fill": {
+    "registered_utc": "2026-12-01T00:39:07.476603+00:00",
+    "slots": [
+      35,
+      36
+    ],
+    "reason": "Fill two idle workers for the final four planned actors at the unchanged maximum concurrency of four.",
+    "coordination": "Native per-output locks prevent duplicate execution. If the original controller reaches an active slot, wait for completion and resume it without rerunning scored slots.",
+    "reconciliation": {
+      "reason": "Original coordinator preflight met the final stock worker lock and stopped; no duplicate actor was launched.",
+      "completed_utc": "2026-12-01T01:03:36.830982+00:00",
+      "all_40_scored": true,
+      "action": "Resumed the unchanged original coordinator after all extra workers completed. It skipped every scored actor and completed successfully.",
+      "new_coding_model_calls_during_reconciliation": 0
+    }
+  }
+}

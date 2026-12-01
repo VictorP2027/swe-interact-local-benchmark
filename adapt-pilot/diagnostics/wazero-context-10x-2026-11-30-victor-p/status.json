@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "planned": 40,
+  "scored": 40,
+  "cells": {
+    "stock-24000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 0,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 158364.9,
+      "mean_cached_input_tokens": 136819.2,
+      "median_coding_execution_seconds": 105.99
+    },
+    "stock-48000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 2,
+      "runtime_memory_probe_unevaluable": 2,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 8,
+      "mean_recorded_agent_input_tokens": 141301,
+      "mean_cached_input_tokens": 114022.4,
+      "median_coding_execution_seconds": 105.77
+    },
+    "adapt-24000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 1,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 4,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 264921.6,
+      "mean_cached_input_tokens": 229977.6,
+      "median_coding_execution_seconds": 150.58
+    },
+    "adapt-48000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 0,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 237674.9,
+      "mean_cached_input_tokens": 209139.2,
+      "median_coding_execution_seconds": 145.33
+    }
+  },
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_windows": [
+    24000,
+    48000
+  ],
+  "primary_measure": "insufficient-memory error-code contract; API/build failures are included as failed contracts, runtime-only status recorded separately",
+  "original_benchmark_scores_changed": false
+}
