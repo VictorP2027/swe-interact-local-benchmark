@@ -1,0 +1,17 @@
+{
+  "case": "memory-fixed",
+  "reward": 1.0,
+  "verifier_exit_code": 0,
+  "baseline_exit_codes": [
+    "0"
+  ],
+  "feature_exit_codes": [
+    "0"
+  ],
+  "feature_passes": 78,
+  "failed_feature_tests": [],
+  "missing_error_code": false,
+  "expected_outcome_reproduced": true,
+  "verifier_log_sha256": "28b1285a11e3c853241b0e8a7d35ace3e77b973bbccc1c7627c2967b83a8d6e4",
+  "composed_candidate_patch_sha256": "d6e766391f64b74ac648353ffe67e2b3aa4be37271814f801d384a67730de94b"
+}

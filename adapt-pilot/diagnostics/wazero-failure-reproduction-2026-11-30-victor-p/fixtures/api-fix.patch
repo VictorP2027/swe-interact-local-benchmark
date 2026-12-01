@@ -1,0 +1,14 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -331,3 +331,11 @@
+ 	}
+ 	return &snap{data: cloneData(w.Data), compressed: gzipData(w.Data), version: w.Version, tags: w.Tags}, nil
+ }
++
++// Diagnostic API-only repair: expose the error contract already implemented as strings.
++func ErrorCode(err error) string {
++	if err != nil && err.Error() == "insufficient_memory" {
++		return "insufficient_memory"
++	}
++	return ""
++}

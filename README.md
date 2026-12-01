@@ -18,6 +18,7 @@ KCP qualification: one recorded paired difference involves a **timing-sensitive 
 
 ## Contents
 
+- [Nov 30 exact Linux replay of two ADAPT Wazero failures](adapt-pilot/diagnostics/wazero-failure-reproduction-2026-11-30-victor-p/README.md): missing API compilation failure and memory76/78 reproduce; minimal fixes each pass78/78 and receive original verifier reward1. Four frozen conditions, standalone script, no model calls.
 - [Nov 30 Wazero code-level gap audit](adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/README.md): isolated identity and incremental-compression fixes, API omissions masking runtime failures, and earlier local ADAPT controls. Original coding scores unchanged; private external comparison records excluded.
 - [Before Compaction: ADAPT instruction ablation, stock reference and failure audit](adapt-pilot/research-notes/before-compaction-2026-11-30-victor-p/README.md): research note with 20 instruction-ablation generations, ten separately collected stock runs, contract-level repair evidence and offline reproducible tables.
 - [Nov 30 ten-run stock Wazero follow-up](adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/README.md): stock **1/10**, alongside earlier standard ADAPT **5/10** and instruction-removed **0/10**. Separately collected whole-harness reference, not an interleaved third arm. [Manifest](adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/manifest.json).

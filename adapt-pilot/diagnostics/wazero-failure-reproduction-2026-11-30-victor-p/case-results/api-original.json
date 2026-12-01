@@ -1,0 +1,17 @@
+{
+  "case": "api-original",
+  "reward": 0.0,
+  "verifier_exit_code": 0,
+  "baseline_exit_codes": [
+    "0"
+  ],
+  "feature_exit_codes": [
+    "1"
+  ],
+  "feature_passes": 0,
+  "failed_feature_tests": [],
+  "missing_error_code": true,
+  "expected_outcome_reproduced": true,
+  "verifier_log_sha256": "01afd2b5ece338fd2815b99ddf6677a802468bd5c578c81e3b31e345c94fc1c8",
+  "composed_candidate_patch_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9"
+}

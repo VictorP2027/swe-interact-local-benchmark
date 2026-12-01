@@ -1,0 +1,77 @@
+{
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+  "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+  "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+  "image_reference": "public.ecr.aws/d3j8x8q7/swe-bench-202605@sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+  "tests_sha256": {
+    "tests/test.patch": "ca9656498ee6c78134e03dffb514110054597072eb52169fe73e7740b9def142",
+    "tests/test.sh": "5b13a7ea5b25a5c3b532d4789cc0b6396f4c25f7572dc1ae3327de681f5657e6"
+  },
+  "files": [
+    {
+      "file": "fixtures/api-original.patch",
+      "sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/40ddce8353d510886d9c60c6c6e30b515046c24d/adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/frozen/earlier-adapt-repeat-1.patch"
+    },
+    {
+      "file": "fixtures/api-fix.patch",
+      "sha256": "220fd5a93f208ca243dd768456b44aa1569abfb7e7f065066e1db530e9e7a57b",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/40ddce8353d510886d9c60c6c6e30b515046c24d/adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/earlier-adapt-r1-repair.patch"
+    },
+    {
+      "file": "fixtures/memory-original.patch",
+      "sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/40ddce8353d510886d9c60c6c6e30b515046c24d/adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/frozen/earlier-adapt-repeat-3.patch"
+    },
+    {
+      "file": "fixtures/memory-fix.patch",
+      "sha256": "9b81f6e33889845920d7a84c4fc0c54c650cdb7bef9aa401249fd21cbcf008f7",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/40ddce8353d510886d9c60c6c6e30b515046c24d/adapt-pilot/diagnostics/wazero-gap-causes-2026-11-30-victor-p/earlier-adapt-r3-repair.patch"
+    }
+  ],
+  "cases": [
+    {
+      "id": "api-original",
+      "original": "fixtures/api-original.patch",
+      "fix": null,
+      "expected_reward": 0,
+      "expected_feature_passes": 0,
+      "expected_failed_feature_tests": [],
+      "expected_missing_error_code": true
+    },
+    {
+      "id": "api-fixed",
+      "original": "fixtures/api-original.patch",
+      "fix": "fixtures/api-fix.patch",
+      "expected_reward": 1,
+      "expected_feature_passes": 78,
+      "expected_failed_feature_tests": [],
+      "expected_missing_error_code": false
+    },
+    {
+      "id": "memory-original",
+      "original": "fixtures/memory-original.patch",
+      "fix": null,
+      "expected_reward": 0,
+      "expected_feature_passes": 76,
+      "expected_failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "expected_missing_error_code": false
+    },
+    {
+      "id": "memory-fixed",
+      "original": "fixtures/memory-original.patch",
+      "fix": "fixtures/memory-fix.patch",
+      "expected_reward": 1,
+      "expected_feature_passes": 78,
+      "expected_failed_feature_tests": [],
+      "expected_missing_error_code": false
+    }
+  ],
+  "source_candidates": "Two host-owned Nov28 ADAPT generations, not the private external comparison",
+  "replay_uses_model": false,
+  "task_toml_sha256": "b0c66b4dffb612ed3d79c20c391684807b6dd74446698721a368f347a44de155"
+}

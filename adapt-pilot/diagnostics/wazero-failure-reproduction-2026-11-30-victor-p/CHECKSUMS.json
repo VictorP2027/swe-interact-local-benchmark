@@ -1,0 +1,20 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "reproduce.py": "cf2df2f6a54a43893221b2955c4435d7007aef0f8ec0c686b144c571cedab2d7",
+    "fixture-manifest.json": "0b37f42549b7abc87e6e55ad0f2a0a72df00c79c92ef6bf8116852aab5c949f4",
+    "image-reference-proof.json": "f4680c60f22206b8ae4c996c41db2c60cfd0f23255470547760936a755bbd522",
+    "results.json": "bbfbb1f82dc4894f1eb63f11bb6ef1c073db2d8381c31ef3ce7a4458bacd87c6",
+    "fixtures/api-original.patch": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9",
+    "fixtures/api-fix.patch": "220fd5a93f208ca243dd768456b44aa1569abfb7e7f065066e1db530e9e7a57b",
+    "fixtures/memory-original.patch": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae",
+    "fixtures/memory-fix.patch": "9b81f6e33889845920d7a84c4fc0c54c650cdb7bef9aa401249fd21cbcf008f7",
+    "fixed/api-fixed-full.patch": "0403c97159691440baab8772029e1b8e000c09f6dce8ff3c55c25f90faaaf7b9",
+    "fixed/memory-fixed-full.patch": "d6e766391f64b74ac648353ffe67e2b3aa4be37271814f801d384a67730de94b",
+    "README.md": "4e47ed30d27e5252ead84c513d22e45ee57b792d05d7ebbc88a55c9829e2da7a",
+    "case-results/api-original.json": "ab35435419d786a2a94364fbb3a718d707a3d1d8acd7e1d77160b18a5c477782",
+    "case-results/api-fixed.json": "5aeac7fcec0adc1c014253cbd35398b410820e7477b65a5adf7af1e736df1115",
+    "case-results/memory-original.json": "3eaab950f9ef2f9202c6f1c03aa16b7a39a065394b82378326bdad8dfe1c145f",
+    "case-results/memory-fixed.json": "2a28d4132ca08ef648fb4c7f0b1e27eff5e74b58121a4dcfb8df3b37fbd62950"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "started_utc": "2026-12-01T05:48:09.168988+00:00",
+  "new_coding_model_calls": 0,
+  "original_scores_changed": false,
+  "platform": "linux/amd64",
+  "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+  "network": "bridge",
+  "fixture_manifest_sha256": "0b37f42549b7abc87e6e55ad0f2a0a72df00c79c92ef6bf8116852aab5c949f4",
+  "cases": [
+    {
+      "case": "api-fixed",
+      "reward": 1.0,
+      "verifier_exit_code": 0,
+      "baseline_exit_codes": [
+        "0"
+      ],
+      "feature_exit_codes": [
+        "0"
+      ],
+      "feature_passes": 78,
+      "failed_feature_tests": [],
+      "missing_error_code": false,
+      "expected_outcome_reproduced": true,
+      "verifier_log_sha256": "bd4c849dffa591d5f4d0d3c6b90f246222b284940820953a4a1134e5dbd4c0a4",
+      "composed_candidate_patch_sha256": "0403c97159691440baab8772029e1b8e000c09f6dce8ff3c55c25f90faaaf7b9"
+    },
+    {
+      "case": "api-original",
+      "reward": 0.0,
+      "verifier_exit_code": 0,
+      "baseline_exit_codes": [
+        "0"
+      ],
+      "feature_exit_codes": [
+        "1"
+      ],
+      "feature_passes": 0,
+      "failed_feature_tests": [],
+      "missing_error_code": true,
+      "expected_outcome_reproduced": true,
+      "verifier_log_sha256": "01afd2b5ece338fd2815b99ddf6677a802468bd5c578c81e3b31e345c94fc1c8",
+      "composed_candidate_patch_sha256": "babf344255f514644108ad8c7ab57b47650ed53f06c2ade3d7624d257df328a9"
+    },
+    {
+      "case": "memory-fixed",
+      "reward": 1.0,
+      "verifier_exit_code": 0,
+      "baseline_exit_codes": [
+        "0"
+      ],
+      "feature_exit_codes": [
+        "0"
+      ],
+      "feature_passes": 78,
+      "failed_feature_tests": [],
+      "missing_error_code": false,
+      "expected_outcome_reproduced": true,
+      "verifier_log_sha256": "28b1285a11e3c853241b0e8a7d35ace3e77b973bbccc1c7627c2967b83a8d6e4",
+      "composed_candidate_patch_sha256": "d6e766391f64b74ac648353ffe67e2b3aa4be37271814f801d384a67730de94b"
+    },
+    {
+      "case": "memory-original",
+      "reward": 0.0,
+      "verifier_exit_code": 0,
+      "baseline_exit_codes": [
+        "0"
+      ],
+      "feature_exit_codes": [
+        "1"
+      ],
+      "feature_passes": 76,
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "missing_error_code": false,
+      "expected_outcome_reproduced": true,
+      "verifier_log_sha256": "c677430f08778241725b1fb67001c87880b2451e1ec5bb7fac28ce070ea2c97e",
+      "composed_candidate_patch_sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae"
+    }
+  ],
+  "finished_utc": "2026-12-01T05:49:46.535310+00:00",
+  "errors": [],
+  "all_expected_outcomes_reproduced": true
+}

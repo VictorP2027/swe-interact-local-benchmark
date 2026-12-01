@@ -1,0 +1,20 @@
+{
+  "case": "memory-original",
+  "reward": 0.0,
+  "verifier_exit_code": 0,
+  "baseline_exit_codes": [
+    "0"
+  ],
+  "feature_exit_codes": [
+    "1"
+  ],
+  "feature_passes": 76,
+  "failed_feature_tests": [
+    "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+    "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+  ],
+  "missing_error_code": false,
+  "expected_outcome_reproduced": true,
+  "verifier_log_sha256": "c677430f08778241725b1fb67001c87880b2451e1ec5bb7fac28ce070ea2c97e",
+  "composed_candidate_patch_sha256": "8ec5d933c7ec2fc4144c988cbd10cf41b595db3442d53d004300779a1548ceae"
+}

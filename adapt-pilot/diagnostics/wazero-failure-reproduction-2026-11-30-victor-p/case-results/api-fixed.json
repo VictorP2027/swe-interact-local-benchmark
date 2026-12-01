@@ -1,0 +1,17 @@
+{
+  "case": "api-fixed",
+  "reward": 1.0,
+  "verifier_exit_code": 0,
+  "baseline_exit_codes": [
+    "0"
+  ],
+  "feature_exit_codes": [
+    "0"
+  ],
+  "feature_passes": 78,
+  "failed_feature_tests": [],
+  "missing_error_code": false,
+  "expected_outcome_reproduced": true,
+  "verifier_log_sha256": "bd4c849dffa591d5f4d0d3c6b90f246222b284940820953a4a1134e5dbd4c0a4",
+  "composed_candidate_patch_sha256": "0403c97159691440baab8772029e1b8e000c09f6dce8ff3c55c25f90faaaf7b9"
+}

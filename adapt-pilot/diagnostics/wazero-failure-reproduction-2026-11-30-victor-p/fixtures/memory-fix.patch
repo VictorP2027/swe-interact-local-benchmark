@@ -1,0 +1,17 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -233,13 +233,7 @@
+ 		}
+ 		size := uint64(mem.Size())
+ 		if size < uint64(len(data)) {
+-			delta := (uint64(len(data)) - size + 65535) / 65536
+-			if delta > uint64(^uint32(0)) {
+-				return &snapshotError{"insufficient_memory"}
+-			}
+-			if _, ok := mem.Grow(uint32(delta)); !ok {
+-				return &snapshotError{"insufficient_memory"}
+-			}
++			return &snapshotError{"insufficient_memory"}
+ 		}
+ 		if len(data) > 0 && !mem.Write(0, data) {
+ 			return &snapshotError{"insufficient_memory"}
