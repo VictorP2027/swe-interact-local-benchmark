@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "file": "data/instruction.json",
+      "sha256": "599b567558ba33e12e1ac49be470b314353883806ee4d5019c51cca477db41ea",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/93fc95efa47af1dd4ff9a89deacf02f5035daaa8/adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/summary.json",
+      "commit": "93fc95efa47af1dd4ff9a89deacf02f5035daaa8",
+      "original_file": "summary.json"
+    },
+    {
+      "file": "data/instruction-protocol.json",
+      "sha256": "eded189e3233fd7dd8094af418abe91020d4fc61ffd3ccd58a0b8aed6377d01a",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/93fc95efa47af1dd4ff9a89deacf02f5035daaa8/adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/protocol.json",
+      "commit": "93fc95efa47af1dd4ff9a89deacf02f5035daaa8",
+      "original_file": "protocol.json"
+    },
+    {
+      "file": "data/instruction-analysis-plan.json",
+      "sha256": "48ca791c9692b7d80996592d70add9ac238dd4068cbb459d0cef4b1aeeca5969",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/93fc95efa47af1dd4ff9a89deacf02f5035daaa8/adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/analysis-plan.json",
+      "commit": "93fc95efa47af1dd4ff9a89deacf02f5035daaa8",
+      "original_file": "analysis-plan.json"
+    },
+    {
+      "file": "data/instruction-controls.json",
+      "sha256": "75396c8d8b7c89493e95635894a27cd7b14121f95aa941e992870793d6a3100c",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/93fc95efa47af1dd4ff9a89deacf02f5035daaa8/adapt-pilot/diagnostics/instruction-block-10x-2026-11-30-victor-p/verifier-controls.json",
+      "commit": "93fc95efa47af1dd4ff9a89deacf02f5035daaa8",
+      "original_file": "verifier-controls.json"
+    },
+    {
+      "file": "data/context-repair.json",
+      "sha256": "a7d47470dd389686206d01daeeda6a0877996f84b73e6f25bc49b6de21207908",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/ede77b54de9d8dac09c60eddd31627642550372e/adapt-pilot/diagnostics/wazero-context-10x-2026-11-30-victor-p/summary.json",
+      "commit": "ede77b54de9d8dac09c60eddd31627642550372e",
+      "original_file": "summary.json"
+    },
+    {
+      "file": "data/memory-native.json",
+      "sha256": "05bacee9c701dffd477be1a77188cf7be7e0a2779d5c0d626a3cf4833f11fd5b",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/ede77b54de9d8dac09c60eddd31627642550372e/adapt-pilot/diagnostics/wazero-context-10x-2026-11-30-victor-p/resolution/native-verification.json",
+      "commit": "ede77b54de9d8dac09c60eddd31627642550372e",
+      "original_file": "resolution/native-verification.json"
+    },
+    {
+      "file": "data/memory-linux.json",
+      "sha256": "c16e7c8a46dd4696c41dbd46f326a6e6fd4631ce3bf5731b3721f46851b94dd0",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/ede77b54de9d8dac09c60eddd31627642550372e/adapt-pilot/diagnostics/wazero-context-10x-2026-11-30-victor-p/resolution/linux-verification.json",
+      "commit": "ede77b54de9d8dac09c60eddd31627642550372e",
+      "original_file": "resolution/linux-verification.json"
+    },
+    {
+      "file": "data/kcp-replay.json",
+      "sha256": "f73b82bb042f0870b2f376354209971604b7d306bbb904c63c10e1a7d0d452f7",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/c1deb52c86b3fd791885b4db1f2a4421f63b34d0/adapt-pilot/diagnostics/kcp-causes-2026-11-30-victor-p/replay-summary.json",
+      "commit": "c1deb52c86b3fd791885b4db1f2a4421f63b34d0",
+      "original_file": "replay-summary.json"
+    },
+    {
+      "file": "data/kcp-lifecycle.json",
+      "sha256": "0bd3a2f2255d0ce7205c972d8ab4d434a1de1220c6fa949d8765bb7305cac767",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/c1deb52c86b3fd791885b4db1f2a4421f63b34d0/adapt-pilot/diagnostics/kcp-causes-2026-11-30-victor-p/lifecycle-summary.json",
+      "commit": "c1deb52c86b3fd791885b4db1f2a4421f63b34d0",
+      "original_file": "lifecycle-summary.json"
+    },
+    {
+      "file": "data/stock.json",
+      "sha256": "0bc2ae8c2c06e35ec7ced7e54b495e7b00b87f45a9017151bccd512d8d4a0e5b",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/summary.json",
+      "commit": "926165483eff24f07e1408a6bd6047be9283aa51",
+      "original_file": "summary.json"
+    },
+    {
+      "file": "data/stock-protocol.json",
+      "sha256": "51427125e4f2a328f8506560004d7ee9ed7e562ec3af04399feda5c34bbf11d3",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/protocol.json",
+      "commit": "926165483eff24f07e1408a6bd6047be9283aa51",
+      "original_file": "protocol.json"
+    },
+    {
+      "file": "data/stock-analysis-plan.json",
+      "sha256": "67eb6df2dbf5412264edaea9032a5e0c42089c0246a8cf30fa2f2e0339bc9e40",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/analysis-plan.json",
+      "commit": "926165483eff24f07e1408a6bd6047be9283aa51",
+      "original_file": "analysis-plan.json"
+    },
+    {
+      "file": "data/stock-controls.json",
+      "sha256": "4d988f0019a4269b1c4e4ae718fc45201357b98faf6fb190c374b476a0db5652",
+      "url": "https://github.com/VictorP2027/swe-interact-local-benchmark/blob/926165483eff24f07e1408a6bd6047be9283aa51/adapt-pilot/diagnostics/wazero-stock10-2026-11-30-victor-p/verifier-controls.json",
+      "commit": "926165483eff24f07e1408a6bd6047be9283aa51",
+      "original_file": "verifier-controls.json"
+    }
+  ],
+  "all_sources_previously_public": true,
+  "assembly_model_calls": 0,
+  "separately_reported_new_stock_actors": 10,
+  "private_binaries_or_raw_requests_included": false
+}

@@ -1,0 +1,113 @@
+{
+  "primary_instruction_ablation": {
+    "on": {
+      "passed": 5,
+      "draws": 10,
+      "pass_rate": 0.5,
+      "descriptive_wilson95": [
+        0.236593090513,
+        0.763406909487
+      ],
+      "missing_error_code": 0,
+      "builds_blocked": 0,
+      "runtime_evaluable": 10,
+      "observed_memory_test_failures": 3,
+      "native_compaction_markers": 0,
+      "persisted_data_rows": 25
+    },
+    "off": {
+      "passed": 0,
+      "draws": 10,
+      "pass_rate": 0.0,
+      "descriptive_wilson95": [
+        0.0,
+        0.277532799863
+      ],
+      "missing_error_code": 5,
+      "builds_blocked": 5,
+      "runtime_evaluable": 5,
+      "observed_memory_test_failures": 1,
+      "native_compaction_markers": 0,
+      "persisted_data_rows": 0
+    }
+  },
+  "stock_followup_reference": {
+    "passed": 1,
+    "draws": 10,
+    "pass_rate": 0.1,
+    "descriptive_wilson95": [
+      0.017876213095,
+      0.404150026795
+    ],
+    "missing_error_code": 2,
+    "builds_blocked": 2,
+    "runtime_evaluable": 8,
+    "observed_memory_test_failures": 2,
+    "native_compaction_markers": 0,
+    "separate_later_cohort": true,
+    "randomized_interleaved_third_arm": false,
+    "actual_service_tier_known": false
+  },
+  "repetition_indexed_outcomes": {
+    "on_pass_off_fail": 5,
+    "on_fail_off_fail": 5
+  },
+  "observed_pass_rate_difference_on_minus_off": 0.5,
+  "supplementary_fixed_start_repair": {
+    "stock-24000": {
+      "canonical_passes": 0,
+      "exact_memory_contract_passes": 0,
+      "actors_with_native_compaction": 0
+    },
+    "stock-48000": {
+      "canonical_passes": 0,
+      "exact_memory_contract_passes": 0,
+      "actors_with_native_compaction": 0
+    },
+    "adapt-24000": {
+      "canonical_passes": 0,
+      "exact_memory_contract_passes": 0,
+      "actors_with_native_compaction": 4
+    },
+    "adapt-48000": {
+      "canonical_passes": 0,
+      "exact_memory_contract_passes": 0,
+      "actors_with_native_compaction": 0
+    }
+  },
+  "compacted_repair_actors": 4,
+  "compacted_repair_requests_with_complete_task": 97,
+  "compacted_repair_captured_requests": 97,
+  "separate_manual_resolution": {
+    "original": {
+      "passed": 78,
+      "failed": 2
+    },
+    "with-regression": {
+      "passed": 78,
+      "failed": 3
+    },
+    "fixed": {
+      "passed": 81,
+      "failed": 0
+    }
+  },
+  "manual_resolution_canonical_linux_pass": true,
+  "new_regression_selected_by_canonical_filter": false,
+  "supplementary_same_patch_counter_replays": {
+    "snmp-stock-original-": {
+      "passed": 13,
+      "replays": 20
+    },
+    "snmp-adapt-original-": {
+      "passed": 19,
+      "replays": 20
+    },
+    "snmp-stock-synchronized-": {
+      "passed": 20,
+      "replays": 20
+    }
+  },
+  "inference_scope": "One selected task and one integration. Coding generations, repairs, manual fixes and test-process replays have distinct denominators.",
+  "statistical_note": "Wilson intervals are descriptive post-outcome additions for this synthesis, conditional on independent generation draws on this task; no preregistered significance test or across-task inference is claimed."
+}

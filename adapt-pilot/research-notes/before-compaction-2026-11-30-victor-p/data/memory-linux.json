@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "canonical_resolution_reward": 1.0,
+  "verifier_exit_code": 0,
+  "manual_post_feedback_fix": true,
+  "original_actor_scores_changed": false,
+  "ablation_actor_scores_changed": false,
+  "new_coding_model_calls": 0,
+  "platform": "pinned linux/amd64 task image",
+  "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+  "source_actor_patch_sha256": "e721eccb0f22f938dbec66e4c371c21b7836a17b354ea9c582fd2a19d4e57c35",
+  "resolution_delta_sha256": "2ca1c095d977148c4c0e41ad68a7f050af67d1dfa3c5dd7431dc19cf5837e297",
+  "combined_patch_sha256": "6530b4bb5592608e76bd33f318f7a5f59dd90b34cc4147088d0c04eae7c05b25",
+  "combined_source_sha256": "7466f52efc39f32893f773f8a610ca0538e67238db2eeef8ad8b065e64dd897b",
+  "verifier_sha256": "0aa047c873196d4f8669a052ae045ce7f8d51c1d2dc31bf1b7f24a47ddfdd59e",
+  "regression_in_frozen_source_verified": true,
+  "regression_name_visible_in_log": false,
+  "infrastructure_recovery": "Initial Docker launch exited125 without reward because the host denied a Documents bind mount. The identical frozen patch was staged in the existing task cache; no model call or patch edit was repeated.",
+  "regression_selected_by_canonical_test_filter": false,
+  "note": "The canonical grader selects the original task test-name prefixes and excludes the new TestRegression prefix. The new regression is verified in the independent native81/81 run; its inclusion in the frozen Linux source is checked separately. Canonical reward covers the original task verifier. This manual result is never counted as an actor pass."
+}

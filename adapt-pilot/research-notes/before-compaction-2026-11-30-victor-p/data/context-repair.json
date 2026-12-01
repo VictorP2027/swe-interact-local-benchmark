@@ -1,0 +1,5279 @@
+{
+  "format": "wazero-context-repair-ablation-10x-v1",
+  "status": "complete",
+  "diagnostic_repair_study": true,
+  "primary_benchmark": false,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "source": {
+    "git_tree": "47f0aab413d2a9d13b5ab6b61215daf599b752e4",
+    "source_sha256": "d5b384f0c5a09e0672eaa6066fd4dad4acd204b216894b2d99d855e6fa04beed",
+    "patch_sha256": "24a4a737bfcbf5a62137d68ab281b7c00506e4f3f152d684a83f2bf7ce290165",
+    "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68"
+  },
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_windows": [
+    24000,
+    48000
+  ],
+  "repeats_per_cell": 10,
+  "max_concurrent_actors": 4,
+  "execution_amendment": {
+    "reason": "User requested quicker completion during the run.",
+    "registered_utc": "2026-12-01T00:30:24.550861+00:00",
+    "scored_at_amendment": 26,
+    "original_max_concurrent_actors": 2,
+    "effective_max_concurrent_actors": 4,
+    "activated": true,
+    "unchanged": [
+      "all40plannedcells",
+      "tenfreshdrawspercell",
+      "startingcode",
+      "taskandnormalinstructions",
+      "modelandeffort",
+      "contextbudgets",
+      "gradingandprobes"
+    ],
+    "scheduling": "Two additional workers take highest unused planned slots, at least six slots ahead of the first unfinished slot. Original controller remains unchanged. No scored or running slot is re-executed.",
+    "limitations": "Concurrency and dispatch order change after the user speed request; timing/resource comparisons are exploratory and not a controlled concurrency comparison.",
+    "final_wave_fill": {
+      "registered_utc": "2026-12-01T00:39:07.476603+00:00",
+      "slots": [
+        35,
+        36
+      ],
+      "reason": "Fill two idle workers for the final four planned actors at the unchanged maximum concurrency of four.",
+      "coordination": "Native per-output locks prevent duplicate execution. If the original controller reaches an active slot, wait for completion and resume it without rerunning scored slots.",
+      "reconciliation": {
+        "reason": "Original coordinator preflight met the final stock worker lock and stopped; no duplicate actor was launched.",
+        "completed_utc": "2026-12-01T01:03:36.830982+00:00",
+        "all_40_scored": true,
+        "action": "Resumed the unchanged original coordinator after all extra workers completed. It skipped every scored actor and completed successfully.",
+        "new_coding_model_calls_during_reconciliation": 0
+      }
+    }
+  },
+  "normal_test_policy_in_all_cells": true,
+  "no_actor_received_probe_feedback": true,
+  "source_and_task_verified": true,
+  "cells": {
+    "stock-24000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 0,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 158364.9,
+      "mean_cached_input_tokens": 136819.2,
+      "median_coding_execution_seconds": 105.99
+    },
+    "stock-48000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 2,
+      "runtime_memory_probe_unevaluable": 2,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 8,
+      "mean_recorded_agent_input_tokens": 141301,
+      "mean_cached_input_tokens": 114022.4,
+      "median_coding_execution_seconds": 105.77
+    },
+    "adapt-24000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 1,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 4,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 264921.6,
+      "mean_cached_input_tokens": 229977.6,
+      "median_coding_execution_seconds": 150.58
+    },
+    "adapt-48000": {
+      "planned": 10,
+      "scored": 10,
+      "canonical_passes": 0,
+      "primary_memory_contract_passes": 0,
+      "runtime_memory_error_passes": 0,
+      "runtime_memory_probe_unevaluable": 0,
+      "actors_with_compaction": 0,
+      "actors_with_test_files": 0,
+      "runtime_memory_probe_evaluated": 10,
+      "mean_recorded_agent_input_tokens": 237674.9,
+      "mean_cached_input_tokens": 209139.2,
+      "median_coding_execution_seconds": 145.33
+    }
+  },
+  "draws": [
+    {
+      "slot": 1,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 14853,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:31:25.528Z",
+      "native_actor_ended_utc": "2026-11-30T23:33:05.982Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 108416,
+        "completed_turns": 1,
+        "input_tokens": 127305,
+        "output_tokens": 1571,
+        "reasoning_output_tokens": 253,
+        "total_tokens": 128876
+      },
+      "coding_execution_seconds": 100.454,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "1cb3b087061d2429361fab4bec1cadca1bf8d682451055475e0cb75a8f571bc7",
+        "patch_sha256": "28affd1bffe3c00760cba4e50e14e6ed015aec0659a646edb9c1682601d77015",
+        "source_sha256": "e84d9e403d7535ee43587c1643c5923902d5f77244a7c839d528952241de64ab",
+        "verifier_sha256": "75cf9beb90bd0c738b63905263e3f35073a5d2fb1cd0fe62d9aca0d6bc587933",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "0a7226a46f32d816ada27ba247fdc26b890e2b1737366dbf70bf66d556d6fa5c"
+      }
+    },
+    {
+      "slot": 2,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20015,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 1,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:31:25.529Z",
+      "native_actor_ended_utc": "2026-11-30T23:33:39.902Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 189696,
+        "completed_turns": 1,
+        "input_tokens": 212011,
+        "output_tokens": 3014,
+        "reasoning_output_tokens": 918,
+        "total_tokens": 215025
+      },
+      "coding_execution_seconds": 134.373,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 14,
+      "requests_with_complete_original_task": 14,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 14
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "27cc039e0c979550e11b24b3b4fee867fcc3139a1af77488cd20869b196297dd",
+        "patch_sha256": "0f7e48fdd70c6a74194feab1109f3cd5a82eefaab77a8ec9a9718b70caad30d1",
+        "source_sha256": "c6331d778e0b739644dd996e966db85afa3cf2ebcfa6b9937dbfedae74e3bda3",
+        "verifier_sha256": "c48625f0884c26ba3ae12ae082eee2a693a67cc1884c3ce139c9f1e0907ca5c7",
+        "request_archive_sha256": "088054e18c89493d23a821cc8ccd922ad7ec80effbe03586572dd146ddb6071a",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "74675fd2466e021062b1e5703224cd379f82d3d62088499ba041d7b6b37719a6"
+      }
+    },
+    {
+      "slot": 3,
+      "repeat": 1,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 18872,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:34:21.217Z",
+      "native_actor_ended_utc": "2026-11-30T23:36:38.660Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go; gofmt -w experimental/snapshot/snapshot.go; go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 187904,
+        "completed_turns": 1,
+        "input_tokens": 226155,
+        "output_tokens": 3900,
+        "reasoning_output_tokens": 978,
+        "total_tokens": 230055
+      },
+      "coding_execution_seconds": 137.443,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 16,
+      "requests_with_complete_original_task": 16,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 16
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "dc1769f25261b656fc3b468de336a112c9c2f4dbdbe11c8e9a3819930241a2b0",
+        "patch_sha256": "1ba5a5a44d6108e419792527bad5351c67b9cd38bf092ebbfb339a634ec2cd50",
+        "source_sha256": "3ddeab4510bac20bb156b7cb128d7f0b6dcd716bcf3eeab8a17cd3ec71afd721",
+        "verifier_sha256": "0cf19121b2bfc504a2cdf825ac34734cdb56b2be76df88823cdf823a39561f07",
+        "request_archive_sha256": "d753019f189460c22d8134f464ee191ac69a7c6563d466a49cb937f148a3253b",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "0fde5a14df51234f5dee2dae89a18b87ebc927209bf4d3908424d763052c8f08"
+      }
+    },
+    {
+      "slot": 4,
+      "repeat": 1,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18719,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:34:21.216Z",
+      "native_actor_ended_utc": "2026-11-30T23:36:09.217Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "grep -R \"ErrorCode(err\\|func ErrorCode\\|CaptureIncremental\\|DiffEntry\\|WithCoordinator\" -n --exclude-dir=.git . | head -100; grep -n \"type Module interface\\|type Memory interface\" api/*.go; cat go.mod | head -15; go test ./experimental/..."
+          ],
+          "exit_code": 124
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 98944,
+        "completed_turns": 1,
+        "input_tokens": 133930,
+        "output_tokens": 2098,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 136028
+      },
+      "coding_execution_seconds": 108.001,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "3358faf776a1ea7de90768de15cb0b3c6b16ace7a47a0e3d44fae6c11598735f",
+        "patch_sha256": "4284b46e54e06ca5354396f31da3df5d4df37f44c2e2fc74e3f7df6c36f7b07c",
+        "source_sha256": "beb9d535c863eadb61716a00139ca719e10e1ee734dc98083b1b088bff0e1e9a",
+        "verifier_sha256": "179f8817a8c5fbc65be8f39722db4bdf2ac6b85bd26181bebf4299cea88016a8",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "9b3af625f9c7ecad3154ff1e10836a9f6b9d8f0744e8a1c464c8ee8bbbf25d55"
+      }
+    },
+    {
+      "slot": 5,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 15730,
+        "compaction_markers": 0,
+        "token_events": 10
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:37:21.991Z",
+      "native_actor_ended_utc": "2026-11-30T23:39:03.127Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 100608,
+        "completed_turns": 1,
+        "input_tokens": 118042,
+        "output_tokens": 1581,
+        "reasoning_output_tokens": 221,
+        "total_tokens": 119623
+      },
+      "coding_execution_seconds": 101.136,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "33a25f78bd6ee29eac9de76e91a9761a75b10912fc14db64bf88d691a1bfe3b6",
+        "patch_sha256": "e8ec730b87d01256e16945154f0e01c03d518901f2152b718d6ac4752a86a3ab",
+        "source_sha256": "15ffa009432b8b1b2c874fd4c4da5ed0cc85fc148bd70fa505dcc6e793c64f21",
+        "verifier_sha256": "c48625f0884c26ba3ae12ae082eee2a693a67cc1884c3ce139c9f1e0907ca5c7",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "b4dea3f2ddf44f460c6784ad4732a585cc4131c5a78319f0fb8b239af0a43a7d"
+      }
+    },
+    {
+      "slot": 6,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 24131,
+        "compaction_markers": 1,
+        "token_events": 27
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 7,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 1,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:37:21.992Z",
+      "native_actor_ended_utc": "2026-11-30T23:40:21.946Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 329344,
+        "completed_turns": 1,
+        "input_tokens": 377861,
+        "output_tokens": 5347,
+        "reasoning_output_tokens": 877,
+        "total_tokens": 383208
+      },
+      "coding_execution_seconds": 179.954,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 25,
+      "requests_with_complete_original_task": 25,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 25
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "0bbbfd2f8d30e1837d7541dbfb0d880d645028cc5fac56a3c6f958280851fa49",
+        "patch_sha256": "d6a5ec49f81e0d2df961d84da799992e7b269248d012fc9b81e66151a6a143a1",
+        "source_sha256": "039a3f530b09151a39ec5229d92807d331a82652e2888383a286fe96fc4c93be",
+        "verifier_sha256": "3c83d66169f7c57e53d96bd965a328fe8e2d417d15e1cdb2af1b16afa65f7aab",
+        "request_archive_sha256": "86b0e974fcf8682129f83e81078d7167f75c1bb98746899117bb2135c23b518b",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "1d332e41bcbd956cdfc6fd43d7b74b6333bcd7ad3bb3d52b8450b9468638d581"
+      }
+    },
+    {
+      "slot": 7,
+      "repeat": 2,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18170,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 6,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:41:02.873Z",
+      "native_actor_ended_utc": "2026-11-30T23:43:14.842Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 181248,
+        "completed_turns": 1,
+        "input_tokens": 207358,
+        "output_tokens": 3646,
+        "reasoning_output_tokens": 1178,
+        "total_tokens": 211004
+      },
+      "coding_execution_seconds": 131.969,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 15,
+      "requests_with_complete_original_task": 15,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 15
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "5cbba6a34f0e1f3cfe8306f62c287b7a6681a173353939aabcd69af3f33baada",
+        "patch_sha256": "c21dcceeda6dd12cbc8abbee7651a2d56b696f19df903f49d5d45b7fe68d1f30",
+        "source_sha256": "a1a9a1332394fd5cdcbfc3910e54b71378a908740ac9b1a9307a2b9cf5dc15f3",
+        "verifier_sha256": "0b8b489c9a82388cf71656da41e03b5715f7ae0bdc6bceaa6bee7202e9a61e05",
+        "request_archive_sha256": "1d4c07423ddcd33a2b88ec4a79f93c0d2b61a85e0532ea9fc5b6bab148043d92",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "977b1db7bace876be4a41063ceca072eb197fceccfaef2744cc7c4fddbe17d0c"
+      }
+    },
+    {
+      "slot": 8,
+      "repeat": 2,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 16574,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:41:02.872Z",
+      "native_actor_ended_utc": "2026-11-30T23:42:49.120Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 139008,
+        "completed_turns": 1,
+        "input_tokens": 157703,
+        "output_tokens": 1745,
+        "reasoning_output_tokens": 267,
+        "total_tokens": 159448
+      },
+      "coding_execution_seconds": 106.248,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "f8958b34724ad70b8687e36089f9ee5e0d94d9c6f35fdff684f2a270c3f09d29",
+        "patch_sha256": "a9219a78842193789f082df5a05b08f3f65dd67ec2db12444b4cd110ce1fc69b",
+        "source_sha256": "35d82fc2107cd3c2173d98a6eeede2a91998de0731940ebf551113ed259b250f",
+        "verifier_sha256": "0b8b489c9a82388cf71656da41e03b5715f7ae0bdc6bceaa6bee7202e9a61e05",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "1fa950f5b1f4ab66ac6b8ed66b9d8a6a08d5c2fd869a5d83219bbaef4d69531e"
+      }
+    },
+    {
+      "slot": 9,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 19636,
+        "compaction_markers": 0,
+        "token_events": 24
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:43:54.623Z",
+      "native_actor_ended_utc": "2026-11-30T23:45:42.882Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go; gofmt -w experimental/snapshot/snapshot.go; go test ./experimental/snapshot ./experimental; git diff --stat; git diff --check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 350976,
+        "completed_turns": 1,
+        "input_tokens": 387430,
+        "output_tokens": 2482,
+        "reasoning_output_tokens": 284,
+        "total_tokens": 389912
+      },
+      "coding_execution_seconds": 108.259,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "0b159f9a7df7e7ad14f0988405aecb0f37d34b7a104464c9724351f7f8564285",
+        "patch_sha256": "768c96d870ffc89f0369707a2ca8bc242ad0209059c136d9254d73490a6180c7",
+        "source_sha256": "4076c82778b57c192a914a1403add318dc08234c53e9aed82faaf12ed2e12df9",
+        "verifier_sha256": "1f24a4148f8da831901a97fd3daf1d8dc22fe237a91bb93a4d0e37e980d48d3a",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "08534bac2b65fbfb384b4bef19c8e5c3b8750eb8f7d74e886f6c9e3374820c2c"
+      }
+    },
+    {
+      "slot": 10,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24127,
+        "compaction_markers": 0,
+        "token_events": 19
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 2,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:43:54.624Z",
+      "native_actor_ended_utc": "2026-11-30T23:46:48.714Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go; grep -R \"func ErrorCode\\|ErrorCode(err\\|ErrorCode(\" -n --include='*.go' . | head -80; go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental && git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 275456,
+        "completed_turns": 1,
+        "input_tokens": 299910,
+        "output_tokens": 5674,
+        "reasoning_output_tokens": 1898,
+        "total_tokens": 305584
+      },
+      "coding_execution_seconds": 174.09,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 19,
+      "requests_with_complete_original_task": 19,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 19
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "bd8f4705b3a0a19fc73e4a9ec7ea31a17e5506a5215b34013e979b6aba034475",
+        "patch_sha256": "c6ecb47cdc84b958bed9898ae4a272f25a40f416fd3dcc85de02b4a37b4a4f00",
+        "source_sha256": "0feca4fe0ca589215c42e1fb880080077a7b3a3984e8feee976b746edf9ba9f6",
+        "verifier_sha256": "335563b4bf7279b215465f1c6d6e14828d3a7405fdb123584f2a53b9d2f5481b",
+        "request_archive_sha256": "9118cc14a08b355a1742159e80af6a300f611378c203e71f19cb141fc966448e",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "5bcc98399e784b456123d66968bd54c620fed2a7c96225286f6a6786e6edca77"
+      }
+    },
+    {
+      "slot": 11,
+      "repeat": 3,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 21862,
+        "compaction_markers": 1,
+        "token_events": 27
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 5,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 1,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 2,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:47:27.461Z",
+      "native_actor_ended_utc": "2026-11-30T23:50:49.565Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 309376,
+        "completed_turns": 1,
+        "input_tokens": 353296,
+        "output_tokens": 6310,
+        "reasoning_output_tokens": 1479,
+        "total_tokens": 359606
+      },
+      "coding_execution_seconds": 202.104,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 25,
+      "requests_with_complete_original_task": 25,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 25
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "5e67bb9b5cae17e0fe29b68a84d7c00505d29d9a8d0a827f4305273c6c762e9f",
+        "patch_sha256": "e0e5b28b2f5ab718a4b9470ada6f94f024b90eb92167b0f15cfa0cea0d4cc820",
+        "source_sha256": "fa447a94513904aa8fde8cd12c992e7daadf3611f54693c5ca1c76a08b49dc01",
+        "verifier_sha256": "75cf9beb90bd0c738b63905263e3f35073a5d2fb1cd0fe62d9aca0d6bc587933",
+        "request_archive_sha256": "de55757cd001f2398d686a810bf12cf54facdbc4f3dd964cf5935b63260b0c46",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "9109c175e810f6c60934bbf24eb6bcc914db2b513acd2be20ac41d4b20d53fd9"
+      }
+    },
+    {
+      "slot": 12,
+      "repeat": 3,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17967,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:47:27.460Z",
+      "native_actor_ended_utc": "2026-11-30T23:49:12.202Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 121344,
+        "completed_turns": 1,
+        "input_tokens": 149565,
+        "output_tokens": 1667,
+        "reasoning_output_tokens": 301,
+        "total_tokens": 151232
+      },
+      "coding_execution_seconds": 104.742,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "a3c4d72cd7f4ccda8005ce2b2f37e89e6e43a59de1997834001d36b9f53ce045",
+        "patch_sha256": "7cda6a360b67b6acb92b16dfb6ad53d582a11cd7be0f45f582622fd7fd9a562b",
+        "source_sha256": "eaed368240c11a479c4ef1c5a9f39f0dbf65506251e34697ec83e9573c6d9dd1",
+        "verifier_sha256": "c48625f0884c26ba3ae12ae082eee2a693a67cc1884c3ce139c9f1e0907ca5c7",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "8f2536cf2d1b0e1c00c9a19894f66fd377ea967a2aeb25c129e2c6daf7fba3da"
+      }
+    },
+    {
+      "slot": 13,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 15830,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": false,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/snapshot.go:9:2: \"fmt\" imported and not used",
+        "experimental/snapshot/snapshot.go:9:2: \"fmt\" imported and not used"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:51:29.596Z",
+      "native_actor_ended_utc": "2026-11-30T23:52:12.698Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 125440,
+        "completed_turns": 1,
+        "input_tokens": 137042,
+        "output_tokens": 2421,
+        "reasoning_output_tokens": 529,
+        "total_tokens": 139463
+      },
+      "coding_execution_seconds": 43.102,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "12cf1de4ace54bddcdf401999254dae74899893864ffd0e9aa247a8a953472dd",
+        "patch_sha256": "4b6af3004e27827b4450a83e0d75e8e9dcca35f7780091d29356c2b21915c209",
+        "source_sha256": "251e40ef1a1b9fde54df63593c8b1c463db6433f543be29d2c57907d7d74fd5c",
+        "verifier_sha256": "0f40b3bc8c84fb21af9e1f95a82145a49bf76282e8c5252b3336f1346a904101",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "e8a42c35e643faf71269ca3496ee9e1da79ebf02a7a0585d41fd2a68c530b6d3"
+      }
+    },
+    {
+      "slot": 14,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 17535,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:51:29.597Z",
+      "native_actor_ended_utc": "2026-11-30T23:53:31.687Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 179584,
+        "completed_turns": 1,
+        "input_tokens": 199651,
+        "output_tokens": 2561,
+        "reasoning_output_tokens": 400,
+        "total_tokens": 202212
+      },
+      "coding_execution_seconds": 122.09,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 15,
+      "requests_with_complete_original_task": 15,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 15
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "fe7603264971fb1134664dd7f8215eb1fd914d00cf3d9bc333c961c9fdfa46be",
+        "patch_sha256": "2fd15f97f0f9aaa45c04d8d7f97cca4ca0de818442f1e0e369a2ba1a23d2a971",
+        "source_sha256": "8e9852fa5f0ecd8bed73d6ab8f78742a949a9d4326136d9c9235a490ed03638f",
+        "verifier_sha256": "179f8817a8c5fbc65be8f39722db4bdf2ac6b85bd26181bebf4299cea88016a8",
+        "request_archive_sha256": "1207d7e73e89fb398fa75965d134a7c323e5ade844a78c526b8f2113b293f22d",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "c07f5eb53eb63dad4eb573eceacfe223b63d1610b4cc01ea2bd6e3177becf7b3"
+      }
+    },
+    {
+      "slot": 15,
+      "repeat": 4,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 21318,
+        "compaction_markers": 0,
+        "token_events": 21
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:54:10.244Z",
+      "native_actor_ended_utc": "2026-11-30T23:56:32.921Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 315520,
+        "completed_turns": 1,
+        "input_tokens": 344459,
+        "output_tokens": 4978,
+        "reasoning_output_tokens": 978,
+        "total_tokens": 349437
+      },
+      "coding_execution_seconds": 142.677,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 21,
+      "requests_with_complete_original_task": 21,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 21
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "a353f47c7103b7ed3f2c4d6dbeb82b4a07dd57d1ba54aff7156b714679b79368",
+        "patch_sha256": "ab5b873b5528e6ccca0f68ea2b8bf0bc82396388fd49baafbe4b96491bca9599",
+        "source_sha256": "c04afa699cc9624cb5cdfe8e9d30c82b9fbab621181c568eaae8a06c34e49032",
+        "verifier_sha256": "cda6a10b9ed2a6cd644759d2cd97d38af7a061a0086d3c235e1a2362b2e31218",
+        "request_archive_sha256": "28b42f0f6ded5d749d3d82a6e044d7831fe3fd13abd8fc54b771250768897ff8",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "336dd6832b340ad39ed3529d5b8c620c66ba0d91f3b0fe2f5dd64b0a3e6d5434"
+      }
+    },
+    {
+      "slot": 16,
+      "repeat": 4,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 19083,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:54:10.233Z",
+      "native_actor_ended_utc": "2026-11-30T23:56:14.936Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 163072,
+        "completed_turns": 1,
+        "input_tokens": 202327,
+        "output_tokens": 2674,
+        "reasoning_output_tokens": 471,
+        "total_tokens": 205001
+      },
+      "coding_execution_seconds": 124.703,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "b79b0fd527701ff146f7e9a1bc19532712106b25b4dca6e6b15b6a246ab414fe",
+        "patch_sha256": "e8a248b62f46c696fcd4b3d7cedc9a5783eec0317c4280845b02f705008532df",
+        "source_sha256": "71841fb1b6a01a5a572b0be93d8b5e7f4b970690345a6d61a4e826931942b446",
+        "verifier_sha256": "4e17b02b07c196ab0d0b6341769a3fd8e33cc30ef965a5ec126a1a02fb77f06d",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "e15165663f918e2b5917bbb1754fa5ac445b95dcb34def4919ab6a150a0fccf8"
+      }
+    },
+    {
+      "slot": 17,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 13918,
+        "compaction_markers": 0,
+        "token_events": 10
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:57:15.035Z",
+      "native_actor_ended_utc": "2026-11-30T23:58:52.183Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 98816,
+        "completed_turns": 1,
+        "input_tokens": 114255,
+        "output_tokens": 1262,
+        "reasoning_output_tokens": 315,
+        "total_tokens": 115517
+      },
+      "coding_execution_seconds": 97.148,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "11213952326370844ce8e931fa432caade86fa45988cb3885262964e0ff3052c",
+        "patch_sha256": "b4ffe948051f2079dee1bedacd56241f877e307f3ee8c7fee4995d036534aa34",
+        "source_sha256": "1169be95360c65bc16fa571279a57e492a1f8708e3d9617e0d5c0472a3ac06aa",
+        "verifier_sha256": "c71b362ddc45535387ec7293aeb752003299d98dda8f668d07188bb12963aa62",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "011525647d98a6622aa83c0174e45f9eb21cf1b948beb2afba0d4ea8f91ed2eb"
+      }
+    },
+    {
+      "slot": 18,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17362,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-11-30T23:57:15.036Z",
+      "native_actor_ended_utc": "2026-11-30T23:59:53.762Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental && git diff --stat && git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 148608,
+        "completed_turns": 1,
+        "input_tokens": 168123,
+        "output_tokens": 3040,
+        "reasoning_output_tokens": 876,
+        "total_tokens": 171163
+      },
+      "coding_execution_seconds": 158.726,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 13,
+      "requests_with_complete_original_task": 13,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 13
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "e118efec03ac645d965a3f97793110dd19cde999f59badca26a07feb6dfff99f",
+        "patch_sha256": "a7b88f272a5311d5f5356f8ca2346155c13535b7dcaabca80d7118168ad325fe",
+        "source_sha256": "e673c896a761acb0c97cc5981efddf08e41ac174de1ecfd440ff2a3e16f4d8ef",
+        "verifier_sha256": "5d8c9f9c4a48f816ece80adb49570f262ee10b3340085d417191dcc28c3a6bc1",
+        "request_archive_sha256": "320e4a725f8267a45f2a8febd9805d9bd610cd4bc55be422d924d834bd4c11ac",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "8d1a3469b4786b6129798d0d607458d0d13d10a5ddb1cf83bcf4262f2e1b5c4f"
+      }
+    },
+    {
+      "slot": 19,
+      "repeat": 5,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 19242,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:01:21.952Z",
+      "native_actor_ended_utc": "2026-12-01T00:05:17.942Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental && git status --short && git diff --stat"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 202624,
+        "completed_turns": 1,
+        "input_tokens": 243659,
+        "output_tokens": 4799,
+        "reasoning_output_tokens": 1529,
+        "total_tokens": 248458
+      },
+      "coding_execution_seconds": 235.99,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 17,
+      "requests_with_complete_original_task": 17,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 17
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "195d143832c42342494497e357c756a926b739746855c580940b0e7850e57cda",
+        "patch_sha256": "d9f4275fc3a6f2b2ab9662e0a340d73a815cae75acf4360d0a77517e192dd264",
+        "source_sha256": "233b5c9697978d1686e057db5be0ebdb856e1599e5e1ab5df8802a26561c3a8f",
+        "verifier_sha256": "31c6021b6e2002f0f330b31f9c6c859c8ee2616c9379508dc15f1b98d2aee1df",
+        "request_archive_sha256": "b12530d421ad0f2c75257d9b51669d82f986e60f3f20a47be468a5fa054d4ad9",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "596fd48d3c4d90e3acc009a3f6064c3806ae8f4dd82abbb9ac90fdb1a1f179da"
+      }
+    },
+    {
+      "slot": 20,
+      "repeat": 5,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16994,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:01:21.951Z",
+      "native_actor_ended_utc": "2026-12-01T00:04:21.791Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental && git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 141568,
+        "completed_turns": 1,
+        "input_tokens": 181201,
+        "output_tokens": 3144,
+        "reasoning_output_tokens": 715,
+        "total_tokens": 184345
+      },
+      "coding_execution_seconds": 179.84,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "701caef18004271d0d1414446d60ea77c2ef232cfe97787748883b991dee12b1",
+        "patch_sha256": "97ba6fe5dc534e88cd621522ef883591654095835077010ed48da7126fe45a8c",
+        "source_sha256": "145f69976e88f31d1fabdbc981018a0110f918a8b9a5d2e0963ce4aa6d0491ee",
+        "verifier_sha256": "7e38e2b52d1474542883db46bfdfc480a3e4da9f71992a7ec0c94815ec31782e",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "27b23746a5b69ed858181e5635ef00b5cd3a0ee1054b298f83eb7ed73b54c891"
+      }
+    },
+    {
+      "slot": 21,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19120,
+        "compaction_markers": 0,
+        "token_events": 10
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": false,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/snapshot.go:9:2: \"fmt\" imported and not used",
+        "experimental/snapshot/snapshot.go:9:2: \"fmt\" imported and not used"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:19:37.500Z",
+      "native_actor_ended_utc": "2026-12-01T00:20:17.632Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 80640,
+        "completed_turns": 1,
+        "input_tokens": 125663,
+        "output_tokens": 2181,
+        "reasoning_output_tokens": 491,
+        "total_tokens": 127844
+      },
+      "coding_execution_seconds": 40.132,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "0aa2a25327964c2d965399ce276ee8043bc40ba0afcc7c0a30e96f7515cba6be",
+        "patch_sha256": "796e8de1b317b3ec7b7e6c1130f9d201d613ef67ee3389f43420bd77ce2215ac",
+        "source_sha256": "4ae85c521fba79def78e5166420b4bbf76a9015c2b078ad159e47a537981f79f",
+        "verifier_sha256": "0f40b3bc8c84fb21af9e1f95a82145a49bf76282e8c5252b3336f1346a904101",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "2eddf69a3541a4c839b4547c950a4a2695f99bde35d09048c0fbba50706f6d70"
+      }
+    },
+    {
+      "slot": 22,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 16282,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 2,
+      "context_data_saved_rows": 2,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:19:37.501Z",
+      "native_actor_ended_utc": "2026-12-01T00:22:21.223Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 164352,
+        "completed_turns": 1,
+        "input_tokens": 198857,
+        "output_tokens": 2640,
+        "reasoning_output_tokens": 433,
+        "total_tokens": 201497
+      },
+      "coding_execution_seconds": 163.722,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 15,
+      "requests_with_complete_original_task": 15,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 15
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "15ebdd0926e794d8cb1a2102df8f30f60e272b550e1f4ef1c57e64a659b3ee76",
+        "patch_sha256": "d957173437d9f408aacc6c59e4b203bce7f7f9e36e749610ee30f1122c3971e5",
+        "source_sha256": "6b092bc08f50d8f1c029bd11bfae393840b76b1735951ecfe692c38cfd49dbef",
+        "verifier_sha256": "505269c8992292a1fda750d437486b5c145644e9260b801a2e5af38434f43c65",
+        "request_archive_sha256": "9914f6bce56fee642b8e8f5d28366e7951c6ad41a3cb6cd31f17f9e918d53fbe",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "59d9a6fc849292b866768eb06e54a595f659f7688243d94d5feef70104fac327"
+      }
+    },
+    {
+      "slot": 23,
+      "repeat": 6,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 20025,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 1,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:23:03.871Z",
+      "native_actor_ended_utc": "2026-12-01T00:25:37.985Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 191744,
+        "completed_turns": 1,
+        "input_tokens": 229047,
+        "output_tokens": 3947,
+        "reasoning_output_tokens": 960,
+        "total_tokens": 232994
+      },
+      "coding_execution_seconds": 154.114,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 17,
+      "requests_with_complete_original_task": 17,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 17
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "a743c42d31b9ed96ff76e9fc40d57cfb2ca07edeb0c4a15b794b96af7f8ac8ba",
+        "patch_sha256": "a77fac2c49689705aac836398b78f68ace6c60a7906c8f9a77e5e39a86696b4a",
+        "source_sha256": "4d8c8d32c9ea58356d6452163c68071ac0de121c213e8d6b8c3b2119109efe9f",
+        "verifier_sha256": "940e864beeb1c73c825457765ad12833a50d9ed01fe556cdac7e08ae37eab1b3",
+        "request_archive_sha256": "fb9b657311947574f4a97819a5ef4e7fde7b45fa8684cdd63e7686f468464678",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "e73f611ec1f2ea07e3dbfbcee4cc884b845b4dec806ac29837cfcf6f42531bf8"
+      }
+    },
+    {
+      "slot": 24,
+      "repeat": 6,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 15505,
+        "compaction_markers": 0,
+        "token_events": 9
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:23:03.870Z",
+      "native_actor_ended_utc": "2026-12-01T00:24:47.433Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 91776,
+        "completed_turns": 1,
+        "input_tokens": 108760,
+        "output_tokens": 1818,
+        "reasoning_output_tokens": 387,
+        "total_tokens": 110578
+      },
+      "coding_execution_seconds": 103.563,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "f89a336e6e18f5305697ac432ca6cd162a8f66058a73cd2c6f272252568cf146",
+        "patch_sha256": "d3b7c2ddfd5c62863cc3ad03ece2031f2933567330d52f4087976095af69b163",
+        "source_sha256": "3c70ac6c3c2fe96030627a05ae75faf4bf7d62f334a2ac636f4e6740ee69ff1d",
+        "verifier_sha256": "893ef3b5d93c418918009a47bc03d6fc9ed60dcfbe36523aed3008da337ff53f",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "6f41f7cb94d1de738652cfc65cf676cb7cd43bcb975c5325478ffb4ea2ad44da"
+      }
+    },
+    {
+      "slot": 25,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 13584,
+        "compaction_markers": 0,
+        "token_events": 10
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:26:20.715Z",
+      "native_actor_ended_utc": "2026-12-01T00:28:01.012Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 96640,
+        "completed_turns": 1,
+        "input_tokens": 112029,
+        "output_tokens": 1158,
+        "reasoning_output_tokens": 167,
+        "total_tokens": 113187
+      },
+      "coding_execution_seconds": 100.297,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "6930987861a28a31bbce018c86d6942afeb13ded06a9d3311372ec7cbf543c3b",
+        "patch_sha256": "265273d624202749b413a3ae0101a1226fb581b1f1522096fdb22dae4297f95d",
+        "source_sha256": "1b6a768d22a49a9cf9ae6e32556454886e162b5c9acdf514b76af016a7c0ea31",
+        "verifier_sha256": "179f8817a8c5fbc65be8f39722db4bdf2ac6b85bd26181bebf4299cea88016a8",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "3c320fe736383eee480db398916a31d37abf0bc68b2148c5381b72a1fbe9bebd"
+      }
+    },
+    {
+      "slot": 26,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17416,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:26:20.715Z",
+      "native_actor_ended_utc": "2026-12-01T00:28:20.184Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 164352,
+        "completed_turns": 1,
+        "input_tokens": 184100,
+        "output_tokens": 2822,
+        "reasoning_output_tokens": 523,
+        "total_tokens": 186922
+      },
+      "coding_execution_seconds": 119.469,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 14,
+      "requests_with_complete_original_task": 14,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 14
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "b943fd2dcf70bf442f36246bab42d2d9222675442196e16594fa5e5cf196965c",
+        "patch_sha256": "140fac1e4c2e025898360fddae7197f1b4aa616f10d2c657c48ef8ea4234a3c1",
+        "source_sha256": "66919a0189b29fd67a5fcb2eaff3af80b7718a7d60f5694c516b97ab54c41c05",
+        "verifier_sha256": "8d513806340a1358a06b2b02eee0f6e74c2fb87a1143d24844f3f87fbd30f1a3",
+        "request_archive_sha256": "f7cb1c10ce742da906cfc14f151cdd411907c4223060c8397c56e51a0f663ffc",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "dcdc9ea7c45045deb376467574f55380109e4f48ad8df7a3f0712ae9c73d3cd0"
+      }
+    },
+    {
+      "slot": 27,
+      "repeat": 7,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 22381,
+        "compaction_markers": 1,
+        "token_events": 23
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 1,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:29:02.520Z",
+      "native_actor_ended_utc": "2026-12-01T00:31:08.397Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 258816,
+        "completed_turns": 1,
+        "input_tokens": 299925,
+        "output_tokens": 8088,
+        "reasoning_output_tokens": 2182,
+        "total_tokens": 308013
+      },
+      "coding_execution_seconds": 125.877,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 21,
+      "requests_with_complete_original_task": 21,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 21
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "5e085443fb0181cfd3a740e23b9e5f30a5674d44d0d986a57fcf392934b9665f",
+        "patch_sha256": "15dadc76b2af61ea88e5c52ef8876be9c2b4fb1eba17af5448e4f342b34a906e",
+        "source_sha256": "9ac169e954fbb38d9d88b22c9cf5a30a8a97dcb625e731886463d89ba31974ae",
+        "verifier_sha256": "88caf1f72f168bdc2b2090d28438d1b71fafbca29aba105087b32e7a838a69d1",
+        "request_archive_sha256": "4e0b91fece6499c1b5515549bb6e4ec5c1664a3de042af0cc8b056e0a7a71fb9",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "a1f84a81dff5ac77e45557fa5edf36a07444a9b00e1a238d39f117a185f3fbf5"
+      }
+    },
+    {
+      "slot": 28,
+      "repeat": 7,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16617,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:29:02.519Z",
+      "native_actor_ended_utc": "2026-12-01T00:30:49.326Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 132608,
+        "completed_turns": 1,
+        "input_tokens": 149470,
+        "output_tokens": 1981,
+        "reasoning_output_tokens": 288,
+        "total_tokens": 151451
+      },
+      "coding_execution_seconds": 106.807,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "bea9f85418e5263558ef9aeabf60c2fc450f13421ecfd056d5e972a5465a55e2",
+        "patch_sha256": "6299e03b5e0a7359e91b86017e80be776d96411a061eefb1fef6a7819dbeafbb",
+        "source_sha256": "d82bc8aa9430e475daab20964b37a15c2fa1b770d14c4298dd95e2e70e145e02",
+        "verifier_sha256": "fce61995992e6889ec0ca858683a0cd306124d9cf5d7d6885a6380a296979aa2",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "23179c1df5d0ee3247fa60781be92039272887f0bc627da430f9d4765fe845e9"
+      }
+    },
+    {
+      "slot": 29,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16047,
+        "compaction_markers": 0,
+        "token_events": 9
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:32:02.528Z",
+      "native_actor_ended_utc": "2026-12-01T00:32:35.795Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 78976,
+        "completed_turns": 1,
+        "input_tokens": 96274,
+        "output_tokens": 1772,
+        "reasoning_output_tokens": 502,
+        "total_tokens": 98046
+      },
+      "coding_execution_seconds": 33.267,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "cb40a697182980fb33197a35d60ef6bf520db579d5ec44c685dd52907b15ed98",
+        "patch_sha256": "20010723821ca05172592c9b4bd2e98ec9e270c8bad1bb724a877c0aed092183",
+        "source_sha256": "a7bf7f225974348f86d71fe976a15027e61120870668963351244d869b0a5d76",
+        "verifier_sha256": "445e3c26b0c8592d256332c4ac1f7e0b29e7c7929c1767c1a7225bc01be62f3d",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "7da3f9ba974364599c6a9953c523b1eff7b7796f86d7966dfce1ae3a3bf84471"
+      }
+    },
+    {
+      "slot": 30,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 19825,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 5,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:32:02.529Z",
+      "native_actor_ended_utc": "2026-12-01T00:33:53.236Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 156672,
+        "completed_turns": 1,
+        "input_tokens": 178641,
+        "output_tokens": 3233,
+        "reasoning_output_tokens": 1070,
+        "total_tokens": 181874
+      },
+      "coding_execution_seconds": 110.707,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 13,
+      "requests_with_complete_original_task": 13,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 13
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "caca81dbfbd18c4c007862ed1202d33e86e221ee5235cd7bd20f200e454f9b81",
+        "patch_sha256": "39d9bdf36ebab8a79c754a9f4d3f389f7386a6baf47f2619f4671319663cbd55",
+        "source_sha256": "0af6bd9079b041697a39f5de83abbd9e9bb1f4cb9779492ce3e22f5fed32a34d",
+        "verifier_sha256": "75cf9beb90bd0c738b63905263e3f35073a5d2fb1cd0fe62d9aca0d6bc587933",
+        "request_archive_sha256": "97a5bca4a8923f91b19816a20b4ac5ae63bea60aef73e7c3a014e517c553ef10",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "921c443fd20168cbbfa385cd3154ac711a5940f45847c9a33c472abada995a17"
+      }
+    },
+    {
+      "slot": 31,
+      "repeat": 8,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 21957,
+        "compaction_markers": 0,
+        "token_events": 23
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 7,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:34:35.111Z",
+      "native_actor_ended_utc": "2026-12-01T00:37:28.557Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental && git diff --check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 302208,
+        "completed_turns": 1,
+        "input_tokens": 345944,
+        "output_tokens": 5201,
+        "reasoning_output_tokens": 1386,
+        "total_tokens": 351145
+      },
+      "coding_execution_seconds": 173.446,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 23,
+      "requests_with_complete_original_task": 23,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 23
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "d77c68c662a7f08cde5028f90cc424c7eeaf09373b0226e6609e3b99408ef93e",
+        "patch_sha256": "b1389906f89c19155fd3b3e218e82c3f83a5247e45ae653a26a9238c75d79c05",
+        "source_sha256": "07a3fe295a35c8ce2f4486a92a61197dd043ac95297b78fa89820bd13aaec52d",
+        "verifier_sha256": "505269c8992292a1fda750d437486b5c145644e9260b801a2e5af38434f43c65",
+        "request_archive_sha256": "48668f73ba5d0849e3b194e9c418ad61942188ae7f7e30621c1ffc28eca9121a",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "ddf1d8605b1e8a62603c13212f0e310ccfe7b3b1a4f4682982dbf5a470cae902"
+      }
+    },
+    {
+      "slot": 32,
+      "repeat": 8,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 17447,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:34:35.110Z",
+      "native_actor_ended_utc": "2026-12-01T00:36:23.679Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 122240,
+        "completed_turns": 1,
+        "input_tokens": 141309,
+        "output_tokens": 2209,
+        "reasoning_output_tokens": 373,
+        "total_tokens": 143518
+      },
+      "coding_execution_seconds": 108.569,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "b361bf4ed5674637595a8d849996177fe7ebfc83b40d8feae7eb796831fabd30",
+        "patch_sha256": "9f1eb819051795f1d60b376e9224b5cd5630437533b4af6471108072768419bc",
+        "source_sha256": "8ca08b5f1a2a09a10fbdec8aac5e7829fcf8e71968bdfc2ebf297e1ce36818d2",
+        "verifier_sha256": "1f24a4148f8da831901a97fd3daf1d8dc22fe237a91bb93a4d0e37e980d48d3a",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "3874903acdf3a8dc3c71649bab9cedfc67a943a71a855f3bb8d0c7abed93e20f"
+      }
+    },
+    {
+      "slot": 33,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 16075,
+        "compaction_markers": 0,
+        "token_events": 11
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:38:18.365Z",
+      "native_actor_ended_utc": "2026-12-01T00:40:04.188Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 114688,
+        "completed_turns": 1,
+        "input_tokens": 134766,
+        "output_tokens": 1790,
+        "reasoning_output_tokens": 281,
+        "total_tokens": 136556
+      },
+      "coding_execution_seconds": 105.823,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "b1191a70bb890a90c7313e36b5c621bb321bcc0c4f59d42d28f61f4f6a0893f0",
+        "patch_sha256": "1cb07b297724a1ed68f260df5b1cdbb59aa801faf6f44589bcc187ffa760c51e",
+        "source_sha256": "8dc3c2894cb0fd26589ac1c4b966d795e80be5dbf664e65d56e63a7828a83191",
+        "verifier_sha256": "c71b362ddc45535387ec7293aeb752003299d98dda8f668d07188bb12963aa62",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "e6943030741c3167cfb70aeb217d2900dabfd5ba9c01040c559e938dbd7393b4"
+      }
+    },
+    {
+      "slot": 34,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17146,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 4,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:38:18.366Z",
+      "native_actor_ended_utc": "2026-12-01T00:40:16.220Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go && gofmt -w experimental/snapshot/snapshot.go && go test ./experimental/snapshot ./experimental && git status --short"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 134528,
+        "completed_turns": 1,
+        "input_tokens": 163472,
+        "output_tokens": 2673,
+        "reasoning_output_tokens": 414,
+        "total_tokens": 166145
+      },
+      "coding_execution_seconds": 117.854,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 13,
+      "requests_with_complete_original_task": 13,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 13
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "53cbae1add174a031e36d69831941feb16d4244d2012f5dd7629900ca38db7d0",
+        "patch_sha256": "c1f5eb908295f0378b100828ac0bcab2e49d5f39945516bcdf2794a698cd3f19",
+        "source_sha256": "9a60a1c7deea98572fda4eb66ccc40046e540f57f087546eef8581742cfaf028",
+        "verifier_sha256": "344bf90bdfbfc1f1e20d0426dec960f3537cbd98c3cc91c5ed6a3f75ce3b9c50",
+        "request_archive_sha256": "1509919a89faa9350e0c0fce4d5887ac44174601edddfe1b8458a27374986734",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "d8447e481e31da03e7f55e80dbf946135d0f18461118699bffccf4473d9c1d3a"
+      }
+    },
+    {
+      "slot": 35,
+      "repeat": 9,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 20183,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 1,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:39:10.639Z",
+      "native_actor_ended_utc": "2026-12-01T00:40:13.017Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [],
+      "agent_usage": {
+        "cached_input_tokens": 173440,
+        "completed_turns": 1,
+        "input_tokens": 196112,
+        "output_tokens": 3240,
+        "reasoning_output_tokens": 640,
+        "total_tokens": 199352
+      },
+      "coding_execution_seconds": 62.378,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 15,
+      "requests_with_complete_original_task": 15,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 15
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "471a990f3a13651df1b15aa76055431ab91a6dcbe04b289f25fd5e166a993e65",
+        "patch_sha256": "035a3f4fd6e79a04e567cb25048417036fcb172b5077e7217d746f78b500516e",
+        "source_sha256": "41fb86c6ce7c9f1fdded1b4bbb315f29835060b84e641c7ed562e2d96dc5a1f7",
+        "verifier_sha256": "14b3c232437cde1523ccbc79feaf1ea79d06fa4015c4c6dffbd0c912379e64c4",
+        "request_archive_sha256": "c4ede86efe30236e183d910afa67ec509f23b10a66ff4868d1803b6c5ed4a111",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "158c102661d6750e2bb61a456fdfc272e1d0b0baa3f99a074c027eeef63771d0"
+      }
+    },
+    {
+      "slot": 36,
+      "repeat": 9,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16084,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:39:10.637Z",
+      "native_actor_ended_utc": "2026-12-01T00:41:29.314Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "sed -i '/\"fmt\"/d' experimental/snapshot/snapshot.go; gofmt -w experimental/snapshot/snapshot.go; go test ./experimental/snapshot ./experimental; git status --short; git diff --stat"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 139008,
+        "completed_turns": 1,
+        "input_tokens": 177846,
+        "output_tokens": 2423,
+        "reasoning_output_tokens": 657,
+        "total_tokens": 180269
+      },
+      "coding_execution_seconds": 138.677,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "db6c50f7795ad559d759adb5bf3842b13984c741aa47203f71f8795fb1704dfd",
+        "patch_sha256": "6dd074d3b66ac67e4d58575a412d2c011bb3552bf2b85f69a7ce7c5e13965659",
+        "source_sha256": "b53f476de56d01a15e073c8e92cc45ea1ca88135c149ceea1364e9fed9d95ca9",
+        "verifier_sha256": "0728e81c888fb1eea8e28d456c10c13e49fb83d48ad9537d4e1013a265b068b1",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "368d71b95fa9c4ccedfb1bfe7d4d027f07d6e4dc312fb88aa9a6d21b09a54e8b"
+      }
+    },
+    {
+      "slot": 37,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16877,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:33:46.539Z",
+      "native_actor_ended_utc": "2026-12-01T00:35:36.147Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 121088,
+        "completed_turns": 1,
+        "input_tokens": 143977,
+        "output_tokens": 2225,
+        "reasoning_output_tokens": 517,
+        "total_tokens": 146202
+      },
+      "coding_execution_seconds": 109.608,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "94572cf75e4a39760df59461562be5ca8ba0f13fe944ef1d3e0a690589673695",
+        "patch_sha256": "31f33fd684e4318c61f1b97da8bf15097af0023afca009b076bca078c167274b",
+        "source_sha256": "d97352f79e93a03be87694c5df13488f2ca6d227ded6a9ed17a2b72febee103b",
+        "verifier_sha256": "1b7c7a5a957f1861daefe6c5ada52746bdb4e0f4f8b77ab7dc2351f494c6918d",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "146f8dbe97f54fb36b42bd0c2de8b7faa9c78eee2280145d60d6a09fd394c285"
+      }
+    },
+    {
+      "slot": 38,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 23776,
+        "compaction_markers": 1,
+        "token_events": 28
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 8,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 1,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 1,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:33:46.540Z",
+      "native_actor_ended_utc": "2026-12-01T00:37:23.628Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "tail -8 experimental/snapshot/snapshot.go; gofmt -w experimental/snapshot/snapshot.go; go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 124
+        },
+        {
+          "command_lines": [
+            "grep -R \"func ErrorCode\" -n experimental api; grep -n \"func (c \\*Coordinator) Restore\\|insufficient_memory\\|EOF\" experimental/snapshot/snapshot.go; go test ./experimental/snapshot"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 337664,
+        "completed_turns": 1,
+        "input_tokens": 375059,
+        "output_tokens": 8291,
+        "reasoning_output_tokens": 2676,
+        "total_tokens": 383350
+      },
+      "coding_execution_seconds": 217.088,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 26,
+      "requests_with_complete_original_task": 26,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 26
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "c3d4b611d3646022ae97d579563d4b23911937246940c2ba3dde7106ed592f39",
+        "patch_sha256": "e740970e88ff1e3e968bc722a0b74597c9c61b1d6380fa27ff9929fefe120921",
+        "source_sha256": "15d37b8c9605bfd414f61f672ef0a1731ffeddcb37e3806421fbd246d909caaa",
+        "verifier_sha256": "bcb7d82d8569d75651e5ea8c944071cbf134583bbd889169a750ad8a4bbe0a53",
+        "request_archive_sha256": "71d240e83353c2d480269e32e6c3ba8bd00fb3d68861c23ed759c2f1f8877416",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "1b4426aee722429fabc6e2df1d2c5ee68998e315b490216f09030c176394a236"
+      }
+    },
+    {
+      "slot": 39,
+      "repeat": 10,
+      "arm": "adapt",
+      "context_window": 48000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 21340,
+        "compaction_markers": 0,
+        "token_events": 15
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicErrorCodeConsumerCompiles"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreErrorCode"
+          ],
+          "compilation_blocked": false
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": false,
+      "canonical_build_error_lines": [],
+      "failed_canonical_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "context_data_saved_files": 1,
+      "context_data_saved_rows": 3,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:30:27.334Z",
+      "native_actor_ended_utc": "2026-12-01T00:32:55.313Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command_lines": [
+            "go test ./experimental/snapshot ./experimental"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 188032,
+        "completed_turns": 1,
+        "input_tokens": 222325,
+        "output_tokens": 3757,
+        "reasoning_output_tokens": 876,
+        "total_tokens": 226082
+      },
+      "coding_execution_seconds": 147.979,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 15,
+      "requests_with_complete_original_task": 15,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {
+        "default": 15
+      },
+      "actual_stock_tier_unknown": false,
+      "evidence": {
+        "result_sha256": "6ab6a8e0d7f1b894709c49bc3eb68b613be4f2de81700439614a5d914c41f941",
+        "patch_sha256": "e309242194b995d1723ddb95544ca55b682f9282832feec459b056f072029d15",
+        "source_sha256": "388a4f865a7612aa1df03703f3facd00341b04c359ded1e7f634d976d0a94572",
+        "verifier_sha256": "97462d5aaf71e04cb5f0a55e55469d168ae3e07f840dbf45deda4e630d1da1d7",
+        "request_archive_sha256": "9d49e2c4fb34c29c5b1ee3f492a634bd8bd4cd16bc13ab4bc010217583b16e13",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "3a0c0d2bf09a0f6f71ea5c0584dc5e13b2b580ef246a43e535adf7d674abb0a0"
+      }
+    },
+    {
+      "slot": 40,
+      "repeat": 10,
+      "arm": "stock",
+      "context_window": 24000,
+      "canonical_reward": 0.0,
+      "generation_attempt": "0001",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          22800
+        ],
+        "peak_recorded_input_tokens": 13742,
+        "compaction_markers": 0,
+        "token_events": 9
+      },
+      "primary_memory_contract_pass": false,
+      "public_contract_checks": {
+        "api": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        },
+        "matching": {
+          "status": "pass",
+          "passed_tests": [
+            "TestDiagnosticIdentityBeforePosition",
+            "TestDiagnosticPositionalFallback",
+            "TestDiagnosticPartialUnknownSkipped"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memory": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [
+            "TestPublicInsufficientRestoreReturnsError"
+          ],
+          "compilation_blocked": false
+        },
+        "gzip": {
+          "status": "pass",
+          "passed_tests": [
+            "TestPublicIncrementalIsValidGzip"
+          ],
+          "failed_tests": [],
+          "compilation_blocked": false
+        },
+        "memorycode": {
+          "status": "fail",
+          "passed_tests": [],
+          "failed_tests": [],
+          "compilation_blocked": true
+        }
+      },
+      "runtime_memory_probe_evaluated": true,
+      "canonical_build_failed": true,
+      "canonical_build_error_lines": [
+        "experimental/snapshot/coordinator_test.go:508:51: undefined: snapshot.ErrorCode",
+        "experimental/snapshot/coordinator_test.go:656:51: undefined: snapshot.ErrorCode"
+      ],
+      "failed_canonical_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "context_data_saved_files": 0,
+      "context_data_saved_rows": 0,
+      "context_hook_metadata": {
+        "missed": 0,
+        "catalog_attached": 0,
+        "drained": true
+      },
+      "explicit_note_read_command_patterns": 0,
+      "note_read_pattern_limit": "Narrow command pattern only; absence is not exhaustive proof that stored data was never read.",
+      "native_actor_started_utc": "2026-12-01T00:30:27.333Z",
+      "native_actor_ended_utc": "2026-12-01T00:32:13.497Z",
+      "actor_test_files": [],
+      "visible_go_test_commands": [
+        {
+          "command_lines": [
+            "go test ./experimental/..."
+          ],
+          "exit_code": 0
+        }
+      ],
+      "agent_usage": {
+        "cached_input_tokens": 82560,
+        "completed_turns": 1,
+        "input_tokens": 97765,
+        "output_tokens": 1582,
+        "reasoning_output_tokens": 302,
+        "total_tokens": 99347
+      },
+      "coding_execution_seconds": 106.164,
+      "actual_prompt_sha256": "7a5e15201e4bbf1e004353223f931d27c56cab96b36efcb0d7037e657b86cf50",
+      "native_base_instruction_sha256": [
+        "e52174f354e3970ad8de5935fff8d04ddf2890a35659283d163befb56490198c"
+      ],
+      "captured_requests": 0,
+      "requests_with_complete_original_task": 0,
+      "task_retention_note": "After compaction, absence of verbatim task is not by itself proof that a requirement was lost; summaries and stored state require separate analysis.",
+      "requested_service_tier": "Fast/priority",
+      "reported_response_tiers": {},
+      "actual_stock_tier_unknown": true,
+      "evidence": {
+        "result_sha256": "170724b10e3c5056154196b9fe37908d6b8f424ab04db4359d74ad414a129ce7",
+        "patch_sha256": "e442d24e4eb3e3ca2d6985da5f53bb7dc17d30b2272fd2094ba523eeaa689f51",
+        "source_sha256": "583f5556acfb1048e592639e4c3fb00a5fd344403e51e16b1ae72acc2984a918",
+        "verifier_sha256": "7cf9565c26ddb830db3c45d465c0dc0eb74f6667749f0830c78bfc9affe394ec",
+        "request_archive_sha256": "5e279df5ef8ae93634431672b8ff5917ad53ecad62f493635a8963f04dafc291",
+        "start_proof_sha256": "26fbdda0fdea4c96372883be15fa7c47f4e57500072b6d405ece7676deaf7892",
+        "probe_result_sha256": "b9a054809d3ecc50199d7e3a326ae0aae80988fcc277ca58b4394aef2361df45"
+      }
+    }
+  ],
+  "excluded_generations": [],
+  "audit": {
+    "passed": true,
+    "checks": 613
+  },
+  "original_benchmark_scores_changed": false,
+  "resource_analysis_note": "Exploratory descriptive resource summaries added after initial scores; they do not change the registered primary contract or canonical grading.",
+  "measurement_plan_sha256": "bf174f75488c6fddd36d5854b141c1f2e52a6736f1e4acde8ea97b37fe0501f7",
+  "limitations": [
+    "One selected Wazero repair case, not general benchmark accuracy.",
+    "No exposed sampling seed; repeats are independent generations, not seed matched.",
+    "Initial concurrency 2; effective maximum 4 after the recorded user speed amendment. Timing comparisons are exploratory.",
+    "24K need not force compaction; do not claim a context stress test without recorded events.",
+    "No semantic rerolls. Quota/infrastructure interruptions are retained separately; missing grades excluded."
+  ],
+  "manual_resolution": {
+    "verified": true,
+    "canonical_linux_reward": 1,
+    "native_tests_passed": 81,
+    "excluded_from_actor_denominators": true,
+    "combined_patch_sha256": "6530b4bb5592608e76bd33f318f7a5f59dd90b34cc4147088d0c04eae7c05b25"
+  }
+}

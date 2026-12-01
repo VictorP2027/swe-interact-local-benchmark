@@ -1,0 +1,24 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "README.md": "10bb699c8df8112498af6338e4f7d7994ded7053916d770cdf3bc4e8247155a8",
+    "FOLLOWUP.md": "b7fe3b2795ebb812612d1245b9e828e281942e08a521956dddc6c9973c19ca8d",
+    "analyze.py": "cdfc78aac674f31d4e8e305e1af0f8355f6144ef444b0884076cbceced4c76d2",
+    "SOURCE_MANIFEST.json": "986c27eb242b4046f081a64e5012bbd265f19b7ff574740d79e7234b79401554",
+    "findings.json": "bf0c649b9197d64c12df78279f3c34e446629cd72b08bca3ea08e5fe887be44f",
+    "TABLES.md": "8dab6c695dff15dde7d334ac90e433943aac58d16e4f89151c2724e194c98f1d",
+    "data/context-repair.json": "a7d47470dd389686206d01daeeda6a0877996f84b73e6f25bc49b6de21207908",
+    "data/instruction-analysis-plan.json": "48ca791c9692b7d80996592d70add9ac238dd4068cbb459d0cef4b1aeeca5969",
+    "data/instruction-controls.json": "75396c8d8b7c89493e95635894a27cd7b14121f95aa941e992870793d6a3100c",
+    "data/instruction-protocol.json": "eded189e3233fd7dd8094af418abe91020d4fc61ffd3ccd58a0b8aed6377d01a",
+    "data/instruction.json": "599b567558ba33e12e1ac49be470b314353883806ee4d5019c51cca477db41ea",
+    "data/kcp-lifecycle.json": "0bd3a2f2255d0ce7205c972d8ab4d434a1de1220c6fa949d8765bb7305cac767",
+    "data/kcp-replay.json": "f73b82bb042f0870b2f376354209971604b7d306bbb904c63c10e1a7d0d452f7",
+    "data/memory-linux.json": "c16e7c8a46dd4696c41dbd46f326a6e6fd4631ce3bf5731b3721f46851b94dd0",
+    "data/memory-native.json": "05bacee9c701dffd477be1a77188cf7be7e0a2779d5c0d626a3cf4833f11fd5b",
+    "data/stock-analysis-plan.json": "67eb6df2dbf5412264edaea9032a5e0c42089c0246a8cf30fa2f2e0339bc9e40",
+    "data/stock-controls.json": "4d988f0019a4269b1c4e4ae718fc45201357b98faf6fb190c374b476a0db5652",
+    "data/stock-protocol.json": "51427125e4f2a328f8506560004d7ee9ed7e562ec3af04399feda5c34bbf11d3",
+    "data/stock.json": "0bc2ae8c2c06e35ec7ced7e54b495e7b00b87f45a9017151bccd512d8d4a0e5b"
+  }
+}

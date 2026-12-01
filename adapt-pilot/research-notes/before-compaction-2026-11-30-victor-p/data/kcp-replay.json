@@ -1,0 +1,856 @@
+{
+  "diagnostic_only": true,
+  "canonical_scores_changed": false,
+  "original_artifacts_unchanged": true,
+  "new_model_calls": 0,
+  "image_id": "sha256:42eeb7153103d8824d05fea1a5df51adaa6d7c50c363b1cb7ab1b3502d50fe71",
+  "go_version": "go version go1.25.5 linux/amd64",
+  "platform": "linux/amd64 Docker on macOS ARM controller",
+  "rows": [
+    {
+      "label": "echo-stock-original",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [],
+      "timed_out": true,
+      "failure_lines": [
+        "panic: test timed out after 8s"
+      ],
+      "seconds": 40.677,
+      "log_sha256": "8690a934a483f1e301b367e759ea06efb6c4918eeea922a257c8e83cafa7aa3d"
+    },
+    {
+      "label": "echo-stock-wakeup-fixed",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 3.142,
+      "log_sha256": "68484b593a4c46065e857cc6b0ed33bd8b687032490bf8d155822e3b6f7b58f2"
+    },
+    {
+      "label": "echo-adapt-control",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxOpenAcceptAndEcho"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 3.107,
+      "log_sha256": "05dfd0fd9546e569a7a1fcb1b7d04f7fc7feabae661bfd01e1b403899515a54b"
+    },
+    {
+      "label": "snmp-stock-original-01",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 3.147,
+      "log_sha256": "9cd1f687a7189f3bb310e21f4e7a5acd78c969134707e255c2116b8ffccc4bae"
+    },
+    {
+      "label": "snmp-adapt-original-01",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 3.148,
+      "log_sha256": "563afd817dccbe50f75466cd63d276d312a90fd91f8529bbc89c81c2921f617e"
+    },
+    {
+      "label": "snmp-adapt-original-02",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.006,
+      "log_sha256": "6494b3f8b1e607e8c2d206c5d401b52909cd6e124f5d4f09e66454075416d374"
+    },
+    {
+      "label": "snmp-stock-original-02",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.993,
+      "log_sha256": "a3b6e81f3ca6d552677037744862575e360b53ac3bf4bf1c12251b442b699be0"
+    },
+    {
+      "label": "snmp-stock-original-03",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.026,
+      "log_sha256": "9bfafb2c4aae9a9fd542852cdcad101416d47161ccbde8ae6e6480876bf53345"
+    },
+    {
+      "label": "snmp-adapt-original-03",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.002,
+      "log_sha256": "ddf4ec510982b8a91da94a88d56a3478904be66cfb426343dc9c4b023b8334a1"
+    },
+    {
+      "label": "snmp-adapt-original-04",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.01,
+      "log_sha256": "b66f2ba15fd38285c507023189bc0f6be3bba134c980fe090f98ad879d441d57"
+    },
+    {
+      "label": "snmp-stock-original-04",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 0.975,
+      "log_sha256": "0ce08a235241ce053ba2ce991dd5ed11e35da3e2d60536e8df8e05d3aa993f81"
+    },
+    {
+      "label": "snmp-stock-original-05",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 1.041,
+      "log_sha256": "2222effe45d33b4d2624d0d97fa02f7f9f3441caa50aca35f7b27eac761d160c"
+    },
+    {
+      "label": "snmp-adapt-original-05",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.046,
+      "log_sha256": "aec7eecb12661bcc18ee9d2bd3f4c207283e89c0edf3b15334a28bdee763f48a"
+    },
+    {
+      "label": "snmp-adapt-original-06",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.992,
+      "log_sha256": "4c3bcb1471ffb8c28801b4f24cd4944568bd8619ab8ac7b017e2a7e0db894582"
+    },
+    {
+      "label": "snmp-stock-original-06",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.002,
+      "log_sha256": "7bb02f42ef17e393011e5152c4868f205a53baf9ab4fd7105c1e90cb0180e3ac"
+    },
+    {
+      "label": "snmp-stock-original-07",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.025,
+      "log_sha256": "38c3ed2bf95ecae78bfecc1cbe0de26aecd25223086a0c278ffeae9a10765552"
+    },
+    {
+      "label": "snmp-adapt-original-07",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.0,
+      "log_sha256": "2fecc760ed2b731bbb89208593e867c5031ecfbaabd34351716124736b49e93a"
+    },
+    {
+      "label": "snmp-adapt-original-08",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 1.078,
+      "log_sha256": "018479643327c14a03cfba4add29373cf7586ac9acb951a0d7ae84ae4270d734"
+    },
+    {
+      "label": "snmp-stock-original-08",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.11,
+      "log_sha256": "ff248fd83b6418b942fb655fb9c33cf289bf97dcc51642d6ae794c0be0ea7caf"
+    },
+    {
+      "label": "snmp-stock-original-09",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 1.004,
+      "log_sha256": "c927159d0b5513bc6247b703d7b8182663ad473fc945357035b51db28d309f87"
+    },
+    {
+      "label": "snmp-adapt-original-09",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.025,
+      "log_sha256": "a74cae433540c943945e29b1f78d9baa1a7d1c25db1237eae9149a70d399b05c"
+    },
+    {
+      "label": "snmp-adapt-original-10",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.999,
+      "log_sha256": "0678fb95b382852f65fd2b64c878a6269bbe3efa2157c2e9dd86184deb82bd33"
+    },
+    {
+      "label": "snmp-stock-original-10",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.017,
+      "log_sha256": "1eb82a44f5a427eb97dfe6d1ecfd4d7c5536a5096553b752d7ab1f15deae365a"
+    },
+    {
+      "label": "snmp-stock-original-11",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.994,
+      "log_sha256": "cb7a9531bcd671008ca21465d92a39b074839e974e3aba5d64b896b7443eb254"
+    },
+    {
+      "label": "snmp-adapt-original-11",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.033,
+      "log_sha256": "3362461507b7ed8cdcaa95b2ff2314d869a81937442679ebf98782ad39486c88"
+    },
+    {
+      "label": "snmp-adapt-original-12",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.023,
+      "log_sha256": "2b85f135f023aebf32574b9e5017104e4b9f5ae8561d8e372b8b7ba8faab4b3a"
+    },
+    {
+      "label": "snmp-stock-original-12",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 0.962,
+      "log_sha256": "b3059a8eaecf9e26b4fa63ad7b73777ba228a63af819aecf7a12a1f9577fedef"
+    },
+    {
+      "label": "snmp-stock-original-13",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.992,
+      "log_sha256": "822a227159f4f57f017e4391c281d3b05823e39fb2bb3faf4540380a29985211"
+    },
+    {
+      "label": "snmp-adapt-original-13",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.023,
+      "log_sha256": "fd0af38d5817dbd83142cf5a6d14263b9a6bbe07305324b95cf9583cf94aadf3"
+    },
+    {
+      "label": "snmp-adapt-original-14",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.995,
+      "log_sha256": "666bd0ff66b118646745070c38b3adc7d47d1920e59ff8ac9efca2981e576d46"
+    },
+    {
+      "label": "snmp-stock-original-14",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.026,
+      "log_sha256": "b65ac7803136f2e6cd3d5989843ba828c0ed22c2827f78582847fc58f1707764"
+    },
+    {
+      "label": "snmp-stock-original-15",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.025,
+      "log_sha256": "be31866f5f2e46e70534ad4cdee30dd6036b399674d408c10862f800d85f4571"
+    },
+    {
+      "label": "snmp-adapt-original-15",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.101,
+      "log_sha256": "cb97f376cd2c3b3f4335ef03d9cbe48eb6d21c52b8dc40dc55555c29235f244e"
+    },
+    {
+      "label": "snmp-adapt-original-16",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.013,
+      "log_sha256": "f70db944ddc8e26a33cfabe77d3cc5e3c1f7e4378d66acf16d29bc8bc5c92b8a"
+    },
+    {
+      "label": "snmp-stock-original-16",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 1.008,
+      "log_sha256": "92e593a0332b95b5f130fd4947ccef7fd934448cd56e9f367586fcf8084aa621"
+    },
+    {
+      "label": "snmp-stock-original-17",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.029,
+      "log_sha256": "8a7783be9a9b239214119f3e8195bf8ba6ee3266277d33d94e3c3154341845d5"
+    },
+    {
+      "label": "snmp-adapt-original-17",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.996,
+      "log_sha256": "897df756b1f19ada77ff1ad38a1a8422b199e7f18e6f2a088f30513062b3b124"
+    },
+    {
+      "label": "snmp-adapt-original-18",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.0,
+      "log_sha256": "ef597be617517cc4017920b98887fbce2686c4aaf71cb4bb90c07b788bc2bf52"
+    },
+    {
+      "label": "snmp-stock-original-18",
+      "exit_code": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "timed_out": false,
+      "failure_lines": [
+        "mux_test.go:748: MuxBytesSent = 17, want 27 (data payload only, no control overhead)",
+        "--- FAIL: TestMuxSNMPCountersIncremented (0.01s)"
+      ],
+      "seconds": 0.994,
+      "log_sha256": "3272baef8508e9c9aa43be6f1da010b53db366f0c5effe7f145d2917538bfa0d"
+    },
+    {
+      "label": "snmp-stock-original-19",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.992,
+      "log_sha256": "1c6ff204c29e37d25f1ff3e598c70efd50b352718bde09a8da2dfde82b4c4754"
+    },
+    {
+      "label": "snmp-adapt-original-19",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.011,
+      "log_sha256": "0e830bab27f43190c665498810201bd809d6e4f9f0487d7fbac79276915a17bf"
+    },
+    {
+      "label": "snmp-adapt-original-20",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.994,
+      "log_sha256": "0670be0b7c38f8917827549164f79f153cb0e94fc3143d28f2416134877f916a"
+    },
+    {
+      "label": "snmp-stock-original-20",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.983,
+      "log_sha256": "506ab06ecf19d46a27e5919668d7cbf37a08b7cec1983a9b4c0eba333210f410"
+    },
+    {
+      "label": "snmp-stock-synchronized-01",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 2.098,
+      "log_sha256": "30a82165820b37e6564721eaf0dc0121c2549a8bf738c5b85b61f2c5f2ac2ff3"
+    },
+    {
+      "label": "snmp-stock-synchronized-02",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.956,
+      "log_sha256": "36bd6713994a2b8c7128c16f941d3a710da95a7d1907f545a72188514354bef7"
+    },
+    {
+      "label": "snmp-stock-synchronized-03",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.981,
+      "log_sha256": "738ac14aa23aad5fd24083b31922c19000a3db2459d207e7b3da925ea2611dff"
+    },
+    {
+      "label": "snmp-stock-synchronized-04",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.981,
+      "log_sha256": "195e962896ba8d822e43719936e9473b3adc048dd1001df60fdcdb8d1883dc16"
+    },
+    {
+      "label": "snmp-stock-synchronized-05",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.959,
+      "log_sha256": "f65ca1a6de62df57dc87f441fda6120cc3873e973d51c2b0e1915c9127cf8e48"
+    },
+    {
+      "label": "snmp-stock-synchronized-06",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.958,
+      "log_sha256": "b6841641ed942cd807997441fc28f9703e40ce2a53025639401dd2732e205fe4"
+    },
+    {
+      "label": "snmp-stock-synchronized-07",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.955,
+      "log_sha256": "d3d79650cd4e402eba4b5ec6f6c75d19c6bca84fde0adbd815365ceea0a64362"
+    },
+    {
+      "label": "snmp-stock-synchronized-08",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.954,
+      "log_sha256": "48e97232dd7cf1c0575992b0fb5cbc135099f301a16bfa4d668cf9defc4453e4"
+    },
+    {
+      "label": "snmp-stock-synchronized-09",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.987,
+      "log_sha256": "de304f6bf27fb1816d247c9b28f5479be14b828e67c84aba6baea20105d23676"
+    },
+    {
+      "label": "snmp-stock-synchronized-10",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.96,
+      "log_sha256": "3f5746d05db39c3e6f9e723e0ff2f0d1cc18fa8d7f1563d8dcefe6efd9ec44be"
+    },
+    {
+      "label": "snmp-stock-synchronized-11",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.979,
+      "log_sha256": "87410f54ae68281d2e5d4858d97c270e1aaf8c3f6563c39411c020b671b4b2a7"
+    },
+    {
+      "label": "snmp-stock-synchronized-12",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.956,
+      "log_sha256": "9d765ae66b5f834c73c1c938e98f6bd0d5c0c1267881267329794f80c3499e86"
+    },
+    {
+      "label": "snmp-stock-synchronized-13",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.971,
+      "log_sha256": "524a1a565442414e6b35eb8afc491a87bbc8c7b4e514c764a4af846db1d1a456"
+    },
+    {
+      "label": "snmp-stock-synchronized-14",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.969,
+      "log_sha256": "3d63f5afcc69e7abe1a039b74ed19a535e919b62ccfd64af8e7eac5a39821f7f"
+    },
+    {
+      "label": "snmp-stock-synchronized-15",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.964,
+      "log_sha256": "1419266fae14e0c42d4ae71151558b323647056530ecd59c6a01d82a8e5051e0"
+    },
+    {
+      "label": "snmp-stock-synchronized-16",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.955,
+      "log_sha256": "1d638c612779873098ac7828cf16b18313eddac422cb5e9e2f3be89f59342c21"
+    },
+    {
+      "label": "snmp-stock-synchronized-17",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 1.008,
+      "log_sha256": "850a88f7ec491c1ab7857d824d67dacbcce70aea1a182ac833426721c807ace8"
+    },
+    {
+      "label": "snmp-stock-synchronized-18",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.961,
+      "log_sha256": "376188b339b53413dc7a671bc1f14c2f818ddb12ea51d00324c3da1151509b2e"
+    },
+    {
+      "label": "snmp-stock-synchronized-19",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.986,
+      "log_sha256": "f2065b1152da75b2231231811bf661ae086b406c97ffc3562f4249e653fbea3c"
+    },
+    {
+      "label": "snmp-stock-synchronized-20",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxSNMPCountersIncremented"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 0.977,
+      "log_sha256": "58ec078e582b13867debdbb5cf4d4b196af925b1ba44f6ea84805b6916d358c9"
+    },
+    {
+      "label": "stock-counter-case-full-suite",
+      "exit_code": 0,
+      "passed_tests": [
+        "TestMuxOpenAcceptAndEcho",
+        "TestMuxStreamIDsMatchAcrossPeers",
+        "TestMuxPriorityPreemption",
+        "TestMuxControlFramePrecedence",
+        "TestMuxFlowControlBlocksAndReleases",
+        "TestMuxBlockedStreamDoesNotStallOthers",
+        "TestMuxStreamCloseUnblocksWriter",
+        "TestMuxSessionCloseUnblocksReader",
+        "TestMuxNumStreams",
+        "TestMuxNumStreamsDecreasesAfterClose",
+        "TestMuxSNMPCountersIncremented",
+        "TestMuxSNMPHeaderIncludesMuxFields",
+        "TestMuxSNMPResetClearsMuxFields",
+        "TestMuxLargeTransfer",
+        "TestMuxConcurrentStreams",
+        "TestMuxOperationsAfterSessionClose",
+        "TestMuxBidirectionalTransfer",
+        "TestMuxMultiplePrioritiesCoexist",
+        "TestMuxReadDeadlineTimeout",
+        "TestMuxServerInitiatedStream",
+        "TestMuxWriteReturnsFullCount",
+        "TestMuxReadAfterStreamCloseReturnsError",
+        "TestMuxFlowControlPartialReadCredit",
+        "TestMuxFlowControlCreditCycling",
+        "TestMuxStreamNotRemovedUntilBothClosed",
+        "TestMuxStreamRetainedUntilDataDrained",
+        "TestMuxStreamIDParity",
+        "TestMuxCloseReturnsPromptly",
+        "TestMuxRemoteCloseUnblocksBlockedWriter",
+        "TestMuxSessionCloseUnblocksWriter"
+      ],
+      "failed_tests": [],
+      "timed_out": false,
+      "failure_lines": [],
+      "seconds": 5.386,
+      "log_sha256": "b4572b31dc9d832f665ce50b0588db8eab95bc56fb67e3f815d2abf80e6a8584"
+    }
+  ],
+  "counter_replays": {
+    "snmp-stock-original-": {
+      "passed": 13,
+      "failed": 7,
+      "replays": 20
+    },
+    "snmp-adapt-original-": {
+      "passed": 19,
+      "failed": 1,
+      "replays": 20
+    },
+    "snmp-stock-synchronized-": {
+      "passed": 20,
+      "failed": 0,
+      "replays": 20
+    }
+  },
+  "echo_mechanism": "Stock Read waits on deadlineChanged, but incoming data only broadcasts cond. Waking the same notification channel on state changes makes the selected echo test pass; ADAPT control also passes. This targeted fix does not claim the whole candidate passes.",
+  "counter_hypothesis": "Test samples byte counters after a local close counter has incremented. Writer updates bytes after transport Write returns, so counters may settle later. Added test-only synchronization measures eventual counters without changing candidate code.",
+  "limitations": [
+    "Frozen replay and post-feedback diagnostic, not new coding attempts or updated canonical grades.",
+    "Finite repeated tests cannot prove absence of timing failures.",
+    "The wakeup change also notifies remote-close readers; other lifecycle problems remain outside the targeted echo test."
+  ]
+}
