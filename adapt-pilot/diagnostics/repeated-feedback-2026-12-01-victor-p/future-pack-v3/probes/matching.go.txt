@@ -1,0 +1,37 @@
+package diagnosticprobe
+
+import (
+ "context"
+ "testing"
+ "github.com/tetratelabs/wazero"
+ "github.com/tetratelabs/wazero/api"
+ "github.com/tetratelabs/wazero/experimental/snapshot"
+)
+var minimalMemoryModule = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func module(t *testing.T,rt wazero.Runtime,name string,value byte) api.Module {
+ t.Helper();m,e:=rt.InstantiateWithConfig(context.Background(),minimalMemoryModule,wazero.NewModuleConfig().WithName(name));if e!=nil {t.Fatalf("probe setup: %v",e)}
+ if !m.Memory().WriteByte(0,value) {t.Fatal("probe setup: memory write")};return m
+}
+func value(t *testing.T,m api.Module) byte {t.Helper();b,ok:=m.Memory().ReadByte(0);if !ok {t.Fatal("probe setup: memory read")};return b}
+func TestDiagnosticIdentityBeforePosition(t *testing.T) {
+ ctx:=context.Background();rt:=wazero.NewRuntime(ctx);defer rt.Close(ctx)
+ a:=module(t,rt,"a",11);b:=module(t,rt,"b",22);c:=snapshot.NewCoordinator()
+ snap,e:=c.CaptureSnapshot(a,b);if e!=nil {t.Fatalf("probe setup: capture: %v",e)}
+ a.Memory().WriteByte(0,31);b.Memory().WriteByte(0,42)
+ if e=c.RestoreSnapshot(snap,b,a);e!=nil {t.Fatalf("restore error: %v",e)}
+ if av,bv:=value(t,a),value(t,b);av!=11 || bv!=22 {t.Fatalf("identity order violated: A=%d B=%d; want A=11 B=22",av,bv)}
+}
+func TestDiagnosticPositionalFallback(t *testing.T) {
+ ctx:=context.Background();rt:=wazero.NewRuntime(ctx);defer rt.Close(ctx)
+ a:=module(t,rt,"a",11);b:=module(t,rt,"b",22);x:=module(t,rt,"x",31);y:=module(t,rt,"y",42)
+ c:=snapshot.NewCoordinator();snap,e:=c.CaptureSnapshot(a,b);if e!=nil {t.Fatalf("probe setup: %v",e)}
+ if e=c.RestoreSnapshot(snap,x,y);e!=nil {t.Fatal(e)}
+ if xv,yv:=value(t,x),value(t,y);xv!=11 || yv!=22 {t.Fatalf("positional fallback violated: X=%d Y=%d",xv,yv)}
+}
+func TestDiagnosticPartialUnknownSkipped(t *testing.T) {
+ ctx:=context.Background();rt:=wazero.NewRuntime(ctx);defer rt.Close(ctx)
+ a:=module(t,rt,"a",11);b:=module(t,rt,"b",22);x:=module(t,rt,"x",31)
+ c:=snapshot.NewCoordinator();snap,e:=c.CaptureSnapshot(a,b);if e!=nil {t.Fatalf("probe setup: %v",e)}
+ if e=c.RestoreSnapshot(snap,x);e!=nil {t.Fatal(e)}
+ if v:=value(t,x);v!=31 {t.Fatalf("unmatched partial target changed: %d",v)}
+}

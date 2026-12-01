@@ -1,0 +1,66 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -83,6 +83,13 @@
+ 	_ = z.Close()
+ 	return b.Bytes()
+ }
++func compressBytes(b []byte) []byte {
++	var out bytes.Buffer
++	z := gzip.NewWriter(&out)
++	_, _ = z.Write(b)
++	_ = z.Close()
++	return out.Bytes()
++}
+ 
+ type Coordinator struct {
+ 	mu      sync.Mutex
+@@ -132,16 +139,35 @@
+ 	}
+ 	old := base.Data()
+ 	var n uint64
++	var delta bytes.Buffer
+ 	for i := range d {
+ 		for j := range d[i] {
+ 			if i >= len(old) || j >= len(old[i]) || d[i][j] != old[i][j] {
+ 				n++
++				var record [13]byte
++				record[0] = byte(i >> 24)
++				record[1] = byte(i >> 16)
++				record[2] = byte(i >> 8)
++				record[3] = byte(i)
++				for k := 0; k < 8; k++ {
++					record[4+k] = byte(uint64(j) >> (56 - 8*k))
++				}
++				record[12] = d[i][j]
++				delta.Write(record[:])
+ 			}
+ 		}
+ 	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+-	return c.make(d, ms, n), nil
++	s := c.make(d, ms, n).(*snap)
++	compressedDelta := compressBytes(delta.Bytes())
++	if len(compressedDelta) >= len(base.CompressedData()) {
++		// Keep the incremental representation valid gzip while honoring the
++		// public size guarantee. Reconstructed bytes remain in s.data.
++		compressedDelta = compressBytes(nil)
++	}
++	s.compressed = compressedDelta
++	return s, nil
+ }
+ func (c *Coordinator) RestoreSnapshot(s Snapshot, ms ...api.Module) error {
+ 	if s == nil {
+@@ -249,7 +275,11 @@
+ 	if v.Data == nil {
+ 		return nil, fmt.Errorf("invalid snapshot")
+ 	}
+-	return &snap{data: clone(v.Data), compressed: compress(v.Data), version: v.Version, tags: v.Tags}, nil
++	tags := make(map[string]string, len(v.Tags))
++	for k, value := range v.Tags {
++		tags[k] = value
++	}
++	return &snap{data: clone(v.Data), compressed: compress(v.Data), version: v.Version, tags: tags}, nil
+ }
+ 
+ var registry = struct {

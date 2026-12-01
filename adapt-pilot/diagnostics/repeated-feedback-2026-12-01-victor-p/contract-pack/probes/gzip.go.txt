@@ -1,0 +1,18 @@
+package publiccontract
+import("bytes";"compress/gzip";"io";"context";"testing";"github.com/tetratelabs/wazero";"github.com/tetratelabs/wazero/api";"github.com/tetratelabs/wazero/experimental/snapshot")
+var minimal = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func mod(t *testing.T,r wazero.Runtime,name string) api.Module {
+ t.Helper();m,e:=r.InstantiateWithConfig(context.Background(),minimal,wazero.NewModuleConfig().WithName(name));if e!=nil{t.Fatal(e)};return m
+}
+func TestPublicIncrementalIsValidGzip(t *testing.T) {
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx);m:=mod(t,r,"module")
+ c:=snapshot.NewCoordinator();base,e:=c.CaptureSnapshot(m);if e!=nil{t.Fatal(e)}
+ // Deterministic dense edits; no assertion about the undocumented delta encoding.
+ data:=make([]byte,m.Memory().Size());state:=uint32(0x93425abc)
+ for i:=range data {state^=state<<13;state^=state>>17;state^=state<<5;data[i]=byte(state)}
+ if !m.Memory().Write(0,data){t.Fatal("probe setup: write")}
+ inc,e:=c.CaptureIncremental(base,m);if e!=nil{t.Fatal(e)}
+ g,e:=gzip.NewReader(bytes.NewReader(inc.CompressedData()));if e!=nil{t.Fatalf("CompressedData is not a valid gzip stream: %v",e)}
+ if _,e=io.ReadAll(g);e!=nil{t.Fatalf("CompressedData gzip is incomplete: %v",e)}
+ if e=g.Close();e!=nil{t.Fatal(e)}
+}

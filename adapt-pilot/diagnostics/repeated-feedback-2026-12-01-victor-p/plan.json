@@ -1,0 +1,341 @@
+{
+  "created_utc": "2026-12-01T20:58:40+00:00",
+  "registered_before_model_calls": true,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "arms": [
+    "adapt"
+  ],
+  "repeats_per_case_condition": 10,
+  "cases": [
+    {
+      "original_repeat": 1,
+      "original_canonical_passes": 76,
+      "original_canonical_total": 78,
+      "defect": "identity priority"
+    },
+    {
+      "original_repeat": 3,
+      "original_canonical_passes": null,
+      "original_canonical_total": 78,
+      "defect": "missing ErrorCode plus sparse-incremental defect; canonical compilation blocked"
+    }
+  ],
+  "planned_cells": 40,
+  "cells": [
+    {
+      "id": "draw-001",
+      "repeat": 1,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-002",
+      "repeat": 1,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-003",
+      "repeat": 3,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-004",
+      "repeat": 3,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-005",
+      "repeat": 3,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-006",
+      "repeat": 3,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-007",
+      "repeat": 1,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-008",
+      "repeat": 1,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-009",
+      "repeat": 3,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-010",
+      "repeat": 3,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-011",
+      "repeat": 1,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-012",
+      "repeat": 1,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-013",
+      "repeat": 3,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-014",
+      "repeat": 3,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-015",
+      "repeat": 1,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-016",
+      "repeat": 1,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-017",
+      "repeat": 1,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-018",
+      "repeat": 1,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-019",
+      "repeat": 3,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-020",
+      "repeat": 3,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-021",
+      "repeat": 1,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-022",
+      "repeat": 1,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-023",
+      "repeat": 3,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-024",
+      "repeat": 3,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-025",
+      "repeat": 3,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-026",
+      "repeat": 3,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-027",
+      "repeat": 3,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-028",
+      "repeat": 3,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-029",
+      "repeat": 1,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-030",
+      "repeat": 1,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-031",
+      "repeat": 1,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-032",
+      "repeat": 1,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-033",
+      "repeat": 1,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-034",
+      "repeat": 1,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-035",
+      "repeat": 3,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-036",
+      "repeat": 3,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-037",
+      "repeat": 3,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-038",
+      "repeat": 3,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "specific"
+    },
+    {
+      "id": "draw-039",
+      "repeat": 1,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "generic"
+    },
+    {
+      "id": "draw-040",
+      "repeat": 1,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "specific"
+    }
+  ],
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_tokens": 48000,
+  "tool_output_tokens": 10000,
+  "requested_service_tier": "fast; actual reported tier recorded separately",
+  "max_repairs": 2,
+  "native_seconds_per_repair": 3600,
+  "max_parallel_cells": 4,
+  "assignment": "Fixed randomized block order seed20261201; generic/specific first order counterbalanced across draws within each case. No exposed model sampling seed.",
+  "treatment": "Specific public check failure names/output versus generic failed-verification notice. Both retain original task, permission to test, same v2 verifier and stopping rule.",
+  "primary_outcome": "Frozen candidate passes BOTH the pinned public v2 contract pack and original canonical task verifier.",
+  "secondary_outcomes": [
+    "Canonical verifier alone",
+    "Public gate alone",
+    "Repair invocations",
+    "Independent public failure groups",
+    "Agent input/output tokens"
+  ],
+  "controls": "Same exact frozen starting source within each case. Fresh coding container per cell; model context restarts per repair. Same pinned native release and project-terminal tools. Original canonical tests never enter repair feedback.",
+  "report_plan": "Report per-case pass fractions with descriptive Wilson intervals, then balanced aggregate on these two selected cases. Analyze the first discordant generic/specific draw in scheduled order; otherwise first both-pass draw. Preserve failures and unscored cells.",
+  "development_evidence_excluded": "Earlier four-cell pilot and its posthoc follow-up are not pooled with these new repetitions.",
+  "interruption_policy": "No semantic rerolls. Stop launching cells on quota/infrastructure error; preserve partial source, errors and exact denominator. Recover grading of frozen candidates separately if necessary.",
+  "limits": [
+    "Two selected failures, not sampled benchmark tasks.",
+    "The v2 public pack was developed after observing earlier failures.",
+    "Generic condition also has a verification gate and knows verification failed.",
+    "No seed-matched model randomness.",
+    "Intervals describe repeated outputs on fixed cases, not benchmark-wide uncertainty.",
+    "Parallel execution precludes a controlled latency comparison.",
+    "If stock is included, native helper interfaces differ; it is a whole-harness reference."
+  ],
+  "engine_sha256": "fee9368839986894ee606668c446e9bff41e1b1ee09a4f67f714b519552f7171",
+  "pack_sha256": "ac3366c29a5291db5bb43d94c890a6f0eea397aed2e2e3bb303814df0dde9d4c",
+  "driver_sha256": "f822f66a13612fafcd1b17e2cb5aa8a6bc5006ed7dc77ca0c1114bf0c33762a0",
+  "integration_sha256": "0187704905ee86f95f68daa51eda97698f7820c548a7e682f6c9e376115df160"
+}

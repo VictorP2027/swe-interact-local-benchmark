@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "posthoc-three-step-incremental-gzip-validity",
+  "scope": "Separate posthoc property diagnostic on frozen illustrative candidates. No strict-size assertion; not part of the registered primary metric or repair feedback.",
+  "fingerprint": [
+    "*.go",
+    "go.mod",
+    "go.sum"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-mod=readonly"
+  },
+  "checks": [
+    {
+      "id": "chain_gzip",
+      "kind": "go-test-json",
+      "description": "Data reconstructs and every returned CompressedData decodes as gzip over three incremental captures.",
+      "files": [
+        {
+          "source": "chain.go.txt",
+          "target": "contract_test.go",
+          "sha256": "35366ab0ca2a131bef47061fbe61afed845eea807513d1151bd72881678fa14e"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    }
+  ]
+}

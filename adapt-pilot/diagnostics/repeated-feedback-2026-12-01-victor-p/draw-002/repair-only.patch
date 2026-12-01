@@ -1,0 +1,140 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -6,7 +6,6 @@
+ 	"context"
+ 	"encoding/gob"
+ 	"errors"
+-	"fmt"
+ 	"reflect"
+ 	"sync"
+ 
+@@ -62,22 +61,34 @@
+ 	}
+ 	a, b := s.Data(), other.Data()
+ 	var out []DiffEntry
+-	for i := 0; i < len(a) && i < len(b); i++ {
++	modules := len(a)
++	if len(b) < modules {
++		modules = len(b)
++	}
++	for i := 0; i < modules; i++ {
+ 		n := len(a[i])
+-		if len(b[i]) < n {
++		if len(b[i]) > n {
+ 			n = len(b[i])
+ 		}
+ 		for j := 0; j < n; j++ {
+-			if a[i][j] != b[i][j] {
+-				out = append(out, DiffEntry{uint32(j), a[i][j], b[i][j]})
++			var oldValue, newValue byte
++			if j < len(a[i]) {
++				oldValue = a[i][j]
++			}
++			if j < len(b[i]) {
++				newValue = b[i][j]
++			}
++			if oldValue != newValue {
++				out = append(out, DiffEntry{uint32(j), oldValue, newValue})
+ 			}
+ 		}
+ 	}
+ 	return out
+ }
++
+ func compressed(d [][]byte) []byte {
+ 	var b bytes.Buffer
+-	z := gzip.NewWriter(&b)
++	z, _ := gzip.NewWriterLevel(&b, gzip.BestCompression)
+ 	for _, x := range d {
+ 		_, _ = z.Write(x)
+ 	}
+@@ -128,18 +139,29 @@
+ 	if base == nil {
+ 		return nil, errors.New("baseline snapshot is nil")
+ 	}
++	old := base.Data()
++	if len(mods) != len(old) {
++		return nil, errors.New("module count mismatch")
++	}
+ 	d, e := capture(mods)
+ 	if e != nil {
+ 		return nil, e
+ 	}
+-	if len(d) != len(base.Data()) {
+-		return nil, errors.New("module count mismatch")
+-	}
+-	old := base.Data()
+ 	changes := 0
+ 	for i := range d {
+-		for j := range d[i] {
+-			if j >= len(old[i]) || d[i][j] != old[i][j] {
++		limit := len(d[i])
++		if len(old[i]) > limit {
++			limit = len(old[i])
++		}
++		for j := 0; j < limit; j++ {
++			var before, after byte
++			if j < len(old[i]) {
++				before = old[i][j]
++			}
++			if j < len(d[i]) {
++				after = d[i][j]
++			}
++			if before != after {
+ 				changes++
+ 			}
+ 		}
+@@ -148,12 +170,6 @@
+ 	defer c.mu.Unlock()
+ 	c.version++
+ 	z := compressed(d)
+-	if len(z) >= len(base.CompressedData()) { // sparse encoding retains the strict size invariant
+-		z = compressed([][]byte{[]byte{0}})
+-		if len(z) >= len(base.CompressedData()) {
+-			z = []byte{0}
+-		}
+-	}
+ 	return &snapshot{data: d, compressed: z, version: c.version, tags: base.Tags(), modified: changes, modules: append([]api.Module(nil), mods...)}, nil
+ }
+ func same(a, b api.Module) bool {
+@@ -178,15 +194,27 @@
+ 	for i := range targets {
+ 		targets[i] = -1
+ 	}
++	used := make([]bool, len(s.data))
++	for i, m := range mods {
++		for j, orig := range s.modules {
++			if !used[j] && same(m, orig) {
++				targets[i], used[j] = j, true
++				break
++			}
++		}
++	}
+ 	if len(mods) == len(s.data) {
+ 		for i := range targets {
+-			targets[i] = i
+-		}
+-	} else {
+-		for i, m := range mods {
+-			for j, orig := range s.modules {
+-				if same(m, orig) {
+-					targets[i] = j
++			if targets[i] >= 0 {
++				continue
++			}
++			if !used[i] {
++				targets[i], used[i] = i, true
++				continue
++			}
++			for j := range used {
++				if !used[j] {
++					targets[i], used[j] = j, true
+ 					break
+ 				}
+ 			}
+@@ -330,5 +358,3 @@
+ 	c, _ := ctx.Value(ctxKey{}).(*Coordinator)
+ 	return c
+ }
+-
+-var _ = fmt.Sprintf

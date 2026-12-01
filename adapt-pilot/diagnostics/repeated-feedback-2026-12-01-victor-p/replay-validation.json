@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "cases": [
+    {
+      "id": "draw-001",
+      "expected_canonical_reward": 1.0,
+      "canonical_reward": 1.0,
+      "matches_recorded_reward": true,
+      "process_exit_code": 0,
+      "feature_passes": 78,
+      "feature_failures": [],
+      "feature_compilation_blocked": false,
+      "patch_sha256": "eadbfa4a50ae220b12216f7d296898491a84f439c535161928ffc2a1fd313b29",
+      "models_invoked": 0
+    }
+  ],
+  "all_recorded_rewards_reproduced": true,
+  "models_invoked": 0,
+  "original_scores_changed": false,
+  "note": "A mismatch is retained as a replay finding; this script does not overwrite original scores or reroll implementations."
+}

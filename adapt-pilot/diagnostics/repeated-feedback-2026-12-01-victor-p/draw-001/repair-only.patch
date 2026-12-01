@@ -1,0 +1,33 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -178,18 +178,19 @@
+ 	for i := range targets {
+ 		targets[i] = -1
+ 	}
+-	if len(mods) == len(s.data) {
+-		for i := range targets {
++	// Resolve each target by captured module identity first. In the full-count
++	// case, only targets without an identity match use their positional slot.
++	// Identity matches are intentionally not deduplicated: repeated targets
++	// restore the same captured module state each time.
++	for i, m := range mods {
++		for j, orig := range s.modules {
++			if same(m, orig) {
++				targets[i] = j
++				break
++			}
++		}
++		if targets[i] < 0 && len(mods) == len(s.data) {
+ 			targets[i] = i
+-		}
+-	} else {
+-		for i, m := range mods {
+-			for j, orig := range s.modules {
+-				if same(m, orig) {
+-					targets[i] = j
+-					break
+-				}
+-			}
+ 		}
+ 	}
+ 	for i, m := range mods {

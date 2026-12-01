@@ -18,6 +18,7 @@ KCP qualification: one recorded paired difference involves a **timing-sensitive 
 
 ## Contents
 
+- [Dec 1 forty-cell ADAPT feedback replication](adapt-pilot/diagnostics/repeated-feedback-2026-12-01-victor-p/README.md): generic 2/20, specific 20/20 pass both verifiers on two frozen Wazero implementations; per-case intervals, frozen patches, reproducible analysis and unchanged original scores.
 - [Dec 1 repair-feedback ablation on two failed ADAPT Wazero candidates](adapt-pilot/diagnostics/failed-two-feedback-2026-12-01-victor-p/README.md): generic 1/2 versus specific 2/2, separate stronger matching follow-up, frozen patches and unchanged original scores.
 - [Reusable contract verification and repair for Codex and ADAPT](adapt-pilot/tools/contract-guard-2026-11-30/README.md): public Wazero checks, 32 frozen-candidate validations, two repaired pilots passing78/78, and [repetition/repair-ablation results](adapt-pilot/tools/contract-guard-2026-11-30/WAZERO_RESULTS.md).
 - [Nov 30 exact Linux replay of two ADAPT Wazero failures](adapt-pilot/diagnostics/wazero-failure-reproduction-2026-11-30-victor-p/README.md): missing API compilation failure and memory76/78 reproduce; minimal fixes each pass78/78 and receive original verifier reward1. Four frozen conditions, standalone script, no model calls.

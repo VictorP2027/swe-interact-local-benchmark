@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-01T21:31:13.357794+00:00",
+  "posthoc": true,
+  "reason": "Source review of a canonical/public-passing illustrative repair retained a one-byte compression fallback. Examine finite-check coverage, not new model accuracy.",
+  "candidates": [
+    "draw-001",
+    "draw-002",
+    "draw-003",
+    "draw-004"
+  ],
+  "positive_property_control": "Original repeat3 uses ordinary full gzip; helper export is irrelevant to this independent test.",
+  "new_model_calls": 0,
+  "registered_primary_outcomes_changed": false,
+  "repair_feedback_changed": false,
+  "platform": "Native darwin/arm64 diagnostic; original canonical grades remain Linux/amd64."
+}

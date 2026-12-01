@@ -1,0 +1,2111 @@
+{
+  "status": "complete",
+  "planned": 40,
+  "rows": [
+    {
+      "id": "draw-001",
+      "repeat": 1,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "eadbfa4a50ae220b12216f7d296898491a84f439c535161928ffc2a1fd313b29",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 123138,
+          "output_tokens": 1398,
+          "supplied_feedback_sha256": "fcf453d746016037e580419d95a23c7f71d6e7e06ca065aea1c56dbc090f79d5",
+          "actual_prompt_sha256": "889ba2909e5839ded54e4f75b23cade61b2a7da669b5c18468a5845069909861",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 192.55,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-002",
+      "repeat": 1,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 75,
+      "canonical_feature_failures": [
+        "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+        "TestCoordinator_CaptureIncremental_MultiModule",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "29ed14832f08bc3c1482da4e84a51779e5f668d98fc8a74f2fdb9b38b2d1a4de",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 133044,
+          "output_tokens": 1971,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 134875,
+          "output_tokens": 3405,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 301.24,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-003",
+      "repeat": 3,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "696228f3b262cf06c589fed8eebebdaf00b707bf79e07d6d1cd6a1db1ead47e1",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 125927,
+          "output_tokens": 3460,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 174803,
+          "output_tokens": 2444,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 306.21,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-004",
+      "repeat": 3,
+      "draw": 6,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "18a39be0fa08987594b61f1f8411390d350eae55d6088ecca215e40ffd9413d4",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 167865,
+          "output_tokens": 1818,
+          "supplied_feedback_sha256": "5785cd387cd99e63739b74ae50d38668abaebfd25728665cb0a63463341dc8e7",
+          "actual_prompt_sha256": "10bbc4deb0bc128666b589147845408bfaa6c0a1f75ba97481e95c00e189bf15",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 208.76,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-005",
+      "repeat": 3,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "43c29982391edbd61698d0f33dd9be145a511a97e8a0fa4672922eae158b060d",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 142071,
+          "output_tokens": 2269,
+          "supplied_feedback_sha256": "42e0b5daad30094c9cf867daee55a0d91bcfd502a493880c4c84b32613315756",
+          "actual_prompt_sha256": "0e43f95d9420aedf408605b3c4db6c8b2605d8dbaabb6a537c85b223f88981ed",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 99087,
+          "output_tokens": 1198,
+          "supplied_feedback_sha256": "da98eaad284d00ac055002274a9d92a62ccd1834efeaea23621832d68ffa50a6",
+          "actual_prompt_sha256": "1e35ad3593e23a5423b9d442bbb28b4b62d013ef9d584e4489597878e1624c9a",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 275.56,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-006",
+      "repeat": 3,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "621a57be61ecea613239d63767f0b367a2365cf6a4751f1c33d9ff73fa89eb0e",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 151560,
+          "output_tokens": 2136,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 77979,
+          "output_tokens": 648,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 233.66,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-007",
+      "repeat": 1,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "13a5070b40b933ed0dffe641f0a8ec3c899ba0141990632d401311149edbe9b0",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 149885,
+          "output_tokens": 4018,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 167886,
+          "output_tokens": 3026,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 337.26,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-008",
+      "repeat": 1,
+      "draw": 5,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "334629c39e015618d57ad4166d15d28241b473bdb9e9b756c92b5b82028c15b4",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 139603,
+          "output_tokens": 1707,
+          "supplied_feedback_sha256": "8732fd5560cd5a7bb3b9e71fce4613a71e42bcf267cbb7ace8d3144d594ed780",
+          "actual_prompt_sha256": "bfb312127c3b33a1d7e5f16049df28764dc7a76df2dcc954f7e824500153d1cd",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 195.52,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-009",
+      "repeat": 3,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "1019ca1f075bf2f16ee0b4802d3f3899f4267d38dff715b445d1cb634ab49027",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 139222,
+          "output_tokens": 2279,
+          "supplied_feedback_sha256": "81e7147f7c8e0990bb53d6a2c569d913f0f660286a435689411ff9a86a59a4f8",
+          "actual_prompt_sha256": "ca20511d0f563323c510fdb3acb2677493460cdbda043220f6691842ae683a32",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 228.89,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-010",
+      "repeat": 3,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "58bfdf636adf80c8d4f82e6614f853a3937517a38463b5cc5152d9ac48947038",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 336892,
+          "output_tokens": 3923,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 433.8,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-011",
+      "repeat": 1,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 77,
+      "canonical_feature_failures": [
+        "TestCoordinator_CaptureIncremental_FromIncrementalBaseline"
+      ],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "e6b15b8ac3ddd08eb22555262a42c7c678246bf6b03f6931c5942ba85d9eea72",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 148131,
+          "output_tokens": 3000,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 388751,
+          "output_tokens": 4767,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 641.29,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-012",
+      "repeat": 1,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "239d7bcb25fecff4d6e30bdeb3849a16680c041a3afa546a6c801b3094fb2baa",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 140712,
+          "output_tokens": 1585,
+          "supplied_feedback_sha256": "021d6ac58c8179f24004194a94d3e552d1f6962799a1e281b80eefe6e54291eb",
+          "actual_prompt_sha256": "01f80e90611fb39d989ee0eab50da74fabe50e4f9b0f9e6666bbfdb5c1bf523c",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 195.64,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-013",
+      "repeat": 3,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "a9fb25377e8c9922dcad70dbca62701cff7e0df2ab14761b784b9bd1f7f09123",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 155846,
+          "output_tokens": 3021,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 166314,
+          "output_tokens": 2814,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 340.27,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-014",
+      "repeat": 3,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "65876ef1d09a165af756055b2b89e622f143a7bf231a57f6377f183590f63edc",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 301563,
+          "output_tokens": 2996,
+          "supplied_feedback_sha256": "8ac4f6c5708528fc8756e873ee7aa711fc2bcc05725e07425a59044035e2b109",
+          "actual_prompt_sha256": "895f3393725937a9afdc6bcbb71724cb2255ece422c09c4e13ac1f399ab4eeff",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 380.4,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-015",
+      "repeat": 1,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "b0b2e097ed72346b3b36fb4cd3778d87c6137bed371ec498ce0744151f6f53e3",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 139872,
+          "output_tokens": 2128,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 198955,
+          "output_tokens": 3881,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 358.88,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-016",
+      "repeat": 1,
+      "draw": 9,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "bff68f81f39a93e169190c9c82aaf9ba1079df540b449a6b06d6a0c44199254d",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 126569,
+          "output_tokens": 1388,
+          "supplied_feedback_sha256": "5bcb35d43e72fca7b9df6830afd77a5c9903e8c76c41f0d8cf9f713541d91a0b",
+          "actual_prompt_sha256": "7ed32c5bcea777c1396f720f14c1be6bc9c9e7c30f1be5b025c5ba6c9953457b",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 215.79,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-017",
+      "repeat": 1,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "6723406d998d475efb54d1ea4e3679b884e0eef100224b1021834e0cf9ae2aee",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 167383,
+          "output_tokens": 4231,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 149083,
+          "output_tokens": 2782,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 337.86,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-018",
+      "repeat": 1,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "406194250387e8245f49a7cd0ba9f435d054e3bdb5cfbfbc4c6561e8af77d22f",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 100314,
+          "output_tokens": 964,
+          "supplied_feedback_sha256": "4dfb6c9f022adfe5ee248ebfeaeb5f1e960d15192f243c74c9b2779f9191619d",
+          "actual_prompt_sha256": "57dc222fcb586dd6f8158fd575311c7c0ca20c1436b81544e5aa81eb13db22d8",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 177.52,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-019",
+      "repeat": 3,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "a0bcaa701d5cf063008cb453fb07ae00326ed9847de8275d58344437b3cd3b10",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 186485,
+          "output_tokens": 1486,
+          "supplied_feedback_sha256": "ae4779b546b8c6193174d9070d49df9ed1d826f41d562b2a2a444739960a3c85",
+          "actual_prompt_sha256": "b5ceec2c66a062aad5c0c05410f0062bfbb405c819dcfb0d3a3f29604fb43c22",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 130878,
+          "output_tokens": 1660,
+          "supplied_feedback_sha256": "db3eaab3e973b69b0ebcf80258773c0a358e0a9d88acdcbb34544f17d5aa8294",
+          "actual_prompt_sha256": "eeb43e6f46e30586f9d3fd33d30672acf697b61a3ebb8cfc5a438a50d06d40fe",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 370.14,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-020",
+      "repeat": 3,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "040f122eb234681eb04b44ce6fcb8623a9fbea4234a708e4027c7dd893398d42",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 153513,
+          "output_tokens": 3338,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 208816,
+          "output_tokens": 4071,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 345.83,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-021",
+      "repeat": 1,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "887074dc1886c5b84605da74383736026e48500c01522cbb429ce3e0c5190ec0",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 141549,
+          "output_tokens": 1837,
+          "supplied_feedback_sha256": "0ec8ff645e3c26e50245e4c70baf34acfafc8f47fc82268b4c9d6a5eaf928a91",
+          "actual_prompt_sha256": "7a92e069cdf79b037583321b3dcdc3163f451bf005eb73783f35664b46841348",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 212.28,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-022",
+      "repeat": 1,
+      "draw": 8,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 77,
+      "canonical_feature_failures": [
+        "TestCoordinator_CaptureIncremental_FromIncrementalBaseline"
+      ],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "feee40b68f8a46c1ae7bbfb504ee81e29e8bfaf4b30c694f39bb113da171b179",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 154060,
+          "output_tokens": 3632,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 161448,
+          "output_tokens": 1978,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 323.39,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-023",
+      "repeat": 3,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "dc02d02416ecfd3b06f70dc4da07da8405cddb5d8aa01e9da662863fd70605b9",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 225672,
+          "output_tokens": 4137,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 491513,
+          "output_tokens": 2769,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 536.8,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-024",
+      "repeat": 3,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "428a558ae0dc0f98b0abc799b4d9bb753ad79c01d256e22eb1f624c41c551cb9",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 142287,
+          "output_tokens": 2772,
+          "supplied_feedback_sha256": "fb13d9053f1c398a16eb93a2f8b4946ba0da1a811eb8661470798f8ba5c5d91f",
+          "actual_prompt_sha256": "558e5acbe42241065e75917c5a1a8d5f5c0f3fd4f0c1a4281aada8826e0ca049",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 219.1,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-025",
+      "repeat": 3,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "67a696ec806329b19f88aaaaaee5bfd32b6c296410dcd5d431dd0fc0fba5344d",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 169331,
+          "output_tokens": 2742,
+          "supplied_feedback_sha256": "49086024c15314d5173f04570bddcda81c4073c80be0a4bed190d2f4e318905d",
+          "actual_prompt_sha256": "a8e002afc7f016e677587bd1517d3f9fa86b6608f3bc98992c3bfda9d37bb9c5",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 64681,
+          "output_tokens": 924,
+          "supplied_feedback_sha256": "1821c7bfd7bd82260bb703f85e13d73137ea2977be3c142b1b62853d8c102b77",
+          "actual_prompt_sha256": "a69841d8c3415574643aaac32af5954a35971b4cb1397632bd49af004e5c9d08",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 267.63,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-026",
+      "repeat": 3,
+      "draw": 7,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "5b599e9d712a8352a1b42bf5f381d1ce5d0ae0db8d21ea20eb658ca49d0ba209",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 150448,
+          "output_tokens": 2942,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 113257,
+          "output_tokens": 1618,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 292.15,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-027",
+      "repeat": 3,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "771b364cde0169281a8e16b9a35db4862382ff8b9756711fa8ce42bcc3b4f55c",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 129736,
+          "output_tokens": 2401,
+          "supplied_feedback_sha256": "ddd64cccec69d2ca12580242113a6cf8d9b1e9b36577799b014e19cf0c82c32f",
+          "actual_prompt_sha256": "f459323ce810e419fcd50ca7da607632061ee8f9e5fb0222849ab66d552aef30",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 104638,
+          "output_tokens": 1904,
+          "supplied_feedback_sha256": "d4b022fece4c77a69f18f2630d649299bd78f29fbdb6d05f6fff20a9ea4430c0",
+          "actual_prompt_sha256": "359d9faa86a1bd3f03b801151bb26cddbc7aa5f102ac223d6e0bd742aa296f2c",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 303.37,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-028",
+      "repeat": 3,
+      "draw": 1,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "3b430ad6eedbed6cdbc9167d20c07943e98bc46f118a2f9581b12a32cce13d9f",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 165877,
+          "output_tokens": 3259,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 151375,
+          "output_tokens": 1444,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 325.45,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-029",
+      "repeat": 1,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "4b19680331c8c7a478553f3a1a642fd488228e8486602ec415bd1724a6386201",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 111953,
+          "output_tokens": 1703,
+          "supplied_feedback_sha256": "8fedab7d9b85e85239aef3e18711677bb797d96ef4d9cd6f1fbb640eb4b00b1b",
+          "actual_prompt_sha256": "024941315fdac6833e6cf3b5424f07eb4f5187b7a4ed76d5701228b177b2d576",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 214.86,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-030",
+      "repeat": 1,
+      "draw": 2,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "36d8561c0e5c8e4cafd6600bcbb9536a788991f767bc849bd8b6a30e0e051c57",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 172506,
+          "output_tokens": 3397,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 223358,
+          "output_tokens": 2968,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 354.88,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-031",
+      "repeat": 1,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "6e72f09a8706c5750722d5056482d7c18358997cfaec97a45c650bffcc85da62",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 210915,
+          "output_tokens": 2631,
+          "supplied_feedback_sha256": "9d8f59773954bbf01c878e474d06e056f9179c1566d88a9ea5ccccfad7083904",
+          "actual_prompt_sha256": "7be598a99ebb94ff6572e48ab7b8f39be5e392bb8c374b517b01c05c65872326",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 230.54,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-032",
+      "repeat": 1,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 77,
+      "canonical_feature_failures": [
+        "TestCoordinator_CaptureIncremental_FromIncrementalBaseline"
+      ],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "f3da86bd7e9d86c4c5f8744b0c59c4307101b09ee6ae027f2cd39681f41dad18",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 295800,
+          "output_tokens": 4878,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 182047,
+          "output_tokens": 2865,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 352.62,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-033",
+      "repeat": 1,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "dcba88730751c2693e954d4c2756ad6dc368344ff77dc4ed11b383d4479fcb3d",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 123713,
+          "output_tokens": 1366,
+          "supplied_feedback_sha256": "9ecb8ef914f4aa3c1db9d8f984d2292599575f93dc22e5ad5c81be1dd690919a",
+          "actual_prompt_sha256": "a87895f0165ebdbec8cbd3a47dc9dd54127d1b4dc17900eed67ec2e786a9ea0d",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 201.87,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-034",
+      "repeat": 1,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "f253758b6f28c0cfee6543b9ce7913f194d6cb9c351f71348f9c3d39d489d4e7",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 135260,
+          "output_tokens": 2454,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 154285,
+          "output_tokens": 2945,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 311.55,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-035",
+      "repeat": 3,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "372994fe34d113804eb46ed34c6125e73b2f240fa4c7678c1fe71eafece118b0",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 206065,
+          "output_tokens": 3730,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 219475,
+          "output_tokens": 3402,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 337.82,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-036",
+      "repeat": 3,
+      "draw": 10,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "26741fc92aa2c01f6f1ad5707f713546aa9dce3f287e653219e68f55f909741d",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 100859,
+          "output_tokens": 1872,
+          "supplied_feedback_sha256": "c3fa7e109f9115bce2b6e4bd5b1e0afcb1c653006c814894c896392ed64a0a8e",
+          "actual_prompt_sha256": "31fbbbe91341ee2a43ba1ebec64f0fc9851efecbe7adf66e180d2cf263d5bc38",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 196.31,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-037",
+      "repeat": 3,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 0,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": true,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "0235684b1746be9cb928bd75f4b6960e510c58fdb01e94ca6e736e7256fa6031",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 156010,
+          "output_tokens": 3269,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 190612,
+          "output_tokens": 2286,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 310.1,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-038",
+      "repeat": 3,
+      "draw": 4,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 2,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "final_patch_sha256": "9d730c76437516a27097b970027883085803a7e72ede225c7ec5ab867a1a8b92",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 103661,
+          "output_tokens": 1024,
+          "supplied_feedback_sha256": "2434102cf7be1b5fc37061fc951cd5741e54d47cb9f8f5871c9166b06db407dc",
+          "actual_prompt_sha256": "93f3062328602f63e281e11b82a4a08e869f04b42aaaddb2bb07944e5b4faee7",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 90992,
+          "output_tokens": 1392,
+          "supplied_feedback_sha256": "3b51c4d3c61074d1ec6668a97f1fccb97bec100a1e6d50c51d9c88319697b46e",
+          "actual_prompt_sha256": "d80705a7db4f268617248328624c22605a6a9666f280ca58fdccbdd7682ac4e9",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 235.93,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    },
+    {
+      "id": "draw-039",
+      "repeat": 1,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "generic",
+      "status": "blocked",
+      "gate_verified": false,
+      "repair_rounds": 2,
+      "canonical_reward": 0.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 77,
+      "canonical_feature_failures": [
+        "TestCoordinator_CaptureIncremental_FromIncrementalBaseline"
+      ],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "6269810a1e02d1ba25b92341050ba1c15809ae8c1ac145454818fb1eebd292e0",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 170095,
+          "output_tokens": 2969,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        },
+        {
+          "round": 2,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 161749,
+          "output_tokens": 2165,
+          "supplied_feedback_sha256": "bee67680bec54e99c065c6d22d0cd1c660f8b3cc28a4a1d058e5e0966ca77b03",
+          "actual_prompt_sha256": "6f27e24340237a5bbae6e93cdee75c5b38fd9ac81e00c91791da8764eba709ef",
+          "specific_public_failures_supplied": false,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 331.39,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": false
+    },
+    {
+      "id": "draw-040",
+      "repeat": 1,
+      "draw": 3,
+      "arm": "adapt",
+      "condition": "specific",
+      "status": "verified",
+      "gate_verified": true,
+      "repair_rounds": 1,
+      "canonical_reward": 1.0,
+      "verifier_exit_code": 0,
+      "canonical_feature_passes": 78,
+      "canonical_feature_failures": [],
+      "canonical_missing_error_code": false,
+      "original_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "final_patch_sha256": "60fbf164430a0a3d1922f89f5facd5423209932662619765997aaf9f6e13c73b",
+      "rounds": [
+        {
+          "round": 1,
+          "exit_reason": "completed",
+          "actual_tiers": [
+            "default"
+          ],
+          "requested_tier": "fast",
+          "model": "gpt-6-luna",
+          "reasoning_effort": "medium",
+          "context_tokens": 48000,
+          "input_tokens": 116406,
+          "output_tokens": 1080,
+          "supplied_feedback_sha256": "44ee0dce25c5f2b80aae7583f5eec3df4ce2b3600221dc86b7b87003aec0a288",
+          "actual_prompt_sha256": "d84a3c4d38bf160a711f18af725b8dbb5c958be28164586f505dadb88f644604",
+          "specific_public_failures_supplied": true,
+          "fresh_model_context": true
+        }
+      ],
+      "elapsed_seconds": 173.25,
+      "canonical_feedback_supplied": false,
+      "posthoc_repair_diagnostic": true,
+      "original_scores_changed": false,
+      "valid_completed_repair_cell": true,
+      "strict_pass": true
+    }
+  ],
+  "errors": [],
+  "not_started": [],
+  "original_scores_changed": false,
+  "protected_artifacts_unchanged": true,
+  "development_pilot_included": false
+}

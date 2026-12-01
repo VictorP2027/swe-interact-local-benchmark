@@ -1,0 +1,13 @@
+package publiccontractapi
+import("reflect";"context";"testing";"github.com/tetratelabs/wazero/api";"github.com/tetratelabs/wazero/experimental";"github.com/tetratelabs/wazero/experimental/snapshot")
+func publicConsumer(c *snapshot.Coordinator,s snapshot.Snapshot,m api.Module,e error){
+ _,_=c.CaptureSnapshot(m);_,_=c.CaptureIncremental(s,m);_=c.RestoreSnapshot(s,m);_=snapshot.ErrorCode(e)
+ _=s.Data();_=s.CompressedData();_=s.Version();_=s.Tags();s.SetTag("k","v");_=s.Compare(s)
+ var d snapshot.DiffEntry;_=d.Offset;_=d.OldValue;_=d.NewValue
+ snapshot.Register("x",c);_,_=snapshot.Get("x");snapshot.Unregister("x")
+ ctx:=snapshot.WithCoordinator(context.Background(),c);_=snapshot.GetCoordinator(ctx)
+ v:=snapshot.Summarize(s);_=v.TotalModules;_=v.TotalBytes;_=v.ModifiedBytes;_=v.Version
+ ch:=snapshot.NewChain();ch.Push(s);_=ch.Head();_=ch.Len();_=ch.Snapshots()
+ b,_:=snapshot.MarshalSnapshot(s);_,_=snapshot.UnmarshalSnapshot(b);_=experimental.NewSnapshotCoordinator()
+}
+func TestPublicAPIConsumerCompiles(t *testing.T){if reflect.TypeOf((*snapshot.Snapshot)(nil)).Elem().Kind()!=reflect.Interface{t.Fatal("Snapshot must be an interface")}}

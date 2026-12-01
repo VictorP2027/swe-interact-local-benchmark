@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "id": "draw-001",
+      "verified": false,
+      "failures": [
+        "chain_gzip"
+      ],
+      "tests_executed": 13
+    },
+    {
+      "id": "draw-004",
+      "verified": true,
+      "failures": [],
+      "tests_executed": 13
+    }
+  ],
+  "new_model_calls": 0,
+  "primary_outcomes_unchanged": true
+}

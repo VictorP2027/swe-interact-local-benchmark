@@ -1,0 +1,26 @@
+{
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d",
+  "native_release_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+  "codex_cli_version": "0.159.0",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_budget": 48000,
+  "tool_output_limit": 10000,
+  "platform": "linux/amd64",
+  "image_reference": "public.ecr.aws/d3j8x8q7/swe-bench-202605@sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+  "requested_tier": "fast",
+  "reported_actual_tiers": [
+    "default"
+  ],
+  "scoring": "Original deterministic Go verifier plus independent public Go contract checks; no LLM judge.",
+  "native_runner_sha256": "96fb6d40ce455c428280639ca82e426f3f6a34454acd55bc30f360e516464373",
+  "model_catalog_sha256": "a5e25107506f0934cb62144c093c72bf8c7fa5de1436f4aa02fe54769d789618",
+  "new_agent_repair_invocations": 64,
+  "generation_reproduction": "Fresh generations require the supplied native ADAPT build and integration. Those private dependencies are not redistributed. Frozen candidate grading and outcome analysis do not require them.",
+  "task_toml_sha256": "b0c66b4dffb612ed3d79c20c391684807b6dd74446698721a368f347a44de155",
+  "tests_sha256": {
+    "tests/test.sh": "5b13a7ea5b25a5c3b532d4789cc0b6396f4c25f7572dc1ae3327de681f5657e6",
+    "tests/test.patch": "ca9656498ee6c78134e03dffb514110054597072eb52169fe73e7740b9def142"
+  }
+}

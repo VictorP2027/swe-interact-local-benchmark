@@ -1,0 +1,17 @@
+package publiccontract
+import("bytes";"compress/gzip";"context";"io";"testing";"github.com/tetratelabs/wazero";"github.com/tetratelabs/wazero/experimental/snapshot")
+var minimal=[]byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func TestPosthocIncrementalChainGzipValidity(t *testing.T){
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx)
+ m,e:=r.InstantiateWithConfig(ctx,minimal,wazero.NewModuleConfig().WithName("module"));if e!=nil{t.Fatal(e)}
+ data:=make([]byte,m.Memory().Size());for i:=0;i<512;i++{data[i]=byte(i)};m.Memory().Write(0,data)
+ c:=snapshot.NewCoordinator();base,e:=c.CaptureSnapshot(m);if e!=nil{t.Fatal(e)}
+ for step:=1;step<=3;step++{
+  data[step*1000]=byte(30+step);m.Memory().Write(0,data)
+  next,e:=c.CaptureIncremental(base,m);if e!=nil{t.Fatalf("step %d: %v",step,e)}
+  d:=next.Data();if len(d)!=1||!bytes.Equal(d[0],data){t.Fatalf("step %d: reconstructed Data differs",step)}
+  z,e:=gzip.NewReader(bytes.NewReader(next.CompressedData()));if e!=nil{t.Fatalf("step %d: not gzip: %v",step,e)}
+  if _,e=io.ReadAll(z);e!=nil{t.Fatalf("step %d: incomplete gzip: %v",step,e)};if e=z.Close();e!=nil{t.Fatal(e)}
+  base=next
+ }
+}

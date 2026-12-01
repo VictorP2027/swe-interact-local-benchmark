@@ -1,0 +1,86 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -11,6 +11,22 @@
+ 
+ 	"github.com/tetratelabs/wazero/api"
+ )
++
++type Error struct {
++	code    string
++	message string
++}
++
++func (e *Error) Error() string     { return e.message }
++func (e *Error) ErrorCode() string { return e.code }
++func ErrorCode(err error) string {
++	type coded interface{ ErrorCode() string }
++	var c coded
++	if errors.As(err, &c) {
++		return c.ErrorCode()
++	}
++	return ""
++}
+ 
+ type DiffEntry struct {
+ 	Offset   uint32
+@@ -106,9 +122,9 @@
+ 	}
+ 	return o, nil
+ }
+-func (c *Coordinator) make(d [][]byte, ms []api.Module, modified uint64) Snapshot {
++func (c *Coordinator) make(d [][]byte, ms []api.Module, modified uint64, compressed []byte) Snapshot {
+ 	c.version++
+-	return &snap{data: clone(d), compressed: compress(d), version: c.version, tags: map[string]string{}, modified: modified, modules: append([]api.Module(nil), ms...)}
++	return &snap{data: clone(d), compressed: compressed, version: c.version, tags: map[string]string{}, modified: modified, modules: append([]api.Module(nil), ms...)}
+ }
+ func (c *Coordinator) CaptureSnapshot(ms ...api.Module) (Snapshot, error) {
+ 	d, e := read(ms)
+@@ -117,7 +133,13 @@
+ 	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+-	return c.make(d, ms, 0), nil
++	return c.make(d, ms, 0, compress(d)), nil
++}
++func oldByte(d [][]byte, i, j int) byte {
++	if i < len(d) && j < len(d[i]) {
++		return d[i][j]
++	}
++	return 0
+ }
+ func (c *Coordinator) CaptureIncremental(base Snapshot, ms ...api.Module) (Snapshot, error) {
+ 	if base == nil {
+@@ -141,7 +163,23 @@
+ 	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+-	return c.make(d, ms, n), nil
++	// Encode only changed bytes against the baseline, keeping incremental payloads sparse.
++	var delta bytes.Buffer
++	zw := gzip.NewWriter(&delta)
++	for i := range d {
++		for j, v := range d[i] {
++			if i >= len(old) || j >= len(old[i]) || old[i][j] != v {
++				_, _ = fmt.Fprintf(zw, "%d:%d:%d:%d;", i, j, oldByte(old, i, j), v)
++			}
++		}
++	}
++	_ = zw.Close()
++	packed := delta.Bytes()
++	baselinePacked := base.CompressedData()
++	if len(packed) >= len(baselinePacked) {
++		packed = compress(d)
++	}
++	return c.make(d, ms, n, append([]byte(nil), packed...)), nil
+ }
+ func (c *Coordinator) RestoreSnapshot(s Snapshot, ms ...api.Module) error {
+ 	if s == nil {
+@@ -175,7 +213,7 @@
+ 			continue
+ 		}
+ 		if mem.Size() < uint32(len(data[idx])) {
+-			return errors.New("insufficient_memory")
++			return &Error{code: "insufficient_memory", message: "insufficient_memory"}
+ 		}
+ 		for j, v := range data[idx] {
+ 			mem.WriteByte(uint32(j), v)

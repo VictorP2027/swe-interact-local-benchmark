@@ -1,0 +1,887 @@
+{
+  "platform": "linux/amd64",
+  "candidates": [
+    {
+      "id": "draw-001",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 6,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "89bb7d0d2f16065b421acb97615fc2de326b2522",
+      "patch_sha256": "eadbfa4a50ae220b12216f7d296898491a84f439c535161928ffc2a1fd313b29",
+      "source_sha256": "ff9ce9769db589497c9f5506a02687375e322e6be8675a33188f6e7fd17fd8dc",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-002",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 6,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "ba3daa46980c50e0df8853a6b14b2e6eecb446cd",
+      "patch_sha256": "29ed14832f08bc3c1482da4e84a51779e5f668d98fc8a74f2fdb9b38b2d1a4de",
+      "source_sha256": "3f3b87ab4f470ae679e944a2624c0b18105fb5021bce8ff2a1d4551e587fee92",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-003",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 6,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "afc0cf21148521701a06a7a0716a586965cc2382",
+      "patch_sha256": "696228f3b262cf06c589fed8eebebdaf00b707bf79e07d6d1cd6a1db1ead47e1",
+      "source_sha256": "edefd10b2ffb01a881724c1e37b26fb226c8f34bd4d4b08be1b7fa08c10d7e9c",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-004",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 6,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "11cbdee0b11e70fb3cf78202c10d47b42366f70a",
+      "patch_sha256": "18a39be0fa08987594b61f1f8411390d350eae55d6088ecca215e40ffd9413d4",
+      "source_sha256": "8127aa0c5c71a9ff64978688739d1ce2e5b4dccc8d234533c38b98a7cbd6187d",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-005",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 5,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "4f7048034159c9ef134bdf055d0015cd6a961e65",
+      "patch_sha256": "43c29982391edbd61698d0f33dd9be145a511a97e8a0fa4672922eae158b060d",
+      "source_sha256": "25adf9f0a88f7c568bebf4907d78756de5dff4dcaf36f4de70d74a73fd2585b9",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-006",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 5,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "484e04a5cb49dfbbf1ef5eeef869aa672d120cc7",
+      "patch_sha256": "621a57be61ecea613239d63767f0b367a2365cf6a4751f1c33d9ff73fa89eb0e",
+      "source_sha256": "90f91bfba971d088755575330e882a372031b6f0eef9425628e80d88915548f6",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-007",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 5,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "bc5af2cc40a138c6c73be1bb386d8fd5c58fa834",
+      "patch_sha256": "13a5070b40b933ed0dffe641f0a8ec3c899ba0141990632d401311149edbe9b0",
+      "source_sha256": "c124fcd76a197a5f325743e3e648e7399ccce5032801aaa127af7e7931830d8d",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-008",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 5,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "0968040d4a8aac426123e8a0850ac4a52c1f02e5",
+      "patch_sha256": "334629c39e015618d57ad4166d15d28241b473bdb9e9b756c92b5b82028c15b4",
+      "source_sha256": "370da2d0fb9005debc3974b4b22000f7d0f9d6a143bc868960dcb52b47511a03",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-009",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 9,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "3ed678d7ea8b48985cf2a1a82391d99c47f70193",
+      "patch_sha256": "1019ca1f075bf2f16ee0b4802d3f3899f4267d38dff715b445d1cb634ab49027",
+      "source_sha256": "2f65a630ead9c70a284887511d5fca997779fb7230f26a3af181efd232d1e568",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-010",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 9,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "ff17d5ac29efe52becbbc610839c693b8c2afae9",
+      "patch_sha256": "58bfdf636adf80c8d4f82e6614f853a3937517a38463b5cc5152d9ac48947038",
+      "source_sha256": "75814dd9e2e8cd06d0a1a035abd4d6cc693ca136e35294847fac2ca229e2710b",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-011",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 7,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "1442ba6f6c4959237b371d0134e2ece673fa5570",
+      "patch_sha256": "e6b15b8ac3ddd08eb22555262a42c7c678246bf6b03f6931c5942ba85d9eea72",
+      "source_sha256": "cd1c07a6937f1a781a8a0b261f555a2e832faf46de4b99bcbde2727d988c7780",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-012",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 7,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "822456dbe35a0f06c07f24b5493ed0a2178b634e",
+      "patch_sha256": "239d7bcb25fecff4d6e30bdeb3849a16680c041a3afa546a6c801b3094fb2baa",
+      "source_sha256": "d8dc9267745d11f529904cc3c77d08b7e93a97f67660097430f23ddf811a429d",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-013",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 8,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "313732aa3154f33f725d89e5758e1aeef19f3540",
+      "patch_sha256": "a9fb25377e8c9922dcad70dbca62701cff7e0df2ab14761b784b9bd1f7f09123",
+      "source_sha256": "6a3406cc2f039a8fe35fba2bd60ad4d7f6ecf847c8ba97c5c97e263daf6872bd",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-014",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 8,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "0926790d90792ddb40809b0c3cce747ba55aa877",
+      "patch_sha256": "65876ef1d09a165af756055b2b89e622f143a7bf231a57f6377f183590f63edc",
+      "source_sha256": "db3b83f939a59148cd569933df34d71186ad309ad73a8a86c980cddb6b9aa8bd",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-015",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 9,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "aa4b713d6a9da1dd55d36fb9dde3fed0d0d16cd3",
+      "patch_sha256": "b0b2e097ed72346b3b36fb4cd3778d87c6137bed371ec498ce0744151f6f53e3",
+      "source_sha256": "c84a35b40ba76eb76021297481639c69fb58237f4aa393e879350323c7333a47",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-016",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 9,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "7f2766305ed55856f81dd7c619ca8102c16a8413",
+      "patch_sha256": "bff68f81f39a93e169190c9c82aaf9ba1079df540b449a6b06d6a0c44199254d",
+      "source_sha256": "34060f558396db8b2d9f31c5d0e23fade3dfbd0238da66fd476ec28a63ac5d66",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-017",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 1,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "e70f5e1bf3b585de583bf2295111b1c8cdbd1a88",
+      "patch_sha256": "6723406d998d475efb54d1ea4e3679b884e0eef100224b1021834e0cf9ae2aee",
+      "source_sha256": "35b0bf927d72d76fed63c575dd0998801d15d6f7bb91d5e8ca1c5e60d948bde9",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-018",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 1,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "0f39ee5303e8adad38c7e07cbf906a599de361ee",
+      "patch_sha256": "406194250387e8245f49a7cd0ba9f435d054e3bdb5cfbfbc4c6561e8af77d22f",
+      "source_sha256": "e05bceec7a4813aed50ffa0fd00f5b074e45d53ff7c771e47e40a59703e520c1",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-019",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 3,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "9b8dde4a468ab1da0c89d38d8f0ae468d0195c24",
+      "patch_sha256": "a0bcaa701d5cf063008cb453fb07ae00326ed9847de8275d58344437b3cd3b10",
+      "source_sha256": "f8c2e4179dafcdc7d1aa4d6b0be3314fe80aa097ca16562cca9052d682927ceb",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-020",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 3,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "579e46193c2721cabe915b52326bc7fed4b55ccd",
+      "patch_sha256": "040f122eb234681eb04b44ce6fcb8623a9fbea4234a708e4027c7dd893398d42",
+      "source_sha256": "ffb19242783a41d0949c5ca6c35576fd466e6d91b1198ae16756bd3413c3e41b",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-021",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 8,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "a7dc88125665c2a4338c0ec1039271fe4f72a100",
+      "patch_sha256": "887074dc1886c5b84605da74383736026e48500c01522cbb429ce3e0c5190ec0",
+      "source_sha256": "593b8852b100a353a08a2e222f975c96eb6e70024c45657cfbac4b32da0bfd1b",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-022",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 8,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "8df787f74726737766faf54b07d3be01d43264d0",
+      "patch_sha256": "feee40b68f8a46c1ae7bbfb504ee81e29e8bfaf4b30c694f39bb113da171b179",
+      "source_sha256": "e7a77359f3f852881d37201dec0b25a7e07162af25739ed1acf01ed4e142f8c5",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-023",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 2,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "b7ec8dac1abbc9a6a72caf1d91e93bbd62bf2d52",
+      "patch_sha256": "dc02d02416ecfd3b06f70dc4da07da8405cddb5d8aa01e9da662863fd70605b9",
+      "source_sha256": "87b0cbfd243e70c4a9332f63f6c0e6b39205e49dd38b1a6b601f29e1bc62758a",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-024",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 2,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "a5a73abd5eac9d3b9f0fed62a1cdf63c60708df9",
+      "patch_sha256": "428a558ae0dc0f98b0abc799b4d9bb753ad79c01d256e22eb1f624c41c551cb9",
+      "source_sha256": "f808d2c905946aa63c319acb457baf26bcdb1e1c14058c71a773d2f303e398b9",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-025",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 7,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "f32f318e6256d05d69953abdcb8378f3e4febd41",
+      "patch_sha256": "67a696ec806329b19f88aaaaaee5bfd32b6c296410dcd5d431dd0fc0fba5344d",
+      "source_sha256": "f4b1ecede6ecc69eae24ffa89ec852a582117aebc959136ef065152ecacca752",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-026",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 7,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "b0f86751130b667644393595389bd018a140b243",
+      "patch_sha256": "5b599e9d712a8352a1b42bf5f381d1ce5d0ae0db8d21ea20eb658ca49d0ba209",
+      "source_sha256": "7af49ad1f05701989f0e03f6e6b6fbbff1585b23dc396d82cdd86beb90e82b5d",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-027",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 1,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "a866e35f30e1def4668369b52874fb749837bf1e",
+      "patch_sha256": "771b364cde0169281a8e16b9a35db4862382ff8b9756711fa8ce42bcc3b4f55c",
+      "source_sha256": "b2f0bee4c98cca235d6af6c9edbde4b18ff0923d4dfdd3a911a63d4bb433f55f",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-028",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 1,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "f68299a1f25e32c6240833de573697c84f1d825b",
+      "patch_sha256": "3b430ad6eedbed6cdbc9167d20c07943e98bc46f118a2f9581b12a32cce13d9f",
+      "source_sha256": "10835298b610196dbf0756cb2902e61565fd42007fc6ab91f7ce2e8ea57caa1e",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-029",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 2,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "92c5f0f92713d63b464925bd113b91bb3d044347",
+      "patch_sha256": "4b19680331c8c7a478553f3a1a642fd488228e8486602ec415bd1724a6386201",
+      "source_sha256": "ebec09c398177695bda051445a983fe85cb736410d1f83d32ff4d5aee3767ebe",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-030",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 2,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "9d3985b219077f369af81a69442c449ecc6734c1",
+      "patch_sha256": "36d8561c0e5c8e4cafd6600bcbb9536a788991f767bc849bd8b6a30e0e051c57",
+      "source_sha256": "747535d97b55301c2dadaad6c4858e19a2a365ccc69920e6a99a681e2d8c90c1",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-031",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 4,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "92315a458b5d5e2e509839ba923f1dadee48aa34",
+      "patch_sha256": "6e72f09a8706c5750722d5056482d7c18358997cfaec97a45c650bffcc85da62",
+      "source_sha256": "631f4037e9dd130b656654ab733391ec6053c2fb0fae522d41fd1542a1be160d",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-032",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 4,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "1085ccf5ec66a1c368f1702eb4c1b62ec85945ee",
+      "patch_sha256": "f3da86bd7e9d86c4c5f8744b0c59c4307101b09ee6ae027f2cd39681f41dad18",
+      "source_sha256": "4e69b4f54c1c26e6c2ceccce482496589e68b69d87c05f1ace8c5d0ce0cf2cd5",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-033",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 10,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "84f458620e426b0c5f9c94e9821b2b2c95cf9064",
+      "patch_sha256": "dcba88730751c2693e954d4c2756ad6dc368344ff77dc4ed11b383d4479fcb3d",
+      "source_sha256": "f8d77c3e5ca5f9137589d6fb22599d301a753d6f5d1672d8de7b29838f04866d",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-034",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 10,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "4c88e18821df7b044a6722fa3c1043bbccfb51d4",
+      "patch_sha256": "f253758b6f28c0cfee6543b9ce7913f194d6cb9c351f71348f9c3d39d489d4e7",
+      "source_sha256": "65042d779b41c0ae3a7405239cec1df37fc0171455b509e77b398b77424a0cf8",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-035",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 10,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "422d7f0c7df3c45f56706fca0b2877d6933ed03c",
+      "patch_sha256": "372994fe34d113804eb46ed34c6125e73b2f240fa4c7678c1fe71eafece118b0",
+      "source_sha256": "e19de3287c84a3fc26e0acd227c5f1be703e5a12bb2349bebab2d0b0bf4ff2e4",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-036",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 10,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "9d0f7ce681c2556efa55a3ae00c6f707fe602851",
+      "patch_sha256": "26741fc92aa2c01f6f1ad5707f713546aa9dce3f287e653219e68f55f909741d",
+      "source_sha256": "549a5c8fc72890e125339d735b4fd4ad8c92e03132058b63689b98e02a954265",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-037",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "generic",
+      "draw": 4,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "dfe5cf7824074ece78f3bb0429f30b2231d3f03a",
+      "patch_sha256": "0235684b1746be9cb928bd75f4b6960e510c58fdb01e94ca6e736e7256fa6031",
+      "source_sha256": "b0bb6c9c662794495cd9bf0c64cc88c59bc3450dffa78fb0f6e917c562aa1d43",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-038",
+      "arm": "adapt",
+      "case_original_repeat": 3,
+      "condition": "specific",
+      "draw": 4,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "59b3424a3f80145faa6a9573faf3ba93a4911806",
+      "patch_sha256": "9d730c76437516a27097b970027883085803a7e72ede225c7ec5ab867a1a8b92",
+      "source_sha256": "95235b3226d807422f92c6da3a7f6f72a52578eacfe5c640db7a54cb9f861c48",
+      "initial_patch_sha256": "912cb1eef5004ffa6e1d481402fe39d95a18dc4e06249a7acfb67269e6bf4311",
+      "source_fingerprint": {
+        "sha256": "2ccffe99f43225cc3e9f3879cd59c1eb9622c7dee1738f57360c865e47fb87e4",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-039",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "generic",
+      "draw": 3,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "858dc53ab26053dc8808b5855d6a1c7672f487ff",
+      "patch_sha256": "6269810a1e02d1ba25b92341050ba1c15809ae8c1ac145454818fb1eebd292e0",
+      "source_sha256": "ebab07455c9c5ddde2be09ae7590104948230a39871c4751860370a64646491a",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    },
+    {
+      "id": "draw-040",
+      "arm": "adapt",
+      "case_original_repeat": 1,
+      "condition": "specific",
+      "draw": 3,
+      "base_commit": "3ec1e028c8cbda984a71bf72321008723ebdcb51",
+      "contents": "Tracked and newly added nonignored project files; dependencies and Git history excluded.",
+      "git_tree": "db627a0da03fe74ebc930d601da197c3ba06a465",
+      "patch_sha256": "60fbf164430a0a3d1922f89f5facd5423209932662619765997aaf9f6e13c73b",
+      "source_sha256": "a039eb9a764e43233a673e24e22a92408360ea05193483e80cee86705d4f07cc",
+      "initial_patch_sha256": "edd69e583ae9b581a2fd852d5f0f8b7070c4b444a9add14163aef208514f5e0c",
+      "source_fingerprint": {
+        "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+        "files": 573,
+        "patterns": [
+          "*.go",
+          "go.mod",
+          "go.sum"
+        ]
+      }
+    }
+  ],
+  "source_archives_retained_locally": true,
+  "public_regrade_input": "Each final.patch applies to the pinned task-image base."
+}

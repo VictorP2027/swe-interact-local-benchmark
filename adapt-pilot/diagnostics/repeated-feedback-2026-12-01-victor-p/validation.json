@@ -1,0 +1,15 @@
+{
+  "primary_cells_completed": 40,
+  "integrity_audit_passed": true,
+  "source_analysis_reproduced": true,
+  "controller_unit_tests_passed": 14,
+  "independent_frozen_replay": {
+    "id": "draw-001",
+    "reward": 1,
+    "feature_passes": 78,
+    "matches_recorded": true,
+    "new_models": 0
+  },
+  "future_v3_gate_validated_on_failing_and_passing_sources": true,
+  "original_scores_unchanged": true
+}

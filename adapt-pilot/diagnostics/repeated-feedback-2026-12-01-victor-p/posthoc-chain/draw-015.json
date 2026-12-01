@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.1",
+  "pack_id": "posthoc-three-step-incremental-gzip-validity",
+  "pack_sha256": "11aa57b95a5aac030480f86d6aa791c7c95de5918f859755960c16d6e0cef58b",
+  "verified": true,
+  "status": "verified",
+  "source_changed_during_check": false,
+  "candidate_fingerprint": {
+    "sha256": "ec876bcaa084519b6b986fca69af631c359bb66775246f524261d8a38f12b30b",
+    "files": 573,
+    "patterns": [
+      "*.go",
+      "go.mod",
+      "go.sum"
+    ]
+  },
+  "checks": [
+    {
+      "id": "chain_gzip",
+      "description": "Data reconstructs and every returned CompressedData decodes as gzip over three incremental captures.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPosthocIncrementalChainGzipValidity"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.787,
+      "output_sha256": "0c9142c388bc85845a0bd8b21d399677e6990be54f26b604f66af4ebdb09d49d",
+      "output_excerpt": "{\"Time\":\"2026-12-01T13:51:47.126852-08:00\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\"}\n{\"Time\":\"2026-12-01T13:51:47.31796-08:00\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Test\":\"TestPosthocIncrementalChainGzipValidity\"}\n{\"Time\":\"2026-12-01T13:51:47.318013-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Test\":\"TestPosthocIncrementalChainGzipValidity\",\"Output\":\"=== RUN   TestPosthocIncrementalChainGzipValidity\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T13:51:47.320106-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Test\":\"TestPosthocIncrementalChainGzipValidity\",\"Output\":\"--- PASS: TestPosthocIncrementalChainGzipValidity (0.00s)\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T13:51:47.320111-08:00\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Test\":\"TestPosthocIncrementalChainGzipValidity\",\"Elapsed\":0}\n{\"Time\":\"2026-12-01T13:51:47.320129-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Output\":\"PASS\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T13:51:47.320476-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\\t0.193s\\n\"}\n{\"Time\":\"2026-12-01T13:51:47.320511-08:00\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_rh_glifv/chain_gzip\",\"Elapsed\":0.194}\n"
+    }
+  ],
+  "scope": "Separate posthoc property diagnostic on frozen illustrative candidates. No strict-size assertion; not part of the registered primary metric or repair feedback."
+}
