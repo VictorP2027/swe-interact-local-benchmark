@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.1",
+  "pack_id": "wazero-mixed-targets-posthoc-v1",
+  "pack_sha256": "1619606adb011c423888b573be4e71ca39d00b54c696e2c39836c8c688ff60f0",
+  "verified": false,
+  "status": "contracts_failed",
+  "source_changed_during_check": false,
+  "candidate_fingerprint": {
+    "sha256": "3bd6446512cea4d30d1efccf0a8a685b32d46a652a5fb2fdcc696d2d67bc6dc9",
+    "files": 573,
+    "patterns": [
+      "*.go",
+      "go.mod",
+      "go.sum"
+    ]
+  },
+  "checks": [
+    {
+      "id": "mixed_targets",
+      "description": "Apply identity then positional fallback independently to each restore target; do not impose source uniqueness.",
+      "status": "fail",
+      "tests_executed": 2,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestPublicMixedTargetIdentityAndPositionalFallback",
+        "TestPublicRepeatedIdentityTargets"
+      ],
+      "skipped_tests": [],
+      "exit_code": 1,
+      "elapsed_seconds": 2.42,
+      "output_sha256": "6509145b0643f10d0a3c2d6820d7ea641f3d558f936c242f3a1975ec761133a3",
+      "output_excerpt": "{\"Time\":\"2026-12-01T08:26:33.713827-08:00\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\"}\n{\"Time\":\"2026-12-01T08:26:33.89737-08:00\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicMixedTargetIdentityAndPositionalFallback\"}\n{\"Time\":\"2026-12-01T08:26:33.897666-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicMixedTargetIdentityAndPositionalFallback\",\"Output\":\"=== RUN   TestPublicMixedTargetIdentityAndPositionalFallback\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.898267-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicMixedTargetIdentityAndPositionalFallback\",\"Output\":\"    contract_test.go:28: identity target got 22, want 11\\n\",\"OutputType\":\"error\"}\n{\"Time\":\"2026-12-01T08:26:33.898308-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicMixedTargetIdentityAndPositionalFallback\",\"Output\":\"--- FAIL: TestPublicMixedTargetIdentityAndPositionalFallback (0.00s)\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.898317-08:00\",\"Action\":\"fail\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicMixedTargetIdentityAndPositionalFallback\",\"Elapsed\":0}\n{\"Time\":\"2026-12-01T08:26:33.898327-08:00\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicRepeatedIdentityTargets\"}\n{\"Time\":\"2026-12-01T08:26:33.898342-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicRepeatedIdentityTargets\",\"Output\":\"=== RUN   TestPublicRepeatedIdentityTargets\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.89877-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicRepeatedIdentityTargets\",\"Output\":\"    contract_test.go:38: repeated identity got 22, want 11\\n\",\"OutputType\":\"error\"}\n{\"Time\":\"2026-12-01T08:26:33.898786-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicRepeatedIdentityTargets\",\"Output\":\"--- FAIL: TestPublicRepeatedIdentityTargets (0.00s)\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.898789-08:00\",\"Action\":\"fail\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Test\":\"TestPublicRepeatedIdentityTargets\",\"Elapsed\":0}\n{\"Time\":\"2026-12-01T08:26:33.898805-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Output\":\"FAIL\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.899559-08:00\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Output\":\"FAIL\\tgithub.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\\t0.185s\\n\",\"OutputType\":\"frame\"}\n{\"Time\":\"2026-12-01T08:26:33.899571-08:00\",\"Action\":\"fail\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_s7r3n09r/mixed_targets\",\"Elapsed\":0.186}\n"
+    }
+  ],
+  "scope": "Posthoc finite public requirement checks prompted by review of the first repair; not part of the registered four-cell outcome."
+}

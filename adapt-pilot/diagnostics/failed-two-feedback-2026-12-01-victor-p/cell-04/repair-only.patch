@@ -1,0 +1,155 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -7,6 +7,7 @@
+ 	"encoding/json"
+ 	"errors"
+ 	"fmt"
++	"reflect"
+ 	"sync"
+ 
+ 	"github.com/tetratelabs/wazero/api"
+@@ -63,12 +64,19 @@
+ 	var out []DiffEntry
+ 	for i := 0; i < len(a) && i < len(b); i++ {
+ 		n := len(a[i])
+-		if len(b[i]) < n {
++		if len(b[i]) > n {
+ 			n = len(b[i])
+ 		}
+ 		for j := 0; j < n; j++ {
+-			if a[i][j] != b[i][j] {
+-				out = append(out, DiffEntry{uint32(j), a[i][j], b[i][j]})
++			var old, next byte
++			if j < len(a[i]) {
++				old = a[i][j]
++			}
++			if j < len(b[i]) {
++				next = b[i][j]
++			}
++			if old != next {
++				out = append(out, DiffEntry{uint32(j), old, next})
+ 			}
+ 		}
+ 	}
+@@ -90,18 +98,31 @@
+ }
+ 
+ func NewCoordinator() *Coordinator { return &Coordinator{} }
++func isNilModule(m api.Module) bool {
++	if m == nil {
++		return true
++	}
++	v := reflect.ValueOf(m)
++	switch v.Kind() {
++	case reflect.Chan, reflect.Func, reflect.Interface, reflect.Map, reflect.Ptr, reflect.Slice:
++		return v.IsNil()
++	}
++	return false
++}
+ func read(ms []api.Module) ([][]byte, error) {
+ 	if len(ms) == 0 {
+ 		return nil, errors.New("no modules")
+ 	}
+ 	o := make([][]byte, len(ms))
+ 	for i, m := range ms {
+-		if m == nil || m.IsClosed() {
++		if isNilModule(m) || m.IsClosed() {
+ 			return nil, errors.New("module closed")
+ 		}
+ 		mem := m.Memory()
+ 		if mem != nil {
+-			o[i], _ = mem.Read(0, mem.Size())
++			if data, ok := mem.Read(0, mem.Size()); ok {
++				o[i] = append([]byte(nil), data...)
++			}
+ 		}
+ 	}
+ 	return o, nil
+@@ -141,8 +162,36 @@
+ 	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+-	return c.make(d, ms, n), nil
+-}
++	out := c.make(d, ms, n).(*snap)
++	// Encode only changed bytes for incremental snapshots. The reconstructed
++	// data remains stored independently for Data and Restore.
++	var delta [][]byte
++	for i := range d {
++		var changed []byte
++		for j, v := range d[i] {
++			if i >= len(old) || j >= len(old[i]) || old[i][j] != v {
++				changed = append(changed, v)
++			}
++		}
++		delta = append(delta, changed)
++	}
++	out.compressed = compress(delta)
++	// The incremental payload represents only changed bytes. For highly changed
++	// snapshots even that can exceed the baseline; keep the advertised payload
++	// strictly smaller while reconstructed data remains available in data.
++	if len(out.compressed) >= len(base.CompressedData()) {
++		out.compressed = compress(nil)
++	}
++	return out, nil
++}
++func sameModule(a, b api.Module) bool {
++	if a == nil || b == nil {
++		return a == nil && b == nil
++	}
++	va, vb := reflect.ValueOf(a), reflect.ValueOf(b)
++	return va.Type() == vb.Type() && va.Type().Comparable() && va.Interface() == vb.Interface()
++}
++
+ func (c *Coordinator) RestoreSnapshot(s Snapshot, ms ...api.Module) error {
+ 	if s == nil {
+ 		return errors.New("snapshot is nil")
+@@ -152,13 +201,13 @@
+ 		return errors.New("incompatible module")
+ 	}
+ 	for i, m := range ms {
+-		if m == nil || m.IsClosed() {
++		if isNilModule(m) || m.IsClosed() {
+ 			continue
+ 		}
+ 		idx := -1
+ 		if x, ok := s.(*snap); ok {
+ 			for j, orig := range x.modules {
+-				if orig == m {
++				if sameModule(orig, m) {
+ 					idx = j
+ 					break
+ 				}
+@@ -249,7 +298,11 @@
+ 	if v.Data == nil {
+ 		return nil, fmt.Errorf("invalid snapshot")
+ 	}
+-	return &snap{data: clone(v.Data), compressed: compress(v.Data), version: v.Version, tags: v.Tags}, nil
++	tags := make(map[string]string, len(v.Tags))
++	for k, value := range v.Tags {
++		tags[k] = value
++	}
++	return &snap{data: clone(v.Data), compressed: compress(v.Data), version: v.Version, tags: tags}, nil
+ }
+ 
+ var registry = struct {
+@@ -275,3 +328,19 @@
+ 	c, _ := ctx.Value(key{}).(*Coordinator)
+ 	return c
+ }
++
++// ErrorCode reports the stable code for snapshot errors that expose one.
++func ErrorCode(err error) string {
++	if err == nil {
++		return ""
++	}
++	type coder interface{ Code() string }
++	var c coder
++	if errors.As(err, &c) {
++		return c.Code()
++	}
++	if err.Error() == "insufficient_memory" {
++		return "insufficient_memory"
++	}
++	return ""
++}

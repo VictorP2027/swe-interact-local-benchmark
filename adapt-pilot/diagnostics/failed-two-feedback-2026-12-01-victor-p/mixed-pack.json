@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "wazero-mixed-targets-posthoc-v1",
+  "scope": "Posthoc finite public requirement checks prompted by review of the first repair; not part of the registered four-cell outcome.",
+  "fingerprint": [
+    "*.go",
+    "go.mod",
+    "go.sum"
+  ],
+  "environment": {
+    "GOTOOLCHAIN": "local",
+    "GOWORK": "off",
+    "GOFLAGS": "-mod=readonly"
+  },
+  "checks": [
+    {
+      "id": "mixed_targets",
+      "kind": "go-test-json",
+      "description": "Apply identity then positional fallback independently to each restore target; do not impose source uniqueness.",
+      "files": [
+        {
+          "source": "mixed-targets.go.txt",
+          "target": "contract_test.go",
+          "sha256": "c1bbb97936287b6196a9633dbc2085d1f49614029bf38d7c873961a8e24a81c1"
+        }
+      ],
+      "argv": [
+        "go",
+        "test",
+        "-json",
+        "-count=1",
+        "-timeout",
+        "45s",
+        "{probe}"
+      ],
+      "timeout_seconds": 60
+    }
+  ]
+}

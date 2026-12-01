@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.1",
+  "pack_id": "wazero-public-contracts-v1",
+  "pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3",
+  "verified": false,
+  "status": "contracts_failed",
+  "source_changed_during_check": false,
+  "candidate_fingerprint": {
+    "sha256": "d458cb555d06404abc666c6b371e7fea27f92d807baa79a521f616dab13ddfa7",
+    "files": 573,
+    "patterns": [
+      "*.go",
+      "go.mod",
+      "go.sum"
+    ]
+  },
+  "checks": [
+    {
+      "id": "api",
+      "description": "Compile a consumer of the exported API explicitly required by the public task.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicAPIConsumerCompiles"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.143,
+      "output_sha256": "a5e22466c9524c2df7f173200ddf0cc8f2a3dec27b8b68006de2f03a3e3d7289",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:24:56.565212966Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\"}\n{\"Time\":\"2026-12-01T16:24:56.597540716Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Test\":\"TestPublicAPIConsumerCompiles\"}\n{\"Time\":\"2026-12-01T16:24:56.597706424Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Test\":\"TestPublicAPIConsumerCompiles\",\"Output\":\"=== RUN   TestPublicAPIConsumerCompiles\\n\"}\n{\"Time\":\"2026-12-01T16:24:56.599805758Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Test\":\"TestPublicAPIConsumerCompiles\",\"Output\":\"--- PASS: TestPublicAPIConsumerCompiles (0.00s)\\n\"}\n{\"Time\":\"2026-12-01T16:24:56.599826133Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Test\":\"TestPublicAPIConsumerCompiles\",\"Elapsed\":0}\n{\"Time\":\"2026-12-01T16:24:56.600386383Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:24:56.601209008Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\\t0.033s\\n\"}\n{\"Time\":\"2026-12-01T16:24:56.601515049Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/api\",\"Elapsed\":0.036}\n"
+    },
+    {
+      "id": "matching",
+      "description": "Reference identity precedes positional fallback; unmatched partial targets are skipped.",
+      "status": "pass",
+      "tests_executed": 3,
+      "passed_tests": [
+        "TestDiagnosticIdentityBeforePosition",
+        "TestDiagnosticPositionalFallback",
+        "TestDiagnosticPartialUnknownSkipped"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.462,
+      "output_sha256": "e98391a5b171d72911238da52fb4c266bb334c0647ac46db8a15297399a8a528",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:24:57.983777842Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\"}\n{\"Time\":\"2026-12-01T16:24:58.030417175Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticIdentityBeforePosition\"}\n{\"Time\":\"2026-12-01T16:24:58.030485258Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticIdentityBeforePosition\",\"Output\":\"=== RUN   TestDiagnosticIdentityBeforePosition\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.043170258Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticIdentityBeforePosition\",\"Output\":\"--- PASS: TestDiagnosticIdentityBeforePosition (0.01s)\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.043197842Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticIdentityBeforePosition\",\"Elapsed\":0.01}\n{\"Time\":\"2026-12-01T16:24:58.043754758Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPositionalFallback\"}\n{\"Time\":\"2026-12-01T16:24:58.043757967Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPositionalFallback\",\"Output\":\"=== RUN   TestDiagnosticPositionalFallback\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.043971925Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPositionalFallback\",\"Output\":\"--- PASS: TestDiagnosticPositionalFallback (0.00s)\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.043984758Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPositionalFallback\",\"Elapsed\":0}\n{\"Time\":\"2026-12-01T16:24:58.043988425Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPartialUnknownSkipped\"}\n{\"Time\":\"2026-12-01T16:24:58.043990092Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPartialUnknownSkipped\",\"Output\":\"=== RUN   TestDiagnosticPartialUnknownSkipped\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.061633592Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPartialUnknownSkipped\",\"Output\":\"--- PASS: TestDiagnosticPartialUnknownSkipped (0.02s)\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.061670092Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Test\":\"TestDiagnosticPartialUnknownSkipped\",\"Elapsed\":0.02}\n{\"Time\":\"2026-12-01T16:24:58.063016717Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.0646733Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\\t0.079s\\n\"}\n{\"Time\":\"2026-12-01T16:24:58.064994383Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/matching\",\"Elapsed\":0.081}\n"
+    },
+    {
+      "id": "memory",
+      "description": "An undersized target must return an error; automatic growth and nil success violate the contract.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicInsufficientRestoreReturnsError"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.396,
+      "output_sha256": "b492c2529c4898aef53cfee4b600a1de3bd8603a49859224d6c0afc2701d25b5",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:24:59.395050009Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\"}\n{\"Time\":\"2026-12-01T16:24:59.446256717Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Test\":\"TestPublicInsufficientRestoreReturnsError\"}\n{\"Time\":\"2026-12-01T16:24:59.446334009Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Test\":\"TestPublicInsufficientRestoreReturnsError\",\"Output\":\"=== RUN   TestPublicInsufficientRestoreReturnsError\\n\"}\n{\"Time\":\"2026-12-01T16:24:59.459017842Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Test\":\"TestPublicInsufficientRestoreReturnsError\",\"Output\":\"--- PASS: TestPublicInsufficientRestoreReturnsError (0.01s)\\n\"}\n{\"Time\":\"2026-12-01T16:24:59.459073259Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Test\":\"TestPublicInsufficientRestoreReturnsError\",\"Elapsed\":0.01}\n{\"Time\":\"2026-12-01T16:24:59.459696926Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:24:59.460884926Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\\t0.063s\\n\"}\n{\"Time\":\"2026-12-01T16:24:59.461202009Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory\",\"Elapsed\":0.066}\n"
+    },
+    {
+      "id": "gzip",
+      "description": "CompressedData must be a complete valid gzip stream, including deterministic dense edits.",
+      "status": "fail",
+      "tests_executed": 1,
+      "passed_tests": [],
+      "failed_tests": [
+        "TestPublicIncrementalIsValidGzip"
+      ],
+      "skipped_tests": [],
+      "exit_code": 1,
+      "elapsed_seconds": 1.481,
+      "output_sha256": "fdc4a2afc2ce9853324d73ed2f4439f046d9ddd47a6de184d8dd07944e078b2c",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:25:00.859705176Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\"}\n{\"Time\":\"2026-12-01T16:25:00.91023301Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Test\":\"TestPublicIncrementalIsValidGzip\"}\n{\"Time\":\"2026-12-01T16:25:00.91028776Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Test\":\"TestPublicIncrementalIsValidGzip\",\"Output\":\"=== RUN   TestPublicIncrementalIsValidGzip\\n\"}\n{\"Time\":\"2026-12-01T16:25:00.939098551Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Test\":\"TestPublicIncrementalIsValidGzip\",\"Output\":\"    contract_test.go:14: incremental compression is not smaller than baseline\\n\"}\n{\"Time\":\"2026-12-01T16:25:00.941472676Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Test\":\"TestPublicIncrementalIsValidGzip\",\"Output\":\"--- FAIL: TestPublicIncrementalIsValidGzip (0.03s)\\n\"}\n{\"Time\":\"2026-12-01T16:25:00.941504135Z\",\"Action\":\"fail\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Test\":\"TestPublicIncrementalIsValidGzip\",\"Elapsed\":0.03}\n{\"Time\":\"2026-12-01T16:25:00.942057426Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Output\":\"FAIL\\n\"}\n{\"Time\":\"2026-12-01T16:25:00.942976926Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Output\":\"FAIL\\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\\t0.081s\\n\"}\n{\"Time\":\"2026-12-01T16:25:00.943129051Z\",\"Action\":\"fail\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/gzip\",\"Elapsed\":0.083}\n"
+    },
+    {
+      "id": "memory_code",
+      "description": "The insufficient-memory error must expose ErrorCode equal to insufficient_memory.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicMemoryErrorCode"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.427,
+      "output_sha256": "2fb095f9e3af5da1fefb1cbdfe4c7606d328803e485c36e322a89e5b358c27cb",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:25:02.310093885Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\"}\n{\"Time\":\"2026-12-01T16:25:02.35675651Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Test\":\"TestPublicMemoryErrorCode\"}\n{\"Time\":\"2026-12-01T16:25:02.356816052Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Test\":\"TestPublicMemoryErrorCode\",\"Output\":\"=== RUN   TestPublicMemoryErrorCode\\n\"}\n{\"Time\":\"2026-12-01T16:25:02.36940751Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Test\":\"TestPublicMemoryErrorCode\",\"Output\":\"--- PASS: TestPublicMemoryErrorCode (0.01s)\\n\"}\n{\"Time\":\"2026-12-01T16:25:02.369427427Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Test\":\"TestPublicMemoryErrorCode\",\"Elapsed\":0.01}\n{\"Time\":\"2026-12-01T16:25:02.369968927Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:25:02.371019844Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\\t0.058s\\n\"}\n{\"Time\":\"2026-12-01T16:25:02.371316011Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/memory_code\",\"Elapsed\":0.061}\n"
+    },
+    {
+      "id": "incremental",
+      "description": "Check sparse-size reduction, reconstructed data, version/diff/summary and an incremental baseline.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicSparseIncremental"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.486,
+      "output_sha256": "09b9260ac53b779e1683d60ad824be8e82aab37bb454bb91e8ae8cdfd20d0dbe",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:25:03.773797845Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\"}\n{\"Time\":\"2026-12-01T16:25:03.825746136Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Test\":\"TestPublicSparseIncremental\"}\n{\"Time\":\"2026-12-01T16:25:03.825816803Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Test\":\"TestPublicSparseIncremental\",\"Output\":\"=== RUN   TestPublicSparseIncremental\\n\"}\n{\"Time\":\"2026-12-01T16:25:03.854389678Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Test\":\"TestPublicSparseIncremental\",\"Output\":\"--- PASS: TestPublicSparseIncremental (0.03s)\\n\"}\n{\"Time\":\"2026-12-01T16:25:03.854435095Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Test\":\"TestPublicSparseIncremental\",\"Elapsed\":0.03}\n{\"Time\":\"2026-12-01T16:25:03.855051053Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:25:03.856348011Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\\t0.080s\\n\"}\n{\"Time\":\"2026-12-01T16:25:03.856670011Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/incremental\",\"Elapsed\":0.083}\n"
+    },
+    {
+      "id": "values",
+      "description": "Check independent Data/Tags, full gzip content, serialization, summary, chain, registry and context helpers.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicValuesAndSerialization"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.567,
+      "output_sha256": "7042b44c7426cbc536307b8b41bb5dc5ab20d934963e8a1d375dc75c013e37cb",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:25:05.33916722Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\"}\n{\"Time\":\"2026-12-01T16:25:05.38658747Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Test\":\"TestPublicValuesAndSerialization\"}\n{\"Time\":\"2026-12-01T16:25:05.386696262Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Test\":\"TestPublicValuesAndSerialization\",\"Output\":\"=== RUN   TestPublicValuesAndSerialization\\n\"}\n{\"Time\":\"2026-12-01T16:25:05.422392387Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Test\":\"TestPublicValuesAndSerialization\",\"Output\":\"--- PASS: TestPublicValuesAndSerialization (0.03s)\\n\"}\n{\"Time\":\"2026-12-01T16:25:05.422437887Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Test\":\"TestPublicValuesAndSerialization\",\"Elapsed\":0.03}\n{\"Time\":\"2026-12-01T16:25:05.423137345Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:25:05.424563345Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\\t0.083s\\n\"}\n{\"Time\":\"2026-12-01T16:25:05.424898095Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/values\",\"Elapsed\":0.086}\n"
+    },
+    {
+      "id": "errors",
+      "description": "Check error strings explicitly stated in the public task.",
+      "status": "pass",
+      "tests_executed": 1,
+      "passed_tests": [
+        "TestPublicErrorContracts"
+      ],
+      "failed_tests": [],
+      "skipped_tests": [],
+      "exit_code": 0,
+      "elapsed_seconds": 1.444,
+      "output_sha256": "ce03621faa165b627937d8b9ee1dbc30d6869b37303ba8d191cfc41fd0db319d",
+      "output_excerpt": "{\"Time\":\"2026-12-01T16:25:06.806170679Z\",\"Action\":\"start\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\"}\n{\"Time\":\"2026-12-01T16:25:06.854748846Z\",\"Action\":\"run\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Test\":\"TestPublicErrorContracts\"}\n{\"Time\":\"2026-12-01T16:25:06.854821179Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Test\":\"TestPublicErrorContracts\",\"Output\":\"=== RUN   TestPublicErrorContracts\\n\"}\n{\"Time\":\"2026-12-01T16:25:06.866317138Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Test\":\"TestPublicErrorContracts\",\"Output\":\"--- PASS: TestPublicErrorContracts (0.01s)\\n\"}\n{\"Time\":\"2026-12-01T16:25:06.866369929Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Test\":\"TestPublicErrorContracts\",\"Elapsed\":0.01}\n{\"Time\":\"2026-12-01T16:25:06.867500804Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Output\":\"PASS\\n\"}\n{\"Time\":\"2026-12-01T16:25:06.868833221Z\",\"Action\":\"output\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Output\":\"ok  \\tgithub.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\\t0.060s\\n\"}\n{\"Time\":\"2026-12-01T16:25:06.869213054Z\",\"Action\":\"pass\",\"Package\":\"github.com/tetratelabs/wazero/contract_gate_probe_ej00hdjw/errors\",\"Elapsed\":0.063}\n"
+    }
+  ],
+  "scope": "Finite independently compiled examples derived from the public task. No hidden verifier tests; no exhaustive correctness or universal compression guarantee."
+}

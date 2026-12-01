@@ -1,0 +1,33 @@
+{
+  "posthoc": true,
+  "rows": [
+    {
+      "label": "original-repeat1",
+      "verified": false,
+      "checks": [
+        {
+          "status": "fail",
+          "tests_executed": 2,
+          "failed_tests": [
+            "TestPublicMixedTargetIdentityAndPositionalFallback",
+            "TestPublicRepeatedIdentityTargets"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "specific-repeat1",
+      "verified": false,
+      "checks": [
+        {
+          "status": "fail",
+          "tests_executed": 2,
+          "failed_tests": [
+            "TestPublicMixedTargetIdentityAndPositionalFallback",
+            "TestPublicRepeatedIdentityTargets"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+package publiccontract
+import("bytes";"compress/gzip";"io";"context";"testing";"github.com/tetratelabs/wazero";"github.com/tetratelabs/wazero/api";"github.com/tetratelabs/wazero/experimental/snapshot")
+var minimal = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func mod(t *testing.T,r wazero.Runtime,name string) api.Module {
+ t.Helper();m,e:=r.InstantiateWithConfig(context.Background(),minimal,wazero.NewModuleConfig().WithName(name));if e!=nil{t.Fatal(e)};return m
+}
+func TestPublicValuesAndSerialization(t *testing.T){
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx);m:=mod(t,r,"a");m.Memory().WriteByte(0,11)
+ c:=snapshot.NewCoordinator();s,e:=c.CaptureSnapshot(m);if e!=nil{t.Fatal(e)};s.SetTag("k","v")
+ d:=s.Data();d[0][0]=99;if s.Data()[0][0]!=11{t.Fatal("Data aliases mutable state")}
+ tags:=s.Tags();tags["k"]="wrong";if s.Tags()["k"]!="v"{t.Fatal("Tags aliases mutable state")}
+ g,e:=gzip.NewReader(bytes.NewReader(s.CompressedData()));if e!=nil{t.Fatal(e)};b,e:=io.ReadAll(g);g.Close();if e!=nil||!bytes.Equal(b,s.Data()[0]){t.Fatal("full compressed payload must decode to full Data")}
+ raw,e:=snapshot.MarshalSnapshot(s);if e!=nil{t.Fatal(e)};v,e:=snapshot.UnmarshalSnapshot(raw);if e!=nil{t.Fatal(e)}
+ if !bytes.Equal(v.Data()[0],s.Data()[0])||v.Tags()["k"]!="v"||v.Version()!=s.Version(){t.Fatal("serialization lost public state")}
+ if _,e=snapshot.UnmarshalSnapshot([]byte{1,2,3});e==nil{t.Fatal("invalid serialization must error")}
+ summary:=snapshot.Summarize(s);if summary.TotalModules!=1||summary.TotalBytes!=uint64(len(s.Data()[0]))||summary.ModifiedBytes!=0||summary.Version!=s.Version(){t.Fatal("incorrect summary")}
+ ch:=snapshot.NewChain();if ch.Head()!=nil||ch.Len()!=0{t.Fatal("new chain not empty")};ch.Push(s);ch.Push(v);list:=ch.Snapshots();list[0]=nil;if ch.Len()!=2||ch.Head()==nil||ch.Head().Version()!=v.Version()||ch.Snapshots()[0]==nil||ch.Snapshots()[0].Data()[0][0]!=11{t.Fatal("chain state aliases list")}
+ snapshot.Register(t.Name(),c);defer snapshot.Unregister(t.Name());if got,ok:=snapshot.Get(t.Name());!ok||got!=c{t.Fatal("registry failed")}
+ if snapshot.GetCoordinator(snapshot.WithCoordinator(ctx,c))!=c{t.Fatal("context helper failed")}
+}

@@ -1,0 +1,48 @@
+{
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "scope": "The two failures behind standard ADAPT 1/3 in the initial persistence-instruction pilot; not the separate wording pilot.",
+  "cells": [
+    {
+      "id": "cell-01",
+      "repeat": 1,
+      "condition": "generic"
+    },
+    {
+      "id": "cell-02",
+      "repeat": 1,
+      "condition": "specific"
+    },
+    {
+      "id": "cell-03",
+      "repeat": 3,
+      "condition": "specific"
+    },
+    {
+      "id": "cell-04",
+      "repeat": 3,
+      "condition": "generic"
+    }
+  ],
+  "registered_before_repairs": true,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_tokens": 48000,
+  "tool_output_tokens": 10000,
+  "max_repairs": 2,
+  "max_parallel_cells": 2,
+  "native_seconds_per_repair": 3600,
+  "requested_service_tier": "fast",
+  "treatment": "Specific public-contract failure output versus generic failed-verification notice. Both retain original task, explicit permission to test, same validator and stop rule.",
+  "controls": "Same frozen starting source within each case; same native ADAPT binary, persistence instruction, tools and budgets. No hidden grader feedback or minimal fix.",
+  "round_policy": "Fresh model context each round, persistent Linux coding container. Stop on public-gate pass or two repairs. Canonical grading after freeze only.",
+  "limits": [
+    "One draw per condition per selected case; exploratory, not statistical evidence.",
+    "No exposed model sampling seed; repeat labels do not imply matched randomness.",
+    "Public contract pack designed after observing failures.",
+    "Both conditions learn that verification failed; only specific condition sees which checks and their output.",
+    "Selected repair cases, not new original-task generation accuracy."
+  ],
+  "engine_sha256": "fee9368839986894ee606668c446e9bff41e1b1ee09a4f67f714b519552f7171",
+  "pack_sha256": "2b3366253da00b79e0bd83e17cc3553178628efa221a14e1d82b8d194449a2a3",
+  "driver_sha256": "0187704905ee86f95f68daa51eda97698f7820c548a7e682f6c9e376115df160"
+}

@@ -1,0 +1,39 @@
+package publiccontract
+
+import (
+ "context"
+ "testing"
+ "github.com/tetratelabs/wazero"
+ "github.com/tetratelabs/wazero/api"
+ "github.com/tetratelabs/wazero/experimental/snapshot"
+)
+
+var minimal = []byte{0,97,115,109,1,0,0,0,5,3,1,0,1,7,10,1,6,'m','e','m','o','r','y',2,0}
+func module(t *testing.T, r wazero.Runtime, name string) api.Module {
+ t.Helper()
+ m,err:=r.InstantiateWithConfig(context.Background(),minimal,wazero.NewModuleConfig().WithName(name))
+ if err!=nil {t.Fatal(err)}
+ return m
+}
+func TestPublicMixedTargetIdentityAndPositionalFallback(t *testing.T) {
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx)
+ a,b,n:=module(t,r,"a"),module(t,r,"b"),module(t,r,"replacement")
+ a.Memory().WriteByte(0,11);b.Memory().WriteByte(0,22)
+ c:=snapshot.NewCoordinator();s,err:=c.CaptureSnapshot(a,b);if err!=nil{t.Fatal(err)}
+ a.Memory().WriteByte(0,0)
+ // The new target at position zero falls back to captured position zero.
+ // Original a also maps to captured a by identity, regardless of position.
+ if err=c.RestoreSnapshot(s,n,a);err!=nil{t.Fatal(err)}
+ if v,_:=n.Memory().ReadByte(0);v!=11{t.Fatalf("positional replacement got %d, want 11",v)}
+ if v,_:=a.Memory().ReadByte(0);v!=11{t.Fatalf("identity target got %d, want 11",v)}
+}
+func TestPublicRepeatedIdentityTargets(t *testing.T) {
+ ctx:=context.Background();r:=wazero.NewRuntime(ctx);defer r.Close(ctx)
+ a,b:=module(t,r,"a"),module(t,r,"b")
+ a.Memory().WriteByte(0,11);b.Memory().WriteByte(0,22)
+ c:=snapshot.NewCoordinator();s,err:=c.CaptureSnapshot(a,b);if err!=nil{t.Fatal(err)}
+ a.Memory().WriteByte(0,0)
+ // Each target matches by identity. The task does not impose uniqueness.
+ if err=c.RestoreSnapshot(s,a,a);err!=nil{t.Fatal(err)}
+ if v,_:=a.Memory().ReadByte(0);v!=11{t.Fatalf("repeated identity got %d, want 11",v)}
+}

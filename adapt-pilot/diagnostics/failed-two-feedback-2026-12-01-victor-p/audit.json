@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "cells": [
+    {
+      "cell": "cell-01",
+      "same_start_as_paired_condition": true,
+      "all_repairs_completed": true,
+      "frozen_patch_verified": true,
+      "terminal_calls": 12,
+      "no_checker_path_access_in_project_terminal": true,
+      "changed_files": [
+        "experimental/snapshot/snapshot.go"
+      ]
+    },
+    {
+      "cell": "cell-02",
+      "same_start_as_paired_condition": true,
+      "all_repairs_completed": true,
+      "frozen_patch_verified": true,
+      "terminal_calls": 6,
+      "no_checker_path_access_in_project_terminal": true,
+      "changed_files": [
+        "experimental/snapshot/snapshot.go"
+      ]
+    },
+    {
+      "cell": "cell-03",
+      "same_start_as_paired_condition": true,
+      "all_repairs_completed": true,
+      "frozen_patch_verified": true,
+      "terminal_calls": 7,
+      "no_checker_path_access_in_project_terminal": true,
+      "changed_files": [
+        "experimental/snapshot/snapshot.go"
+      ]
+    },
+    {
+      "cell": "cell-04",
+      "same_start_as_paired_condition": true,
+      "all_repairs_completed": true,
+      "frozen_patch_verified": true,
+      "terminal_calls": 15,
+      "no_checker_path_access_in_project_terminal": true,
+      "changed_files": [
+        "experimental/snapshot/snapshot.go"
+      ]
+    }
+  ],
+  "counts": {
+    "generic": {
+      "cells": 2,
+      "canonical_passes": 1,
+      "public_gate_passes": 1
+    },
+    "specific": {
+      "cells": 2,
+      "canonical_passes": 2,
+      "public_gate_passes": 2
+    }
+  },
+  "original_artifacts_unchanged": true,
+  "followup_separate": true,
+  "followup_canonical_feature_passes": 78,
+  "posthoc_manual_control": true,
+  "actual_tiers": [
+    "auto",
+    "default"
+  ],
+  "evidence_limit": "Project-terminal access audit does not constitute an OS-level information-flow security boundary."
+}

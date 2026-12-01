@@ -1,0 +1,39 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -175,20 +175,27 @@
+ 		return errors.New("incompatible module")
+ 	}
+ 	targets := make([]int, len(mods))
++	used := make([]bool, len(s.data))
+ 	for i := range targets {
+ 		targets[i] = -1
+ 	}
++	// Resolve every reference identity before applying positional fallback. This
++	// matters when the complete target list is reordered or mixes known and
++	// replacement modules.
++	for i, m := range mods {
++		for j, orig := range s.modules {
++			if !used[j] && same(m, orig) {
++				targets[i] = j
++				used[j] = true
++				break
++			}
++		}
++	}
+ 	if len(mods) == len(s.data) {
+ 		for i := range targets {
+-			targets[i] = i
+-		}
+-	} else {
+-		for i, m := range mods {
+-			for j, orig := range s.modules {
+-				if same(m, orig) {
+-					targets[i] = j
+-					break
+-				}
++			if targets[i] < 0 && !used[i] {
++				targets[i] = i
++				used[i] = true
+ 			}
+ 		}
+ 	}

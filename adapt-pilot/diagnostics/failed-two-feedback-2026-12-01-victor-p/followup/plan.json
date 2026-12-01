@@ -1,0 +1,19 @@
+{
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "arms": [
+    "adapt"
+  ],
+  "max_repairs_per_arm": 1,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "context_tokens": 48000,
+  "requested_tier": "fast",
+  "seed": "Frozen first specific identity repair, canonical78/78 but failing the new mixed-target public probes",
+  "seed_sha256": "64db70987077a6a6b909e478fa23284f1b4c09e7a6570a9dc665ace658e11b84",
+  "prior_pilot": "Separate posthoc follow-up after code review of cell-02; not pooled into the registered four-cell ablation.",
+  "purpose": "Engineering validation of an external verification-and-repair controller, not benchmark accuracy or an ADAPT ablation.",
+  "agent_inputs": "Original public instruction plus public contract failure feedback. No hidden grader or minimal fix supplied.",
+  "round_policy": "Fresh model context each repair round; same persistent coding container. One-repair maximum, one-hour native limit.",
+  "engine_sha256": "fee9368839986894ee606668c446e9bff41e1b1ee09a4f67f714b519552f7171",
+  "pack_sha256": "ac3366c29a5291db5bb43d94c890a6f0eea397aed2e2e3bb303814df0dde9d4c"
+}

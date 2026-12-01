@@ -1,0 +1,31 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -175,7 +175,6 @@
+ 		return errors.New("incompatible module")
+ 	}
+ 	targets := make([]int, len(mods))
+-	used := make([]bool, len(s.data))
+ 	for i := range targets {
+ 		targets[i] = -1
+ 	}
+@@ -184,18 +183,16 @@
+ 	// replacement modules.
+ 	for i, m := range mods {
+ 		for j, orig := range s.modules {
+-			if !used[j] && same(m, orig) {
++			if same(m, orig) {
+ 				targets[i] = j
+-				used[j] = true
+ 				break
+ 			}
+ 		}
+ 	}
+ 	if len(mods) == len(s.data) {
+ 		for i := range targets {
+-			if targets[i] < 0 && !used[i] {
++			if targets[i] < 0 {
+ 				targets[i] = i
+-				used[i] = true
+ 			}
+ 		}
+ 	}

@@ -1,0 +1,62 @@
+--- a/experimental/snapshot/snapshot.go
++++ b/experimental/snapshot/snapshot.go
+@@ -141,7 +141,27 @@
+ 	}
+ 	c.mu.Lock()
+ 	defer c.mu.Unlock()
+-	return c.make(d, ms, n), nil
++	c.version++
++	// Incremental payloads contain only changed byte records. This keeps sparse
++	// snapshots smaller while Data continues to hold the reconstructed image.
++	var delta bytes.Buffer
++	for i := range d {
++		for j, v := range d[i] {
++			if i >= len(old) || j >= len(old[i]) || v != old[i][j] {
++				_ = delta.WriteByte(byte(i))
++				_ = delta.WriteByte(byte(j))
++				_ = delta.WriteByte(byte(j >> 8))
++				_ = delta.WriteByte(byte(j >> 16))
++				_ = delta.WriteByte(byte(j >> 24))
++				_ = delta.WriteByte(v)
++			}
++		}
++	}
++	var zipped bytes.Buffer
++	zw := gzip.NewWriter(&zipped)
++	_, _ = zw.Write(delta.Bytes())
++	_ = zw.Close()
++	return &snap{data: clone(d), compressed: zipped.Bytes(), version: c.version, tags: map[string]string{}, modified: n, modules: append([]api.Module(nil), ms...)}, nil
+ }
+ func (c *Coordinator) RestoreSnapshot(s Snapshot, ms ...api.Module) error {
+ 	if s == nil {
+@@ -175,7 +195,7 @@
+ 			continue
+ 		}
+ 		if mem.Size() < uint32(len(data[idx])) {
+-			return errors.New("insufficient_memory")
++			return codedError{code: "insufficient_memory", message: "insufficient_memory"}
+ 		}
+ 		for j, v := range data[idx] {
+ 			mem.WriteByte(uint32(j), v)
+@@ -275,3 +295,21 @@
+ 	c, _ := ctx.Value(key{}).(*Coordinator)
+ 	return c
+ }
++
++// codedError associates a stable public error code with an error.
++type codedError struct{ code, message string }
++
++func (e codedError) Error() string     { return e.message }
++func (e codedError) ErrorCode() string { return e.code }
++
++// ErrorCode returns the machine-readable code of err, or an empty string when absent.
++func ErrorCode(err error) string {
++	if err == nil {
++		return ""
++	}
++	var coded interface{ ErrorCode() string }
++	if errors.As(err, &coded) {
++		return coded.ErrorCode()
++	}
++	return ""
++}
