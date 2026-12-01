@@ -1,0 +1,587 @@
+{
+  "format": "wazero-stock-followup-10x-v1",
+  "status": "complete",
+  "diagnostic_only": true,
+  "primary_benchmark": false,
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_tokens": 48000,
+  "usable_input_tokens": 45600,
+  "tool_output_cap_tokens": 10000,
+  "coding_allowance_seconds": 3600,
+  "counts": {
+    "passed": 1,
+    "scored": 10,
+    "error_code_api_missing": 2,
+    "feature_compilation_blocked": 2,
+    "undersized_restore_failures": 2,
+    "actors_with_compaction": 0,
+    "pass_rate_percent": 10.0,
+    "runtime_evaluable": 8
+  },
+  "draws": [
+    {
+      "repeat": 1,
+      "arm": "stock",
+      "reward": 1.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 24133,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "agent_usage": {
+        "cached_input_tokens": 193920,
+        "completed_turns": 1,
+        "input_tokens": 220304,
+        "output_tokens": 3014,
+        "reasoning_output_tokens": 258,
+        "total_tokens": 223318
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "8e4e65d26d97c89c7778f669777dfafad7ecc360a3646bf87b77164d02c264a8",
+        "patch_sha256": "6a9de55d71a05a9e93e5f6db575d2dce6e786635bdb082e3b67b3eba57e1b558",
+        "source_sha256": "f19b352b2ef563599fcdaf5c0d37b33c01ef7239e7864efa2e17a3ad54f5ec24",
+        "verifier_log_sha256": "db6ba88e6356e0acb1e22b025db2428847c7fd77c20273dc65bb4df6f681ec09",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 2,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19727,
+        "compaction_markers": 0,
+        "token_events": 17
+      },
+      "agent_usage": {
+        "cached_input_tokens": 197888,
+        "completed_turns": 1,
+        "input_tokens": 238834,
+        "output_tokens": 3763,
+        "reasoning_output_tokens": 517,
+        "total_tokens": 242597
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "c7ce5269f635e532e3301e29b3b8101b8ec42611df1c8a7203bd1b8f41d6b3a5",
+        "patch_sha256": "8cd1057bacff0ef711dcc1a3e5002f016386a18565b2853f933beb905805cd73",
+        "source_sha256": "e2d65a74bfe7ce181e6042cd08e5bc570c280ca260c9d9f25e317f46383b2771",
+        "verifier_log_sha256": "e239987697de5e84fb85e284b704ecb5bd4327b415257b967ec8af67a5795643",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 3,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19316,
+        "compaction_markers": 0,
+        "token_events": 13
+      },
+      "agent_usage": {
+        "cached_input_tokens": 153728,
+        "completed_turns": 1,
+        "input_tokens": 175251,
+        "output_tokens": 3734,
+        "reasoning_output_tokens": 478,
+        "total_tokens": 178985
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "55499d22a469ee9cba1516219c9feed393e378613cabc489d0c9509a80c9fbbd",
+        "patch_sha256": "4ea8879c0cbc45a2f6d9d9d8c639c0bc35e05654dc074f50df3aa6b52fc9ee7a",
+        "source_sha256": "5aa6f11706948b8d1eb720a0fa3bf0ff7ceefd154212a2c34504df426de53805",
+        "verifier_log_sha256": "e45b9eb54c66d0b7eab196225bab3f4990a087e82579dbbca4aa27305439dd13",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 4,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18553,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "agent_usage": {
+        "cached_input_tokens": 148864,
+        "completed_turns": 1,
+        "input_tokens": 186924,
+        "output_tokens": 2908,
+        "reasoning_output_tokens": 293,
+        "total_tokens": 189832
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+        "TestCoordinator_CaptureIncremental_MultiModule",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "529932fcd37f764fea6806148242a4e62d17742fc98fa4c689a7eb22ae26840b",
+        "patch_sha256": "015423fec986ab300fd963cdfe033c8113cc667082a566f28e4c5d51d368a905",
+        "source_sha256": "a454551bf867e5ec762a3fbf857f1b0b9faf3420dd00f05421a1bd9db6c874c5",
+        "verifier_log_sha256": "367961ca9f57fa4bf8208d2aee36d5e4a1c446abbe0ca71225938f8369c92f72",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 5,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18613,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "agent_usage": {
+        "cached_input_tokens": 186368,
+        "completed_turns": 1,
+        "input_tokens": 215464,
+        "output_tokens": 3465,
+        "reasoning_output_tokens": 199,
+        "total_tokens": 218929
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_CaptureIncremental_MultiModule",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "af140e090146051919e804d576fc27a7ea9afe6968917b798c76101ba3f061b8",
+        "patch_sha256": "fcdffb8bb097a95650ec9609eb93afb3aac794460ed9f2826abf38f454095baa",
+        "source_sha256": "77afe86ea1181159a25ad966d9906ffc0bd9b98ded0f3a50df28670828eb43a0",
+        "verifier_log_sha256": "5a36c293058f4adf76f4cda8e7f327962a6ce7fca7c55b1f75696e42e51a772f",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 6,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 18627,
+        "compaction_markers": 0,
+        "token_events": 12
+      },
+      "agent_usage": {
+        "cached_input_tokens": 138112,
+        "completed_turns": 1,
+        "input_tokens": 158472,
+        "output_tokens": 3200,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 161672
+      },
+      "error_code_api": "missing",
+      "feature_build_failed": true,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "de970c406c1ede59e09319cbdbb70214f89ee347067e8cff988a96c70e6231af",
+        "patch_sha256": "1563b0b028019a950e20837881f67e4e0d069988bae1ae660de2e2ec4afd989c",
+        "source_sha256": "84ab316cd1f9d69c50673bb03b5f7384f81d1b86c35a2fb02a0b8b7a916a9f6f",
+        "verifier_log_sha256": "1c6496874538435e8642094407cebbea45477c9a59ee628b319a01c9ae6efa6d",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 7,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19258,
+        "compaction_markers": 0,
+        "token_events": 16
+      },
+      "agent_usage": {
+        "cached_input_tokens": 214144,
+        "completed_turns": 1,
+        "input_tokens": 235889,
+        "output_tokens": 2763,
+        "reasoning_output_tokens": 88,
+        "total_tokens": 238652
+      },
+      "error_code_api": "missing",
+      "feature_build_failed": true,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [],
+      "undefined_symbols": [
+        "snapshot.ErrorCode"
+      ],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "87e245591b54f7884b6d00d4950c961a95764cf962aa52913a9024355070f2fe",
+        "patch_sha256": "2caf13d7162cb03d407d9c64bd425f5689ca55012c3676ccc6bd35e51f4e8aaa",
+        "source_sha256": "cdfc16dec33303426b918c5adb118e3495fa62374c3de03ffed219673b1adf0f",
+        "verifier_log_sha256": "6372ec2d153c732415e378459ceed182b6ce85c4f4b5682aee010387db837124",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 8,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 19848,
+        "compaction_markers": 0,
+        "token_events": 18
+      },
+      "agent_usage": {
+        "cached_input_tokens": 228480,
+        "completed_turns": 1,
+        "input_tokens": 259482,
+        "output_tokens": 3794,
+        "reasoning_output_tokens": 363,
+        "total_tokens": 263276
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_CaptureIncremental_FullMemoryReconstruction",
+        "TestCoordinator_CaptureIncremental_MultiModule",
+        "TestCoordinator_CaptureIncremental_CompressedSmallerThanBaseline"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "638b3c2802a4c5eeea430b9689d63377e4803c7a2897eb14f6aff09c049637a6",
+        "patch_sha256": "ba9c28c8303b77c725306b049191d9ceabe2cdc1b2ab14de0f6d8447de1c28ea",
+        "source_sha256": "376f2d2e3837d13dd06fc2a8eedc52d8ef385fbc121f288f79c9e3c86840629e",
+        "verifier_log_sha256": "6142eee8454ae03068a785a25c9ad15f153c83e939386950ace242fbfbebf970",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 9,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 17789,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "agent_usage": {
+        "cached_input_tokens": 156928,
+        "completed_turns": 1,
+        "input_tokens": 177100,
+        "output_tokens": 3501,
+        "reasoning_output_tokens": 257,
+        "total_tokens": 180601
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [],
+      "failed_feature_tests": [
+        "TestCoordinator_CaptureIncremental_FromIncrementalBaseline",
+        "TestCoordinator_RestoreSnapshot_ReorderedModuleList",
+        "TestCoordinator_RestoreSnapshot_IdentityBeforePositional"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "7937d174e7ccf577f637f0aa8a00dfa37b739246de4985403fd624f570d595e0",
+        "patch_sha256": "060a82ad0a2d14d057ac2868637432f841d153cf533f123d45168bb889c69336",
+        "source_sha256": "583b57e36dab9abf457c853338c3a32ac1671da162a9ac12856a152b5e608d94",
+        "verifier_log_sha256": "16334c5c63be35af4199093723c3340dbdf8cd0e92426f019d57cc626de8630d",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    },
+    {
+      "repeat": 10,
+      "arm": "stock",
+      "reward": 0.0,
+      "generation_attempt": "0001",
+      "image_id": "sha256:d9296c52cefa4a91df82d4c283475605822923855a488ef8433bd919a6fe0c68",
+      "actor_prompt_sha256": "07b132985b5788d2240a088c1c77a2bc08956f6d84912072565923ab83a20e0e",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "working_context_tokens": 48000,
+      "native_context": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "usable_input_windows": [
+          45600
+        ],
+        "peak_recorded_input_tokens": 16918,
+        "compaction_markers": 0,
+        "token_events": 14
+      },
+      "agent_usage": {
+        "cached_input_tokens": 127104,
+        "completed_turns": 1,
+        "input_tokens": 169182,
+        "output_tokens": 3656,
+        "reasoning_output_tokens": 415,
+        "total_tokens": 172838
+      },
+      "error_code_api": "available",
+      "feature_build_failed": false,
+      "memory_size_failure_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "failed_feature_tests": [
+        "TestCoordinator_RestoreSnapshot_MemorySizeMismatch",
+        "TestCoordinator_RestoreSnapshot_InsufficientMemory"
+      ],
+      "undefined_symbols": [],
+      "requested_service_tier": "Fast/priority",
+      "actual_service_tier_known": false,
+      "stock_http_capture_available": false,
+      "evidence": {
+        "result_sha256": "ad2f46a443917d0f692a204ecb07bb15866b785a3dd3bbdadfeeab668f5112b4",
+        "patch_sha256": "1d0cfd19aabc5ba649ef03a45c7c1342369e23461bea59d9646f2be62cdd4d80",
+        "source_sha256": "5e0d8673b23c0073a3530791934e66c96991daed474c54ec836278b16309229c",
+        "verifier_log_sha256": "a0c9029a83be5448a673d4caf22a333fc5ccda6d32bc5c01ff628cc3c9baf212",
+        "fast_adapter_sha256": "0a8e9dc7eb896d1402b55d94bb8f80efe7b3bcec0fec8a822505e88b9af7c0a8"
+      }
+    }
+  ],
+  "comparison": {
+    "adapt_instruction_on": {
+      "pass_rate_percent": 50.0,
+      "passed": 5,
+      "scored": 10,
+      "error_code_api_missing": 0,
+      "undersized_restore_failures": 3,
+      "feature_compilation_blocked": 0
+    },
+    "adapt_instruction_off": {
+      "pass_rate_percent": 0.0,
+      "passed": 0,
+      "scored": 10,
+      "error_code_api_missing": 5,
+      "undersized_restore_failures": 1,
+      "feature_compilation_blocked": 5
+    },
+    "same_actor_task_prompt": true,
+    "same_image_and_grader": true,
+    "separately_collected_stock_followup": true,
+    "randomized_three_arm_experiment": false,
+    "native_helpers_differ": true
+  },
+  "actual_stock_service_tier": "Unknown; Fast CLI override recorded, HTTP response capture unavailable.",
+  "limitations": [
+    "One selected task, ten new stock generations.",
+    "Follow-up stock cohort is temporally separated from the earlier ADAPT cohorts; differences cannot be uniquely attributed to one harness mechanism.",
+    "Native helper interfaces differ across stock and ADAPT, despite the same task terminal transport.",
+    "Model sampling seeds are unavailable; repeat indices do not imply seed matching.",
+    "Four concurrent stock actors; no controlled latency comparison.",
+    "No semantic rerolls; preserve interruptions and recover only frozen grading.",
+    "Memory behavior is evaluable in canonical tests only when feature compilation succeeds."
+  ],
+  "audit": {
+    "passed": true,
+    "checks": 194
+  },
+  "previous_artifacts_unchanged": true,
+  "provenance": {
+    "supervisor_sha256": "d770e8c56ce7b2a70398ee33eeb2732138cc808e8c432cb13e22e61876dd6a7a",
+    "endpoint_sha256": "8722a49c72fc4eee405ec3a98e0a1b411f0ea7d15f3f2cd4e495bb6b691e0dfd",
+    "delegate_sha256": "be12044c682ac071ca105f178514bc0a170984d350f78844bf4623e70519ef5a",
+    "release_commit": "166c433f79dd667f76d093898a39aa795f3e3349",
+    "dataset_commit": "b32f98c3b8f76ca65e84341d1f30e5af7135f85d"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "created_protocol": "Registered before ten new stock actors; ADAPT instruction cohorts already completed and unblinded.",
+  "task": "deepswe_wazero-multi-module-snapshots",
+  "draws": 10,
+  "repeats": 10,
+  "order": [
+    [
+      1,
+      "stock"
+    ],
+    [
+      2,
+      "stock"
+    ],
+    [
+      3,
+      "stock"
+    ],
+    [
+      4,
+      "stock"
+    ],
+    [
+      5,
+      "stock"
+    ],
+    [
+      6,
+      "stock"
+    ],
+    [
+      7,
+      "stock"
+    ],
+    [
+      8,
+      "stock"
+    ],
+    [
+      9,
+      "stock"
+    ],
+    [
+      10,
+      "stock"
+    ]
+  ],
+  "max_concurrent_actors": 4,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "working_context_tokens": 48000,
+  "tool_output_tokens": 10000,
+  "coding_allowance_seconds": 3600,
+  "service_tier_requested": "Fast/priority; stock HTTP responses are not captured, so actual tier is unknown",
+  "treatment": "Stock Codex whole-harness follow-up reference. No ADAPT backend. Native store/load helpers are enabled; they were disabled in both ADAPT instruction conditions.",
+  "outcomes": [
+    "Canonical task pass (primary)",
+    "Required ErrorCode API availability",
+    "Named feature failures and conditional undersized-memory failures",
+    "Native compaction markers",
+    "Actual model/effort/context and same original actor task prompt"
+  ],
+  "controls": "Fresh untouched and upstream known-good verifier controls before coding. Fresh original base in each actor; no previous patch, diagnosis or feature-test feedback supplied.",
+  "comparison_reference": "The earlier twenty fresh ADAPT instruction runs are retained unchanged: standard5/10, instruction-removed0/10. These stock actors run later, not in randomized/interleaved three-arm blocks.",
+  "hypothesis": "Provides a whole-harness comparison on the selected Wazero task. It is not a one-component backend ablation.",
+  "limitations": [
+    "One selected task, ten new stock generations.",
+    "Follow-up stock cohort is temporally separated from the earlier ADAPT cohorts; differences cannot be uniquely attributed to one harness mechanism.",
+    "Native helper interfaces differ across stock and ADAPT, despite the same task terminal transport.",
+    "Model sampling seeds are unavailable; repeat indices do not imply seed matching.",
+    "Four concurrent stock actors; no controlled latency comparison.",
+    "No semantic rerolls; preserve interruptions and recover only frozen grading.",
+    "Memory behavior is evaluable in canonical tests only when feature compilation succeeds."
+  ],
+  "supervisor_sha256": "d770e8c56ce7b2a70398ee33eeb2732138cc808e8c432cb13e22e61876dd6a7a",
+  "endpoint_sha256": "8722a49c72fc4eee405ec3a98e0a1b411f0ea7d15f3f2cd4e495bb6b691e0dfd",
+  "delegate_sha256": "be12044c682ac071ca105f178514bc0a170984d350f78844bf4623e70519ef5a",
+  "metadata_parser_sha256": "24689b5d06e971005078d2273c642df13eedaf984534a48ad57fe6a23ceb6a21",
+  "original_artifacts_protected": 37,
+  "original_artifacts_unchanged": true
+}

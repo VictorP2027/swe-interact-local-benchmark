@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "planned": 10,
+  "scored": 10,
+  "counts": {
+    "passed": 1,
+    "scored": 10,
+    "error_code_api_missing": 2,
+    "feature_compilation_blocked": 2,
+    "undersized_restore_failures": 2,
+    "actors_with_compaction": 0,
+    "pass_rate_percent": 10.0,
+    "runtime_evaluable": 8
+  },
+  "stock_followup": true
+}
