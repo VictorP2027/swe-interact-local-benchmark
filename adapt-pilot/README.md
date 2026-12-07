@@ -1,6 +1,8 @@
-# ADAPT SWE-Interact pilot
+# Initial ADAPT SWE-Interact pilot
 
-This folder contains the CS224V comparison of stock Codex and Codex with ADAPT on the single-turn SWE-Interact tasks. Both arms receive the full specification and use the same starting repository and Docker image for verification. Victor's earlier 41/75 local assessment is documented in the [repository overview](../README.md). It used direct Codex chats and some local verification fallbacks.
+For the final paper's matched DeepSWE runs, use the [paired runner at the archived campaign commit](https://github.com/VictorP2027/swe-interact-local-benchmark/blob/66677d648aac64621e0dc606eeb4073777e3945c/adapt-pilot/README.md). See the [repository demo](../README.md#run-the-demo) to verify a published result offline.
+
+This pilot contains the CS224V comparison of stock Codex and Codex with ADAPT on the single-turn SWE-Interact tasks. Both arms receive the full specification and use the same starting repository and Docker image for verification. Victor's earlier 41/75 local assessment is documented in the [repository overview](../README.md). It used direct Codex chats and some local verification fallbacks.
 
 ## GPT-6 Luna / medium: model and context settings
 
